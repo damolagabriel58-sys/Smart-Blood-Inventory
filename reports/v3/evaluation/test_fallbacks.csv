@@ -1,0 +1,11 @@
+Method,Fallback_rows
+ARIMAX,0
+Gradient_Boosting,0
+Historical_Mean,0
+Historical_Weekday_Mean,0
+Historical_Weekday_Median,0
+Moving_Average_7,0
+Naive,0
+Random_Forest,0
+SARIMAX,0
+Seasonal_Naive_7,0

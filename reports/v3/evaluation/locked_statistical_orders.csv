@@ -1,0 +1,65 @@
+Method,Blood_Group,Blood_Component,Order,Seasonal_Order,AIC,Fit_Fallback
+ARIMAX,A+,Plasma,"(1, 0, 0)","(0, 0, 0, 0)",2224.9222480569388,False
+SARIMAX,A+,Plasma,"(1, 0, 0)","(1, 0, 0, 7)",2226.8979682487966,False
+ARIMAX,A+,Platelets,"(1, 0, 1)","(0, 0, 0, 0)",2546.7291116853303,False
+SARIMAX,A+,Platelets,"(1, 0, 0)","(1, 0, 0, 7)",2549.0060548428405,False
+ARIMAX,A+,Red blood cells,"(1, 0, 1)","(0, 0, 0, 0)",3522.0064021182748,False
+SARIMAX,A+,Red blood cells,"(1, 0, 0)","(1, 0, 0, 7)",3532.8622522719666,False
+ARIMAX,A+,Whole blood,"(1, 0, 1)","(0, 0, 0, 0)",3000.52427305112,False
+SARIMAX,A+,Whole blood,"(1, 0, 0)","(1, 0, 0, 7)",3013.5553262375306,False
+ARIMAX,A-,Plasma,"(0, 0, 1)","(0, 0, 0, 0)",722.4211263332511,False
+SARIMAX,A-,Plasma,"(1, 0, 0)","(1, 0, 0, 7)",723.31705872922,False
+ARIMAX,A-,Platelets,"(1, 0, 1)","(0, 0, 0, 0)",1301.242101721935,False
+SARIMAX,A-,Platelets,"(0, 0, 0)","(1, 0, 0, 7)",1303.2086127866178,False
+ARIMAX,A-,Red blood cells,"(1, 0, 1)","(0, 0, 0, 0)",2088.232294541919,False
+SARIMAX,A-,Red blood cells,"(1, 0, 0)","(1, 0, 0, 7)",2078.359360216064,False
+ARIMAX,A-,Whole blood,"(1, 0, 1)","(0, 0, 0, 0)",1568.282182165647,False
+SARIMAX,A-,Whole blood,"(1, 0, 0)","(1, 0, 0, 7)",1577.9697892276645,False
+ARIMAX,AB+,Plasma,"(0, 0, 0)","(0, 0, 0, 0)",1398.7624765584842,False
+SARIMAX,AB+,Plasma,"(0, 0, 0)","(0, 0, 1, 7)",1400.5836135080538,False
+ARIMAX,AB+,Platelets,"(1, 0, 1)","(0, 0, 0, 0)",1739.9920918105315,False
+SARIMAX,AB+,Platelets,"(0, 0, 0)","(0, 0, 1, 7)",1742.0462114587722,False
+ARIMAX,AB+,Red blood cells,"(1, 0, 1)","(0, 0, 0, 0)",2635.613997056359,False
+SARIMAX,AB+,Red blood cells,"(0, 0, 0)","(1, 0, 0, 7)",2642.511023428551,False
+ARIMAX,AB+,Whole blood,"(1, 0, 1)","(0, 0, 0, 0)",2246.810551087917,False
+SARIMAX,AB+,Whole blood,"(1, 0, 0)","(1, 0, 0, 7)",2257.008933189082,False
+ARIMAX,AB-,Plasma,"(0, 0, 1)","(0, 0, 0, 0)",147.47661360283828,False
+SARIMAX,AB-,Plasma,"(0, 0, 0)","(0, 0, 1, 7)",148.80343144845236,False
+ARIMAX,AB-,Platelets,"(0, 0, 0)","(0, 0, 0, 0)",513.2456849718744,False
+SARIMAX,AB-,Platelets,"(0, 0, 0)","(1, 0, 0, 7)",514.9742750616233,False
+ARIMAX,AB-,Red blood cells,"(0, 0, 0)","(0, 0, 0, 0)",1350.8049130161253,False
+SARIMAX,AB-,Red blood cells,"(0, 0, 0)","(1, 0, 0, 7)",1352.384790050094,False
+ARIMAX,AB-,Whole blood,"(0, 0, 0)","(0, 0, 0, 0)",772.0536669527287,False
+SARIMAX,AB-,Whole blood,"(0, 0, 0)","(1, 0, 0, 7)",774.0536529004396,False
+ARIMAX,B+,Plasma,"(1, 0, 1)","(0, 0, 0, 0)",2141.829521074759,False
+SARIMAX,B+,Plasma,"(1, 0, 0)","(1, 0, 0, 7)",2150.724996495877,False
+ARIMAX,B+,Platelets,"(1, 0, 1)","(0, 0, 0, 0)",2569.974161817243,False
+SARIMAX,B+,Platelets,"(0, 0, 0)","(1, 0, 0, 7)",2578.1261897495942,False
+ARIMAX,B+,Red blood cells,"(1, 0, 1)","(0, 0, 0, 0)",3520.4539302483754,False
+SARIMAX,B+,Red blood cells,"(1, 0, 0)","(1, 0, 0, 7)",3545.1255158633485,False
+ARIMAX,B+,Whole blood,"(1, 0, 1)","(0, 0, 0, 0)",3003.039624572971,False
+SARIMAX,B+,Whole blood,"(1, 0, 0)","(1, 0, 0, 7)",3019.39405209854,False
+ARIMAX,B-,Plasma,"(0, 0, 0)","(0, 0, 0, 0)",422.1404170969465,False
+SARIMAX,B-,Plasma,"(0, 0, 0)","(0, 0, 1, 7)",423.9866313605566,False
+ARIMAX,B-,Platelets,"(0, 0, 0)","(0, 0, 0, 0)",881.1489011565891,False
+SARIMAX,B-,Platelets,"(0, 0, 0)","(0, 0, 1, 7)",882.7581367134428,False
+ARIMAX,B-,Red blood cells,"(1, 0, 1)","(0, 0, 0, 0)",1909.1079873490244,False
+SARIMAX,B-,Red blood cells,"(0, 0, 0)","(0, 0, 1, 7)",1923.184281366713,False
+ARIMAX,B-,Whole blood,"(1, 0, 1)","(0, 0, 0, 0)",1331.730139790373,False
+SARIMAX,B-,Whole blood,"(1, 0, 0)","(1, 0, 0, 7)",1337.505103710052,False
+ARIMAX,O+,Plasma,"(1, 0, 1)","(0, 0, 0, 0)",2633.368886674761,False
+SARIMAX,O+,Plasma,"(1, 0, 0)","(1, 0, 0, 7)",2649.888468530615,False
+ARIMAX,O+,Platelets,"(1, 0, 1)","(0, 0, 0, 0)",3215.730227601159,False
+SARIMAX,O+,Platelets,"(1, 0, 0)","(1, 0, 0, 7)",3235.0964467972603,False
+ARIMAX,O+,Red blood cells,"(1, 0, 1)","(0, 0, 0, 0)",4168.901197660346,False
+SARIMAX,O+,Red blood cells,"(1, 0, 0)","(1, 0, 0, 7)",4193.834952380931,False
+ARIMAX,O+,Whole blood,"(1, 0, 1)","(0, 0, 0, 0)",3537.6527229178364,False
+SARIMAX,O+,Whole blood,"(1, 0, 0)","(1, 0, 0, 7)",3561.2413602488123,False
+ARIMAX,O-,Plasma,"(0, 0, 0)","(0, 0, 0, 0)",838.0781633283714,False
+SARIMAX,O-,Plasma,"(0, 0, 0)","(1, 0, 0, 7)",839.2181594830953,False
+ARIMAX,O-,Platelets,"(0, 0, 0)","(0, 0, 0, 0)",1266.6125411324465,False
+SARIMAX,O-,Platelets,"(0, 0, 0)","(1, 0, 0, 7)",1268.288337024808,False
+ARIMAX,O-,Red blood cells,"(0, 0, 0)","(0, 0, 0, 0)",2015.0215271095667,False
+SARIMAX,O-,Red blood cells,"(0, 0, 0)","(0, 0, 1, 7)",2016.8712870952832,False
+ARIMAX,O-,Whole blood,"(0, 0, 0)","(0, 0, 0, 0)",1611.0789091887827,False
+SARIMAX,O-,Whole blood,"(0, 0, 0)","(0, 0, 1, 7)",1610.9963026683938,False

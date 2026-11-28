@@ -1,0 +1,30 @@
+{
+  "dataset": "V3",
+  "primary_metric": "validation_daily_MAE",
+  "selected_method": "SARIMAX",
+  "best_advanced": "SARIMAX",
+  "best_baseline": "Historical_Weekday_Median",
+  "validation_MAE": 1.0525866903812582,
+  "training_end": "2025-12-31",
+  "horizon": 7,
+  "test_policy": "Frozen training parameters; update history/state only with observations through each origin",
+  "input_sha256": {
+    "data\\processed\\v3\\demand_time_series.csv": "f8eff585e496b02b2f8231dc5ee3447322a9c9f9aa68c6eb8a9d08d3ae9efcff",
+    "data\\processed\\v3\\demand_forecasting_features.csv": "f8ba139dcb5d5fd831b04dd90d4fc4e8bac2c6cf615048ff7e7c15ae0edab282",
+    "data\\raw\\06_Optional_Hospital_Activity_Plans.csv": "9599a26c5c38b2e5e10167af81806f79193ddd0d3b285fa975182a1b99234ac6",
+    "reports\\v3\\forecast_evaluation_schedule.csv": "dba4448e8212ce323eda9e7a80ae19cf9e4d89f4f8ce840bc370dac49426fb05",
+    "reports\\v3\\baseline_validation_predictions.csv": "a228ddbd75c3fda5fb1a34876f3ebd25a862aca74a9bf4070499a91a7ba4fa4f",
+    "reports\\v3\\arima_sarima_validation_predictions.csv": "0ca2f3f26e801a855f351444b09e49da5ab4eef9ad35e781a2327ee47c8e5ad1",
+    "reports\\v3\\random_forest_validation_predictions.csv": "877ac12fe5f69da6cc07360f2460dd2313ca03b210ac72958da432117a1568bb",
+    "reports\\v3\\gradient_boosting_validation_predictions.csv": "9b676fcfe97f4562fce9791ddb9189ffc3411592870a95ff381593f80cc0a890",
+    "reports\\v3\\arima_sarima_selected_orders.csv": "fd236a4ae038ce7349ee903e4cdf3de5a4802f77d5d67f53c485285ddce0063e",
+    "reports\\v3\\arima_sarima_exog_scaling.csv": "e6457d18491eb07c4a363442b72c4bf07f1f3b9ee7f7b4adf1677f09d4a4d1a8",
+    "reports\\v3\\random_forest_selected_params.csv": "80871bc4b9ccdf5d749695f88b003b85d9b988e953fb6aceed6f4b016e9aa851",
+    "reports\\v3\\gradient_boosting_selected_params.csv": "77c726ae932a20a851f385f819319f05bcb0f18b53cd4f35a3165a644c017923"
+  },
+  "versions": {
+    "python": "3.10.7",
+    "sklearn": "1.7.2",
+    "statsmodels": "0.15.0"
+  }
+}
