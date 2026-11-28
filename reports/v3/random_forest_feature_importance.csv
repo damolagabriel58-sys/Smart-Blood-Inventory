@@ -1,0 +1,27 @@
+Feature,Importance
+numeric__Rolling_Mean_30,0.7891779480732668
+numeric__Scheduled_Surgeries,0.1275461084208505
+numeric__Scheduled_Transfusion_Visits,0.027295218883588147
+numeric__Rolling_Mean_7,0.02310028784138838
+numeric__Rolling_Std_7,0.0061043187755024705
+numeric__Demand_Lag_1,0.004187600328114903
+categories__Blood_Component_Red blood cells,0.0038153422473003176
+numeric__Expected_Maternity_Cases,0.0027946855851319215
+numeric__Day_of_Month,0.002784669901960487
+numeric__Demand_Lag_7,0.0024610700014273006
+numeric__Day_of_Week,0.0023783388062772045
+numeric__Month,0.001998402136362785
+numeric__Demand_Lag_14,0.0015008567451298008
+categories__Blood_Group_O+,0.001212157619319209
+categories__Blood_Component_Whole blood,0.0011112730162662378
+numeric__Demand_Lag_30,0.0010080205750590122
+numeric__Is_Weekend,0.0008185249335101744
+categories__Blood_Group_A+,0.00021051139135494474
+categories__Blood_Group_B+,0.0001977137077876875
+categories__Blood_Component_Platelets,0.00012529584862007345
+categories__Blood_Component_Plasma,8.548497617538407e-05
+categories__Blood_Group_AB+,6.032556771180956e-05
+categories__Blood_Group_O-,1.038726568769269e-05
+categories__Blood_Group_AB-,7.2848238754526845e-06
+categories__Blood_Group_A-,6.99293085198782e-06
+categories__Blood_Group_B-,1.1795974792743082e-06
