@@ -1,0 +1,2 @@
+Method,Configuration,n_estimators,learning_rate,max_depth,min_samples_leaf,random_state
+Gradient_Boosting,GB_Medium,150,0.05,3,10,42

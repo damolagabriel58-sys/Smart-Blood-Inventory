@@ -1,1566 +1,1493 @@
 Disposal_Date,Blood_Unit_ID,Blood_Group,Blood_Component,Units_Discarded,Disposal_Reason
-2024-01-03,BBNG-0000260,AB+,Red blood cells,1,Temperature excursion
-2024-01-06,BBNG-0000063,A-,Platelets,1,Expired
-2024-01-06,BBNG-0000107,B+,Platelets,1,Expired
-2024-01-06,BBNG-0000108,B+,Platelets,1,Expired
-2024-01-06,BBNG-0000122,B-,Platelets,1,Expired
-2024-01-06,BBNG-0000224,O+,Platelets,1,Expired
-2024-01-06,BBNG-0000225,O+,Platelets,1,Expired
-2024-01-06,BBNG-0000249,O-,Platelets,1,Expired
-2024-01-06,BBNG-0000250,O-,Platelets,1,Expired
-2024-01-07,BBNG-0000262,AB-,Platelets,1,Expired
-2024-01-07,BBNG-0000263,AB-,Platelets,1,Expired
-2024-01-09,BBNG-0000309,B+,Platelets,1,Expired
-2024-01-09,BBNG-0000314,AB+,Platelets,1,Expired
-2024-01-10,BBNG-0000339,A+,Platelets,1,Expired
-2024-01-10,BBNG-0000340,A+,Platelets,1,Expired
-2024-01-10,BBNG-0000341,A+,Platelets,1,Expired
-2024-01-13,BBNG-0000397,AB-,Platelets,1,Expired
-2024-01-14,BBNG-0000503,AB+,Plasma,1,Storage issue
-2024-01-14,BBNG-0000445,O+,Platelets,1,Expired
-2024-01-14,BBNG-0000446,O+,Platelets,1,Expired
-2024-01-15,BBNG-0000462,A-,Platelets,1,Expired
-2024-01-15,BBNG-0000485,O+,Platelets,1,Expired
-2024-01-17,BBNG-0000554,B-,Platelets,1,Expired
-2024-01-19,BBNG-0000579,A+,Platelets,1,Expired
-2024-01-21,BBNG-0000629,AB-,Platelets,1,Expired
-2024-01-22,BBNG-0000647,A+,Platelets,1,Expired
-2024-01-22,BBNG-0000648,A+,Platelets,1,Expired
-2024-01-25,BBNG-0000752,A+,Platelets,1,Expired
-2024-01-27,BBNG-0000793,A-,Platelets,1,Expired
-2024-01-27,BBNG-0000799,B-,Platelets,1,Expired
-2024-01-27,BBNG-0000800,B-,Platelets,1,Expired
-2024-01-28,BBNG-0000847,O+,Platelets,1,Expired
-2024-01-30,BBNG-0000896,AB+,Platelets,1,Expired
-2024-02-01,BBNG-0000946,B-,Platelets,1,Expired
-2024-02-04,BBNG-0001010,AB+,Platelets,1,Expired
-2024-02-05,BBNG-0001038,A-,Platelets,1,Expired
-2024-02-05,BBNG-0001039,A-,Platelets,1,Expired
-2024-02-07,BBNG-0001119,B-,Platelets,1,Expired
-2024-02-07,BBNG-0001122,AB-,Platelets,1,Expired
-2024-02-07,BBNG-0001134,O-,Platelets,1,Expired
-2024-02-09,BBNG-0001162,B-,Platelets,1,Expired
-2024-02-12,BBNG-0001275,B+,Platelets,1,Expired
-2024-02-13,BBNG-0001319,B+,Platelets,1,Expired
-2024-02-13,BBNG-0001324,AB-,Platelets,1,Expired
-2024-02-13,BBNG-0001325,AB-,Platelets,1,Expired
-2024-02-14,BBNG-0001371,B+,Platelets,1,Expired
-2024-02-15,BBNG-0001411,A-,Platelets,1,Expired
-2024-02-15,BBNG-0001412,A-,Platelets,1,Expired
-2024-02-20,BBNG-0001606,B-,Platelets,1,Expired
-2024-02-21,BBNG-0001637,B-,Platelets,1,Expired
-2024-02-23,BBNG-0001708,A+,Plasma,1,Temperature excursion
-2024-02-23,BBNG-0001809,AB-,Red blood cells,1,Storage issue
-2024-02-24,BBNG-0001728,AB-,Platelets,1,Expired
-2024-02-28,BBNG-0001951,AB+,Whole blood,1,Damage
-2024-02-29,BBNG-0001952,AB-,Platelets,1,Expired
-2024-03-02,BBNG-0001991,A-,Platelets,1,Expired
-2024-03-03,BBNG-0002039,B-,Platelets,1,Expired
-2024-03-03,BBNG-0002043,AB+,Platelets,1,Expired
-2024-03-03,BBNG-0002044,AB+,Platelets,1,Expired
-2024-03-05,BBNG-0002366,O+,Red blood cells,1,Damage
-2024-03-06,BBNG-0002338,AB+,Plasma,1,Damage
-2024-03-06,BBNG-0002206,AB-,Platelets,1,Expired
-2024-03-06,BBNG-0002207,AB-,Platelets,1,Expired
-2024-03-06,BBNG-0002249,O-,Platelets,1,Expired
-2024-03-08,BBNG-0002435,A+,Platelets,1,Damage
-2024-03-08,BBNG-0002498,A-,Red blood cells,1,Damage
-2024-03-09,BBNG-0002327,A-,Platelets,1,Expired
-2024-03-10,BBNG-0002388,A-,Platelets,1,Expired
-2024-03-10,BBNG-0002389,A-,Platelets,1,Expired
-2024-03-13,BBNG-0002563,A+,Platelets,1,Expired
-2024-03-14,BBNG-0002794,A+,Red blood cells,1,Storage issue
-2024-03-17,BBNG-0002795,A+,Red blood cells,1,Other documented reason
-2024-03-17,BBNG-0002957,O-,Red blood cells,1,Storage issue
-2024-03-18,BBNG-0002800,A-,Platelets,1,Expired
-2024-03-18,BBNG-0002801,A-,Platelets,1,Expired
-2024-03-18,BBNG-0002823,AB+,Platelets,1,Expired
-2024-03-18,BBNG-0002827,AB-,Platelets,1,Expired
-2024-03-18,BBNG-0002843,O+,Platelets,1,Expired
-2024-03-18,BBNG-0002844,O+,Platelets,1,Expired
-2024-03-18,BBNG-0002845,O+,Platelets,1,Expired
-2024-03-18,BBNG-0002846,O+,Platelets,1,Expired
-2024-03-18,BBNG-0002847,O+,Platelets,1,Expired
-2024-03-18,BBNG-0002854,O-,Platelets,1,Expired
-2024-03-19,BBNG-0002882,AB-,Platelets,1,Expired
-2024-03-19,BBNG-0002899,O-,Platelets,1,Expired
-2024-03-19,BBNG-0002900,O-,Platelets,1,Expired
-2024-03-22,BBNG-0003236,O-,Red blood cells,1,Damage
-2024-03-24,BBNG-0003242,A+,Whole blood,1,Damage
-2024-03-24,BBNG-0003305,A-,Whole blood,1,Other documented reason
-2024-03-24,BBNG-0003171,O-,Platelets,1,Expired
-2024-03-25,BBNG-0003189,AB+,Platelets,1,Expired
-2024-03-25,BBNG-0003190,AB+,Platelets,1,Expired
-2024-03-28,BBNG-0003314,B+,Platelets,1,Expired
-2024-03-28,BBNG-0003317,B-,Platelets,1,Expired
-2024-03-28,BBNG-0003320,AB-,Platelets,1,Expired
-2024-03-30,BBNG-0002974,A-,Red blood cells,1,Storage issue
-2024-03-30,BBNG-0003383,B-,Platelets,1,Expired
-2024-03-31,BBNG-0003415,A-,Platelets,1,Expired
-2024-03-31,BBNG-0003424,B+,Platelets,1,Expired
-2024-03-31,BBNG-0003425,B+,Platelets,1,Expired
-2024-03-31,BBNG-0003426,B+,Platelets,1,Expired
-2024-04-01,BBNG-0003514,O-,Platelets,1,Expired
-2024-04-02,BBNG-0003523,A-,Platelets,1,Expired
-2024-04-04,BBNG-0003798,A+,Platelets,1,Damage
-2024-04-04,BBNG-0003602,AB-,Platelets,1,Expired
-2024-04-05,BBNG-0003719,O+,Red blood cells,1,Damage
-2024-04-06,BBNG-0003700,AB-,Platelets,1,Expired
-2024-04-09,BBNG-0003891,A-,Platelets,1,Expired
-2024-04-09,BBNG-0003941,O+,Platelets,1,Expired
-2024-04-09,BBNG-0003942,O+,Platelets,1,Expired
-2024-04-10,BBNG-0003952,A+,Platelets,1,Expired
-2024-04-11,BBNG-0004012,AB+,Platelets,1,Expired
-2024-04-11,BBNG-0004118,O+,Whole blood,1,Damage
-2024-04-11,BBNG-0004017,O+,Platelets,1,Expired
-2024-04-11,BBNG-0004018,O+,Platelets,1,Expired
-2024-04-12,BBNG-0004022,AB+,Platelets,1,Expired
-2024-04-12,BBNG-0004023,AB+,Platelets,1,Expired
-2024-04-12,BBNG-0004035,O+,Platelets,1,Expired
-2024-04-12,BBNG-0004036,O+,Platelets,1,Expired
-2024-04-12,BBNG-0004037,O+,Platelets,1,Expired
-2024-04-12,BBNG-0004038,O+,Platelets,1,Expired
-2024-04-13,BBNG-0004053,B+,Platelets,1,Expired
-2024-04-13,BBNG-0004054,B+,Platelets,1,Expired
-2024-04-13,BBNG-0004055,B+,Platelets,1,Expired
-2024-04-13,BBNG-0004059,AB-,Platelets,1,Expired
-2024-04-14,BBNG-0004085,A+,Platelets,1,Expired
-2024-04-14,BBNG-0004127,O+,Platelets,1,Expired
-2024-04-14,BBNG-0004128,O+,Platelets,1,Expired
-2024-04-16,BBNG-0004268,AB+,Whole blood,1,Other documented reason
-2024-04-17,BBNG-0004214,A-,Platelets,1,Expired
-2024-04-17,BBNG-0004215,A-,Platelets,1,Expired
-2024-04-17,BBNG-0004229,AB+,Platelets,1,Expired
-2024-04-22,BBNG-0004359,B-,Platelets,1,Expired
-2024-04-23,BBNG-0004380,A+,Platelets,1,Expired
-2024-04-23,BBNG-0004381,A+,Platelets,1,Expired
-2024-04-24,BBNG-0004466,AB+,Platelets,1,Temperature excursion
-2024-04-29,BBNG-0004665,AB-,Platelets,1,Expired
-2024-04-29,BBNG-0004691,O-,Platelets,1,Expired
-2024-04-29,BBNG-0004692,O-,Platelets,1,Expired
-2024-04-29,BBNG-0004693,O-,Platelets,1,Expired
-2024-04-30,BBNG-0004922,B-,Plasma,1,Other documented reason
-2024-05-01,BBNG-0004790,O+,Platelets,1,Expired
-2024-05-01,BBNG-0004791,O+,Platelets,1,Expired
-2024-05-04,BBNG-0004961,A+,Plasma,1,Storage issue
-2024-05-04,BBNG-0004913,B+,Platelets,1,Expired
-2024-05-04,BBNG-0004914,B+,Platelets,1,Expired
-2024-05-05,BBNG-0005129,A-,Whole blood,1,Damage
-2024-05-05,BBNG-0004991,AB+,Platelets,1,Expired
-2024-05-05,BBNG-0004992,AB+,Platelets,1,Expired
-2024-05-05,BBNG-0004993,AB+,Platelets,1,Expired
-2024-05-06,BBNG-0005065,AB-,Platelets,1,Expired
-2024-05-09,BBNG-0005403,B-,Whole blood,1,Other documented reason
-2024-05-09,BBNG-0005258,AB-,Platelets,1,Expired
-2024-05-09,BBNG-0005507,O+,Whole blood,1,Temperature excursion
-2024-05-09,BBNG-0005561,O-,Whole blood,1,Damage
-2024-05-10,BBNG-0005486,B+,Plasma,1,Damage
-2024-05-10,BBNG-0005286,B-,Platelets,1,Expired
-2024-05-10,BBNG-0005309,O-,Platelets,1,Expired
-2024-05-11,BBNG-0005684,O+,Whole blood,1,Storage issue
-2024-05-12,BBNG-0005401,B+,Platelets,1,Expired
-2024-05-12,BBNG-0005439,O+,Platelets,1,Expired
-2024-05-13,BBNG-0005483,B+,Platelets,1,Expired
-2024-05-13,BBNG-0005498,AB+,Platelets,1,Expired
-2024-05-13,BBNG-0005499,AB+,Platelets,1,Expired
-2024-05-13,BBNG-0005500,AB+,Platelets,1,Expired
-2024-05-13,BBNG-0005550,O+,Platelets,1,Expired
-2024-05-13,BBNG-0005551,O+,Platelets,1,Expired
-2024-05-14,BBNG-0005634,O+,Platelets,1,Expired
-2024-05-14,BBNG-0005635,O+,Platelets,1,Expired
-2024-05-14,BBNG-0005636,O+,Platelets,1,Expired
-2024-05-14,BBNG-0005637,O+,Platelets,1,Expired
-2024-05-15,BBNG-0005660,A+,Platelets,1,Expired
-2024-05-15,BBNG-0005680,AB-,Platelets,1,Expired
-2024-05-15,BBNG-0005793,O+,Red blood cells,1,Other documented reason
-2024-05-16,BBNG-0005725,B-,Platelets,1,Expired
-2024-05-16,BBNG-0005728,AB+,Platelets,1,Expired
-2024-05-17,BBNG-0005876,O-,Plasma,1,Damage
-2024-05-18,BBNG-0005784,AB+,Platelets,1,Expired
-2024-05-18,BBNG-0005785,AB+,Platelets,1,Expired
-2024-05-18,BBNG-0005898,O+,Whole blood,1,Temperature excursion
-2024-05-20,BBNG-0005845,A-,Platelets,1,Expired
-2024-05-20,BBNG-0005875,O-,Platelets,1,Expired
-2024-05-25,BBNG-0006260,O+,Red blood cells,1,Damage
-2024-05-26,BBNG-0006056,A+,Platelets,1,Expired
-2024-05-27,BBNG-0006122,A+,Platelets,1,Expired
-2024-05-27,BBNG-0006151,B-,Platelets,1,Expired
-2024-05-27,BBNG-0006195,O-,Platelets,1,Expired
-2024-05-27,BBNG-0006196,O-,Platelets,1,Expired
-2024-05-28,BBNG-0006285,O+,Red blood cells,1,Temperature excursion
-2024-05-28,BBNG-0006462,O-,Plasma,1,Other documented reason
-2024-05-29,BBNG-0006349,B-,Platelets,1,Expired
-2024-05-29,BBNG-0006581,AB+,Red blood cells,1,Storage issue
-2024-05-30,BBNG-0006413,AB+,Platelets,1,Expired
-2024-06-01,BBNG-0006503,AB+,Platelets,1,Expired
-2024-06-01,BBNG-0006504,AB+,Platelets,1,Expired
-2024-06-01,BBNG-0006741,AB-,Whole blood,1,Temperature excursion
-2024-06-02,BBNG-0006576,B-,Platelets,1,Expired
-2024-06-03,BBNG-0006635,A-,Red blood cells,1,Storage issue
-2024-06-03,BBNG-0006636,A-,Platelets,1,Expired
-2024-06-03,BBNG-0006657,AB+,Platelets,1,Expired
-2024-06-04,BBNG-0006712,A-,Platelets,1,Expired
-2024-06-04,BBNG-0006776,O-,Platelets,1,Expired
-2024-06-05,BBNG-0006896,O-,Red blood cells,1,Storage issue
-2024-06-08,BBNG-0007294,A+,Red blood cells,1,Temperature excursion
-2024-06-10,BBNG-0006910,B+,Whole blood,1,Damage
-2024-06-10,BBNG-0007155,AB-,Platelets,1,Expired
-2024-06-11,BBNG-0007208,A-,Platelets,1,Expired
-2024-06-11,BBNG-0007209,A-,Platelets,1,Expired
-2024-06-11,BBNG-0007216,B+,Platelets,1,Expired
-2024-06-11,BBNG-0007226,AB-,Platelets,1,Expired
-2024-06-12,BBNG-0007297,A+,Platelets,1,Expired
-2024-06-12,BBNG-0007299,A-,Platelets,1,Expired
-2024-06-12,BBNG-0007308,B+,Platelets,1,Expired
-2024-06-13,BBNG-0007356,B+,Platelets,1,Expired
-2024-06-16,BBNG-0007412,A-,Platelets,1,Expired
-2024-06-16,BBNG-0007421,B-,Platelets,1,Expired
-2024-06-16,BBNG-0007425,AB-,Platelets,1,Expired
-2024-06-16,BBNG-0007426,AB-,Platelets,1,Expired
-2024-06-16,BBNG-0007343,O-,Plasma,1,Damage
-2024-06-17,BBNG-0007479,O+,Platelets,1,Expired
-2024-06-17,BBNG-0007480,O+,Platelets,1,Expired
-2024-06-17,BBNG-0007481,O+,Platelets,1,Expired
-2024-06-17,BBNG-0007482,O+,Platelets,1,Expired
-2024-06-17,BBNG-0007483,O+,Platelets,1,Expired
-2024-06-17,BBNG-0007484,O+,Platelets,1,Expired
-2024-06-18,BBNG-0007537,O+,Platelets,1,Expired
-2024-06-19,BBNG-0007560,B+,Plasma,1,Other documented reason
-2024-06-19,BBNG-0007577,O+,Platelets,1,Expired
-2024-06-19,BBNG-0007578,O+,Platelets,1,Expired
-2024-06-19,BBNG-0007579,O+,Platelets,1,Expired
-2024-06-20,BBNG-0007621,B+,Plasma,1,Storage issue
-2024-06-21,BBNG-0007755,O+,Red blood cells,1,Other documented reason
-2024-06-22,BBNG-0007642,A-,Platelets,1,Expired
-2024-06-22,BBNG-0007674,O-,Platelets,1,Expired
-2024-06-23,BBNG-0007723,A+,Plasma,1,Other documented reason
-2024-06-24,BBNG-0007736,B+,Platelets,1,Expired
-2024-06-25,BBNG-0007774,A+,Platelets,1,Expired
-2024-06-25,BBNG-0007781,B+,Platelets,1,Expired
-2024-06-25,BBNG-0007782,B+,Platelets,1,Expired
-2024-06-25,BBNG-0007787,B-,Platelets,1,Expired
-2024-06-25,BBNG-0007806,O+,Platelets,1,Expired
-2024-06-27,BBNG-0007852,A+,Platelets,1,Expired
-2024-06-27,BBNG-0007853,B-,Platelets,1,Expired
-2024-06-28,BBNG-0007881,A+,Platelets,1,Temperature excursion
-2024-07-05,BBNG-0008116,A-,Platelets,1,Expired
-2024-07-06,BBNG-0008200,O-,Platelets,1,Expired
-2024-07-06,BBNG-0008201,O-,Platelets,1,Expired
-2024-07-06,BBNG-0008202,O-,Platelets,1,Expired
-2024-07-06,BBNG-0008203,O-,Platelets,1,Expired
-2024-07-07,BBNG-0008537,O+,Red blood cells,1,Storage issue
-2024-07-08,BBNG-0008273,A-,Platelets,1,Expired
-2024-07-10,BBNG-0008686,A+,Platelets,1,Damage
-2024-07-10,BBNG-0008654,O+,Red blood cells,1,Other documented reason
-2024-07-11,BBNG-0008668,O+,Platelets,1,Storage issue
-2024-07-13,BBNG-0008616,B+,Platelets,1,Expired
-2024-07-13,BBNG-0008617,B+,Platelets,1,Expired
-2024-07-13,BBNG-0008618,B+,Platelets,1,Expired
-2024-07-13,BBNG-0008619,B+,Platelets,1,Expired
-2024-07-13,BBNG-0008620,B+,Platelets,1,Expired
-2024-07-13,BBNG-0008621,B+,Platelets,1,Expired
-2024-07-13,BBNG-0008626,B-,Platelets,1,Expired
-2024-07-16,BBNG-0008830,O+,Platelets,1,Expired
-2024-07-17,BBNG-0008852,AB-,Platelets,1,Expired
-2024-07-18,BBNG-0008791,O+,Red blood cells,1,Temperature excursion
-2024-07-18,BBNG-0008886,O+,Platelets,1,Expired
-2024-07-18,BBNG-0008887,O+,Platelets,1,Expired
-2024-07-19,BBNG-0008900,O+,Platelets,1,Expired
-2024-07-20,BBNG-0008916,A-,Platelets,1,Expired
-2024-07-21,BBNG-0008952,A-,Platelets,1,Expired
-2024-07-21,BBNG-0008962,AB+,Platelets,1,Expired
-2024-07-21,BBNG-0008963,AB-,Platelets,1,Expired
-2024-07-21,BBNG-0009067,O+,Whole blood,1,Temperature excursion
-2024-07-22,BBNG-0008991,AB+,Platelets,1,Expired
-2024-07-22,BBNG-0008790,O+,Red blood cells,1,Other documented reason
-2024-07-22,BBNG-0009003,O-,Platelets,1,Expired
-2024-07-26,BBNG-0009110,O-,Platelets,1,Expired
-2024-07-27,BBNG-0009348,O+,Platelets,1,Temperature excursion
-2024-07-29,BBNG-0009211,B+,Platelets,1,Expired
-2024-07-29,BBNG-0009212,B+,Platelets,1,Expired
-2024-07-29,BBNG-0009213,B-,Platelets,1,Expired
-2024-07-29,BBNG-0009216,AB+,Platelets,1,Expired
-2024-07-30,BBNG-0009248,A-,Platelets,1,Expired
-2024-07-30,BBNG-0009249,A-,Platelets,1,Expired
-2024-07-30,BBNG-0009250,A-,Platelets,1,Expired
-2024-07-30,BBNG-0009258,B+,Platelets,1,Expired
-2024-07-30,BBNG-0009455,O-,Whole blood,1,Damage
-2024-07-30,BBNG-0009458,O-,Red blood cells,1,Storage issue
-2024-07-31,BBNG-0009325,AB+,Platelets,1,Expired
-2024-07-31,BBNG-0009326,AB-,Platelets,1,Expired
-2024-07-31,BBNG-0009327,AB-,Platelets,1,Expired
-2024-08-03,BBNG-0009432,B-,Platelets,1,Expired
-2024-08-06,BBNG-0009592,AB-,Platelets,1,Expired
-2024-08-10,BBNG-0009685,B+,Platelets,1,Expired
-2024-08-10,BBNG-0009686,B+,Platelets,1,Expired
-2024-08-10,BBNG-0009687,B+,Platelets,1,Expired
-2024-08-10,BBNG-0009740,O-,Red blood cells,1,Storage issue
-2024-08-11,BBNG-0009702,A+,Platelets,1,Expired
-2024-08-11,BBNG-0009721,AB-,Platelets,1,Expired
-2024-08-11,BBNG-0009742,O-,Platelets,1,Expired
-2024-08-11,BBNG-0009743,O-,Platelets,1,Expired
-2024-08-11,BBNG-0009744,O-,Platelets,1,Expired
-2024-08-12,BBNG-0009765,AB+,Platelets,1,Expired
-2024-08-12,BBNG-0009766,AB-,Platelets,1,Expired
-2024-08-14,BBNG-0009821,A+,Platelets,1,Expired
-2024-08-15,BBNG-0009823,A+,Plasma,1,Storage issue
-2024-08-17,BBNG-0009927,A-,Platelets,1,Expired
-2024-08-17,BBNG-0009938,B-,Platelets,1,Expired
-2024-08-19,BBNG-0010013,B+,Platelets,1,Expired
-2024-08-19,BBNG-0010014,B+,Platelets,1,Expired
-2024-08-19,BBNG-0010015,B+,Platelets,1,Expired
-2024-08-21,BBNG-0010097,A+,Platelets,1,Expired
-2024-08-21,BBNG-0010098,A+,Platelets,1,Expired
-2024-08-21,BBNG-0010101,A-,Platelets,1,Expired
-2024-08-21,BBNG-0010106,B-,Platelets,1,Expired
-2024-08-21,BBNG-0010114,AB+,Platelets,1,Expired
-2024-08-21,BBNG-0010115,AB+,Platelets,1,Expired
-2024-08-21,BBNG-0010116,AB+,Platelets,1,Expired
-2024-08-21,BBNG-0010117,AB+,Platelets,1,Expired
-2024-08-21,BBNG-0010118,AB+,Platelets,1,Expired
-2024-08-21,BBNG-0010157,O+,Platelets,1,Expired
-2024-08-21,BBNG-0010158,O+,Platelets,1,Expired
-2024-08-21,BBNG-0010159,O+,Platelets,1,Expired
-2024-08-21,BBNG-0010164,O-,Platelets,1,Expired
-2024-08-23,BBNG-0010186,A-,Platelets,1,Expired
-2024-08-23,BBNG-0010193,B+,Platelets,1,Expired
-2024-08-24,BBNG-0010230,AB-,Platelets,1,Expired
-2024-08-26,BBNG-0010363,B-,Platelets,1,Expired
-2024-08-26,BBNG-0010390,O+,Platelets,1,Expired
-2024-08-26,BBNG-0010391,O+,Platelets,1,Expired
-2024-08-26,BBNG-0010392,O+,Platelets,1,Expired
-2024-08-26,BBNG-0010393,O+,Platelets,1,Expired
-2024-08-26,BBNG-0010394,O+,Platelets,1,Expired
-2024-08-28,BBNG-0010456,A-,Platelets,1,Expired
-2024-08-28,BBNG-0010457,A-,Platelets,1,Expired
-2024-08-28,BBNG-0010467,AB+,Platelets,1,Expired
-2024-08-29,BBNG-0010503,AB+,Platelets,1,Expired
-2024-08-30,BBNG-0010521,B+,Red blood cells,1,Other documented reason
-2024-09-01,BBNG-0010643,O+,Red blood cells,1,Other documented reason
-2024-09-02,BBNG-0010600,AB-,Platelets,1,Expired
-2024-09-03,BBNG-0010573,AB-,Whole blood,1,Damage
-2024-09-05,BBNG-0010702,AB+,Platelets,1,Expired
-2024-09-08,BBNG-0010753,A-,Platelets,1,Expired
-2024-09-09,BBNG-0010816,O-,Platelets,1,Expired
-2024-09-09,BBNG-0010817,O-,Platelets,1,Expired
-2024-09-10,BBNG-0010854,O+,Platelets,1,Expired
-2024-09-11,BBNG-0010869,A-,Platelets,1,Expired
-2024-09-14,BBNG-0011010,B+,Platelets,1,Expired
-2024-09-14,BBNG-0011011,B+,Platelets,1,Expired
-2024-09-15,BBNG-0011058,B-,Platelets,1,Expired
-2024-09-15,BBNG-0011064,AB-,Platelets,1,Expired
-2024-09-16,BBNG-0011084,A-,Platelets,1,Expired
-2024-09-16,BBNG-0011091,B+,Platelets,1,Expired
-2024-09-16,BBNG-0011092,B+,Platelets,1,Expired
-2024-09-16,BBNG-0011093,B+,Platelets,1,Expired
-2024-09-17,BBNG-0011136,AB+,Platelets,1,Expired
-2024-09-18,BBNG-0011157,A+,Platelets,1,Expired
-2024-09-18,BBNG-0010839,B-,Red blood cells,1,Damage
-2024-09-19,BBNG-0011198,B+,Platelets,1,Expired
-2024-09-20,BBNG-0011217,A+,Platelets,1,Expired
-2024-09-20,BBNG-0011218,A+,Platelets,1,Expired
-2024-09-21,BBNG-0011247,B+,Platelets,1,Expired
-2024-09-21,BBNG-0011289,O-,Platelets,1,Expired
-2024-09-22,BBNG-0011308,B-,Platelets,1,Expired
-2024-09-22,BBNG-0011309,B-,Platelets,1,Expired
-2024-09-23,BBNG-0011376,AB+,Platelets,1,Expired
-2024-09-23,BBNG-0011377,AB+,Platelets,1,Expired
-2024-09-23,BBNG-0011378,AB-,Platelets,1,Expired
-2024-09-23,BBNG-0011554,O+,Red blood cells,1,Storage issue
-2024-09-23,BBNG-0011418,O-,Platelets,1,Expired
-2024-09-28,BBNG-0011646,O-,Platelets,1,Expired
-2024-09-29,BBNG-0011674,AB-,Platelets,1,Expired
-2024-09-30,BBNG-0011699,A-,Platelets,1,Expired
-2024-10-02,BBNG-0011806,O+,Platelets,1,Expired
-2024-10-02,BBNG-0011807,O+,Platelets,1,Expired
-2024-10-03,BBNG-0011814,B+,Platelets,1,Expired
-2024-10-03,BBNG-0011951,O+,Red blood cells,1,Other documented reason
-2024-10-05,BBNG-0011867,AB-,Platelets,1,Expired
-2024-10-08,BBNG-0011970,A+,Platelets,1,Expired
-2024-10-08,BBNG-0011971,A+,Platelets,1,Expired
-2024-10-08,BBNG-0012088,B+,Platelets,1,Temperature excursion
-2024-10-08,BBNG-0011980,B-,Platelets,1,Expired
-2024-10-10,BBNG-0012090,AB-,Platelets,1,Expired
-2024-10-13,BBNG-0012186,B-,Platelets,1,Expired
-2024-10-15,BBNG-0012287,A-,Platelets,1,Expired
-2024-10-15,BBNG-0011937,AB-,Red blood cells,1,Damage
-2024-10-16,BBNG-0012359,AB+,Platelets,1,Expired
-2024-10-16,BBNG-0012360,AB+,Platelets,1,Expired
-2024-10-16,BBNG-0012361,AB+,Platelets,1,Expired
-2024-10-16,BBNG-0012362,AB+,Platelets,1,Expired
-2024-10-16,BBNG-0012363,AB+,Platelets,1,Expired
-2024-10-16,BBNG-0012364,AB+,Platelets,1,Expired
-2024-10-16,BBNG-0012373,O-,Platelets,1,Expired
-2024-10-17,BBNG-0012407,AB-,Platelets,1,Expired
-2024-10-17,BBNG-0012408,AB-,Platelets,1,Expired
-2024-10-17,BBNG-0012409,AB-,Platelets,1,Expired
-2024-10-18,BBNG-0012649,O+,Platelets,1,Other documented reason
-2024-10-19,BBNG-0012486,O-,Platelets,1,Expired
-2024-10-21,BBNG-0012573,AB+,Platelets,1,Expired
-2024-10-21,BBNG-0012611,O-,Platelets,1,Expired
-2024-10-22,BBNG-0012748,A+,Red blood cells,1,Temperature excursion
-2024-10-22,BBNG-0012631,B-,Platelets,1,Expired
-2024-10-22,BBNG-0012632,AB-,Platelets,1,Expired
-2024-10-22,BBNG-0012633,AB-,Platelets,1,Expired
-2024-10-22,BBNG-0012634,AB-,Platelets,1,Expired
-2024-10-24,BBNG-0012908,B-,Red blood cells,1,Damage
-2024-10-25,BBNG-0012723,B-,Platelets,1,Expired
-2024-10-27,BBNG-0012837,A-,Platelets,1,Expired
-2024-10-27,BBNG-0012838,A-,Platelets,1,Expired
-2024-10-27,BBNG-0012839,A-,Platelets,1,Expired
-2024-10-27,BBNG-0012850,B-,Platelets,1,Expired
-2024-10-27,BBNG-0012851,B-,Platelets,1,Expired
-2024-10-28,BBNG-0012930,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012931,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012932,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012933,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012934,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012935,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012936,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012937,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012938,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012939,O+,Platelets,1,Expired
-2024-10-28,BBNG-0012951,O-,Platelets,1,Expired
-2024-10-29,BBNG-0012980,B+,Platelets,1,Expired
-2024-10-29,BBNG-0012981,B+,Platelets,1,Expired
-2024-10-29,BBNG-0012982,B+,Platelets,1,Expired
-2024-10-29,BBNG-0012988,AB-,Platelets,1,Expired
-2024-10-29,BBNG-0013020,O-,Platelets,1,Expired
-2024-10-30,BBNG-0013032,A+,Platelets,1,Expired
-2024-10-31,BBNG-0013084,A+,Platelets,1,Expired
-2024-10-31,BBNG-0013085,A+,Platelets,1,Expired
-2024-10-31,BBNG-0013086,A+,Platelets,1,Expired
-2024-10-31,BBNG-0013164,O+,Red blood cells,1,Temperature excursion
-2024-11-01,BBNG-0013119,B-,Platelets,1,Expired
-2024-11-01,BBNG-0013120,B-,Platelets,1,Expired
-2024-11-02,BBNG-0013153,B+,Platelets,1,Expired
-2024-11-02,BBNG-0013154,B+,Platelets,1,Expired
-2024-11-02,BBNG-0013155,B+,Platelets,1,Expired
-2024-11-02,BBNG-0013156,B+,Platelets,1,Expired
-2024-11-02,BBNG-0013157,B+,Platelets,1,Expired
-2024-11-02,BBNG-0013161,AB+,Platelets,1,Expired
-2024-11-02,BBNG-0013162,AB-,Platelets,1,Expired
-2024-11-03,BBNG-0013180,A+,Platelets,1,Expired
-2024-11-03,BBNG-0013181,A+,Platelets,1,Expired
-2024-11-04,BBNG-0013225,B+,Platelets,1,Expired
-2024-11-05,BBNG-0013256,A+,Platelets,1,Expired
-2024-11-05,BBNG-0013268,AB+,Platelets,1,Expired
-2024-11-05,BBNG-0013269,AB+,Platelets,1,Expired
-2024-11-06,BBNG-0013299,A+,Platelets,1,Expired
-2024-11-07,BBNG-0013320,B+,Platelets,1,Expired
-2024-11-07,BBNG-0013275,O+,Whole blood,1,Other documented reason
-2024-11-08,BBNG-0013457,O+,Red blood cells,1,Other documented reason
-2024-11-09,BBNG-0013357,B+,Platelets,1,Expired
-2024-11-09,BBNG-0013358,B+,Platelets,1,Expired
-2024-11-10,BBNG-0013515,A-,Platelets,1,Temperature excursion
-2024-11-12,BBNG-0013481,B-,Platelets,1,Expired
-2024-11-12,BBNG-0013482,B-,Platelets,1,Expired
-2024-11-13,BBNG-0013534,AB-,Platelets,1,Expired
-2024-11-14,BBNG-0013758,A+,Red blood cells,1,Temperature excursion
-2024-11-15,BBNG-0013686,B+,Red blood cells,1,Other documented reason
-2024-11-15,BBNG-0013700,AB+,Red blood cells,1,Other documented reason
-2024-11-16,BBNG-0013750,A+,Whole blood,1,Damage
-2024-11-16,BBNG-0013677,A-,Platelets,1,Expired
-2024-11-16,BBNG-0013678,A-,Platelets,1,Expired
-2024-11-16,BBNG-0013679,A-,Platelets,1,Expired
-2024-11-16,BBNG-0013691,B+,Platelets,1,Expired
-2024-11-16,BBNG-0013692,B+,Platelets,1,Expired
-2024-11-16,BBNG-0013703,AB+,Platelets,1,Expired
-2024-11-16,BBNG-0013704,AB+,Platelets,1,Expired
-2024-11-16,BBNG-0013705,AB+,Platelets,1,Expired
-2024-11-16,BBNG-0013706,AB+,Platelets,1,Expired
-2024-11-16,BBNG-0013707,AB+,Platelets,1,Expired
-2024-11-16,BBNG-0013748,O-,Platelets,1,Expired
-2024-11-16,BBNG-0013749,O-,Platelets,1,Expired
-2024-11-18,BBNG-0013817,B-,Platelets,1,Expired
-2024-11-19,BBNG-0013836,AB-,Platelets,1,Expired
-2024-11-19,BBNG-0013837,AB-,Platelets,1,Expired
-2024-11-19,BBNG-0013820,O+,Red blood cells,1,Temperature excursion
-2024-11-20,BBNG-0013854,A+,Platelets,1,Expired
-2024-11-20,BBNG-0013855,A+,Platelets,1,Expired
-2024-11-20,BBNG-0013856,A+,Platelets,1,Expired
-2024-11-21,BBNG-0013885,A-,Platelets,1,Expired
-2024-11-23,BBNG-0013945,B+,Platelets,1,Expired
-2024-11-23,BBNG-0013948,B-,Platelets,1,Expired
-2024-11-24,BBNG-0013981,A+,Platelets,1,Expired
-2024-11-24,BBNG-0013983,A-,Platelets,1,Expired
-2024-11-24,BBNG-0013984,B+,Platelets,1,Expired
-2024-11-24,BBNG-0014009,O+,Platelets,1,Expired
-2024-11-25,BBNG-0014048,A-,Platelets,1,Storage issue
-2024-11-25,BBNG-0014024,AB-,Platelets,1,Expired
-2024-11-25,BBNG-0014033,O+,Platelets,1,Expired
-2024-11-26,BBNG-0014053,AB+,Platelets,1,Expired
-2024-11-26,BBNG-0014061,O+,Platelets,1,Expired
-2024-11-27,BBNG-0013439,A-,Red blood cells,1,Storage issue
-2024-11-27,BBNG-0014083,B-,Platelets,1,Expired
-2024-11-29,BBNG-0014153,O+,Red blood cells,1,Storage issue
-2024-11-30,BBNG-0014126,AB-,Platelets,1,Expired
-2024-12-03,BBNG-0014201,AB+,Platelets,1,Expired
-2024-12-04,BBNG-0014186,O+,Plasma,1,Storage issue
-2024-12-07,BBNG-0014307,B-,Platelets,1,Expired
-2024-12-08,BBNG-0014461,O+,Red blood cells,1,Temperature excursion
-2024-12-09,BBNG-0014374,AB-,Platelets,1,Expired
-2024-12-10,BBNG-0014422,O-,Platelets,1,Expired
-2024-12-11,BBNG-0014474,O-,Platelets,1,Expired
-2024-12-11,BBNG-0014475,O-,Platelets,1,Expired
-2024-12-13,BBNG-0014508,AB-,Platelets,1,Expired
-2024-12-13,BBNG-0014648,O+,Plasma,1,Temperature excursion
-2024-12-15,BBNG-0014563,B-,Platelets,1,Expired
-2024-12-15,BBNG-0014652,O-,Platelets,1,Temperature excursion
-2024-12-19,BBNG-0014921,AB-,Red blood cells,1,Temperature excursion
-2024-12-20,BBNG-0014782,A-,Platelets,1,Expired
-2024-12-20,BBNG-0014965,B+,Platelets,1,Damage
-2024-12-20,BBNG-0014799,O-,Platelets,1,Expired
-2024-12-21,BBNG-0014813,B-,Platelets,1,Expired
-2024-12-22,BBNG-0014884,AB-,Platelets,1,Expired
-2024-12-23,BBNG-0014916,B+,Platelets,1,Expired
-2024-12-29,BBNG-0015088,AB-,Platelets,1,Expired
-2024-12-30,BBNG-0015153,AB+,Platelets,1,Expired
-2024-12-30,BBNG-0015154,AB+,Platelets,1,Expired
-2024-12-30,BBNG-0015155,AB+,Platelets,1,Expired
-2024-12-31,BBNG-0015189,A+,Platelets,1,Expired
-2024-12-31,BBNG-0015193,A-,Platelets,1,Expired
-2024-12-31,BBNG-0015194,A-,Platelets,1,Expired
-2024-12-31,BBNG-0015237,O-,Platelets,1,Expired
-2025-01-01,BBNG-0015242,A+,Platelets,1,Expired
-2025-01-01,BBNG-0015243,A+,Platelets,1,Expired
-2025-01-01,BBNG-0015244,A+,Platelets,1,Expired
-2025-01-01,BBNG-0015263,AB+,Platelets,1,Expired
-2025-01-01,BBNG-0015286,O-,Platelets,1,Expired
-2025-01-02,BBNG-0015453,B+,Red blood cells,1,Damage
-2025-01-03,BBNG-0015334,B-,Platelets,1,Expired
-2025-01-03,BBNG-0015335,B-,Platelets,1,Expired
-2025-01-04,BBNG-0015397,O+,Platelets,1,Expired
-2025-01-05,BBNG-0015426,AB-,Platelets,1,Expired
-2025-01-06,BBNG-0015447,A-,Platelets,1,Expired
-2025-01-06,BBNG-0015448,A-,Platelets,1,Expired
-2025-01-06,BBNG-0015456,B+,Platelets,1,Expired
-2025-01-06,BBNG-0015484,O-,Platelets,1,Expired
-2025-01-11,BBNG-0015649,A-,Platelets,1,Expired
-2025-01-11,BBNG-0015661,B-,Platelets,1,Expired
-2025-01-11,BBNG-0015942,O+,Red blood cells,1,Other documented reason
-2025-01-14,BBNG-0015859,AB-,Platelets,1,Expired
-2025-01-16,BBNG-0016064,B+,Whole blood,1,Damage
-2025-01-17,BBNG-0016029,O-,Platelets,1,Expired
-2025-01-18,BBNG-0016340,B+,Red blood cells,1,Temperature excursion
-2025-01-19,BBNG-0016144,AB-,Platelets,1,Expired
-2025-01-19,BBNG-0016145,AB-,Platelets,1,Expired
-2025-01-19,BBNG-0016146,AB-,Platelets,1,Expired
-2025-01-20,BBNG-0016216,B+,Platelets,1,Expired
-2025-01-20,BBNG-0016217,B+,Platelets,1,Expired
-2025-01-20,BBNG-0016218,B+,Platelets,1,Expired
-2025-01-20,BBNG-0016219,B+,Platelets,1,Expired
-2025-01-20,BBNG-0016220,B+,Platelets,1,Expired
-2025-01-20,BBNG-0016221,B+,Platelets,1,Expired
-2025-01-20,BBNG-0016256,O+,Platelets,1,Expired
-2025-01-20,BBNG-0016257,O+,Platelets,1,Expired
-2025-01-20,BBNG-0016258,O+,Platelets,1,Expired
-2025-01-20,BBNG-0016259,O+,Platelets,1,Expired
-2025-01-21,BBNG-0016281,A+,Platelets,1,Expired
-2025-01-21,BBNG-0016282,A+,Platelets,1,Expired
-2025-01-21,BBNG-0016283,A+,Platelets,1,Expired
-2025-01-21,BBNG-0016284,A+,Platelets,1,Expired
-2025-01-21,BBNG-0016285,A+,Platelets,1,Expired
-2025-01-21,BBNG-0016295,B-,Platelets,1,Expired
-2025-01-21,BBNG-0016296,B-,Platelets,1,Expired
-2025-01-22,BBNG-0016176,O-,Plasma,1,Storage issue
-2025-01-27,BBNG-0016514,O-,Platelets,1,Expired
-2025-01-28,BBNG-0016580,AB+,Platelets,1,Expired
-2025-01-28,BBNG-0016581,AB+,Platelets,1,Expired
-2025-01-28,BBNG-0016606,O+,Platelets,1,Expired
-2025-01-28,BBNG-0016607,O+,Platelets,1,Expired
-2025-02-03,BBNG-0016832,A-,Platelets,1,Expired
-2025-02-03,BBNG-0016844,AB-,Platelets,1,Expired
-2025-02-04,BBNG-0016895,A+,Platelets,1,Expired
-2025-02-06,BBNG-0016980,B-,Platelets,1,Expired
-2025-02-06,BBNG-0016994,O-,Platelets,1,Expired
-2025-02-07,BBNG-0017010,B+,Platelets,1,Expired
-2025-02-07,BBNG-0017247,O+,Red blood cells,1,Other documented reason
-2025-02-08,BBNG-0017068,AB-,Platelets,1,Expired
-2025-02-09,BBNG-0017100,A-,Platelets,1,Expired
-2025-02-09,BBNG-0017112,AB+,Whole blood,1,Temperature excursion
-2025-02-09,BBNG-0017268,O+,Platelets,1,Temperature excursion
-2025-02-11,BBNG-0017236,AB+,Platelets,1,Expired
-2025-02-12,BBNG-0017322,AB+,Platelets,1,Expired
-2025-02-12,BBNG-0017362,O-,Platelets,1,Expired
-2025-02-12,BBNG-0017363,O-,Platelets,1,Expired
-2025-02-12,BBNG-0017364,O-,Platelets,1,Expired
-2025-02-12,BBNG-0017365,O-,Platelets,1,Expired
-2025-02-12,BBNG-0017366,O-,Platelets,1,Expired
-2025-02-12,BBNG-0017367,O-,Platelets,1,Expired
-2025-02-13,BBNG-0017399,AB+,Platelets,1,Expired
-2025-02-15,BBNG-0017575,B-,Plasma,1,Temperature excursion
-2025-02-16,BBNG-0017482,A-,Platelets,1,Expired
-2025-02-16,BBNG-0017502,B-,Platelets,1,Expired
-2025-02-16,BBNG-0017503,B-,Platelets,1,Expired
-2025-02-18,BBNG-0017798,A+,Plasma,1,Other documented reason
-2025-02-18,BBNG-0017620,A-,Platelets,1,Expired
-2025-02-18,BBNG-0017671,O+,Platelets,1,Expired
-2025-02-18,BBNG-0017672,O+,Platelets,1,Expired
-2025-02-18,BBNG-0017673,O+,Platelets,1,Expired
-2025-02-18,BBNG-0017674,O+,Platelets,1,Expired
-2025-02-19,BBNG-0017702,B+,Platelets,1,Expired
-2025-02-19,BBNG-0017710,AB+,Platelets,1,Expired
-2025-02-19,BBNG-0017713,AB-,Platelets,1,Expired
-2025-02-20,BBNG-0016300,AB-,Whole blood,1,Expired
-2025-02-21,BBNG-0017797,A+,Platelets,1,Expired
-2025-02-22,BBNG-0017841,A+,Platelets,1,Expired
-2025-02-22,BBNG-0017842,A+,Platelets,1,Expired
-2025-02-22,BBNG-0017843,A+,Platelets,1,Expired
-2025-02-23,BBNG-0017910,B-,Platelets,1,Expired
-2025-02-23,BBNG-0017911,B-,Platelets,1,Expired
-2025-02-23,BBNG-0018045,O+,Red blood cells,1,Damage
-2025-02-24,BBNG-0017974,O-,Platelets,1,Expired
-2025-02-25,BBNG-0018007,O-,Platelets,1,Expired
-2025-02-25,BBNG-0018008,O-,Platelets,1,Expired
-2025-03-01,BBNG-0018126,AB-,Platelets,1,Expired
-2025-03-02,BBNG-0018153,A-,Platelets,1,Expired
-2025-03-02,BBNG-0018172,AB+,Platelets,1,Expired
-2025-03-03,BBNG-0018371,O+,Red blood cells,1,Storage issue
-2025-03-04,BBNG-0018296,B+,Platelets,1,Expired
-2025-03-07,BBNG-0018567,A+,Plasma,1,Damage
-2025-03-07,BBNG-0018454,B+,Red blood cells,1,Storage issue
-2025-03-08,BBNG-0018474,AB-,Platelets,1,Expired
-2025-03-08,BBNG-0018740,O+,Whole blood,1,Damage
-2025-03-09,BBNG-0018529,B-,Platelets,1,Expired
-2025-03-10,BBNG-0018441,A+,Red blood cells,1,Damage
-2025-03-10,BBNG-0018443,A+,Plasma,1,Other documented reason
-2025-03-10,BBNG-0018574,A-,Platelets,1,Expired
-2025-03-10,BBNG-0018575,A-,Platelets,1,Expired
-2025-03-10,BBNG-0018598,B-,Whole blood,1,Storage issue
-2025-03-10,BBNG-0018605,AB+,Platelets,1,Expired
-2025-03-10,BBNG-0018606,AB+,Platelets,1,Expired
-2025-03-10,BBNG-0018653,O+,Platelets,1,Expired
-2025-03-10,BBNG-0018654,O+,Platelets,1,Expired
-2025-03-11,BBNG-0018679,B+,Platelets,1,Expired
-2025-03-11,BBNG-0018680,B+,Platelets,1,Expired
-2025-03-12,BBNG-0018723,A+,Platelets,1,Expired
-2025-03-12,BBNG-0018732,AB+,Platelets,1,Expired
-2025-03-12,BBNG-0018733,AB+,Platelets,1,Expired
-2025-03-12,BBNG-0018899,O+,Whole blood,1,Temperature excursion
-2025-03-14,BBNG-0018921,A+,Whole blood,1,Damage
-2025-03-14,BBNG-0018795,A+,Platelets,1,Expired
-2025-03-14,BBNG-0018861,O+,Red blood cells,1,Damage
-2025-03-15,BBNG-0018834,A+,Platelets,1,Expired
-2025-03-15,BBNG-0018835,A+,Platelets,1,Expired
-2025-03-15,BBNG-0018846,B-,Platelets,1,Expired
-2025-03-15,BBNG-0018847,B-,Platelets,1,Expired
-2025-03-15,BBNG-0018851,AB+,Platelets,1,Expired
-2025-03-16,BBNG-0018889,A-,Platelets,1,Expired
-2025-03-16,BBNG-0018894,AB-,Platelets,1,Expired
-2025-03-16,BBNG-0018916,O-,Platelets,1,Expired
-2025-03-16,BBNG-0018917,O-,Platelets,1,Expired
-2025-03-20,BBNG-0019056,B+,Platelets,1,Expired
-2025-03-20,BBNG-0019057,B+,Platelets,1,Expired
-2025-03-20,BBNG-0019058,B+,Platelets,1,Expired
-2025-03-22,BBNG-0019104,A-,Platelets,1,Expired
-2025-03-22,BBNG-0019105,A-,Platelets,1,Expired
-2025-03-22,BBNG-0019170,B+,Red blood cells,1,Storage issue
-2025-03-22,BBNG-0019137,O-,Platelets,1,Expired
-2025-03-22,BBNG-0019138,O-,Platelets,1,Expired
-2025-03-24,BBNG-0019228,B-,Platelets,1,Expired
-2025-03-25,BBNG-0019434,A-,Red blood cells,1,Other documented reason
-2025-03-25,BBNG-0019269,B-,Platelets,1,Expired
-2025-03-25,BBNG-0019453,AB-,Red blood cells,1,Damage
-2025-03-27,BBNG-0019370,B+,Platelets,1,Expired
-2025-03-27,BBNG-0019374,AB+,Platelets,1,Expired
-2025-03-28,BBNG-0019418,O-,Platelets,1,Expired
-2025-03-30,BBNG-0019522,AB+,Platelets,1,Expired
-2025-03-30,BBNG-0019524,AB-,Platelets,1,Expired
-2025-03-31,BBNG-0019575,A-,Platelets,1,Expired
-2025-03-31,BBNG-0019576,A-,Platelets,1,Expired
-2025-03-31,BBNG-0019588,AB-,Platelets,1,Expired
-2025-04-01,BBNG-0019650,O+,Platelets,1,Expired
-2025-04-03,BBNG-0019709,B-,Platelets,1,Expired
-2025-04-07,BBNG-0019837,O-,Platelets,1,Expired
-2025-04-08,BBNG-0019848,A-,Platelets,1,Expired
-2025-04-09,BBNG-0019912,AB+,Platelets,1,Expired
-2025-04-09,BBNG-0020119,AB+,Platelets,1,Damage
-2025-04-13,BBNG-0020099,A-,Platelets,1,Expired
-2025-04-14,BBNG-0020449,AB+,Plasma,1,Damage
-2025-04-15,BBNG-0020283,AB-,Platelets,1,Expired
-2025-04-16,BBNG-0020345,A-,Platelets,1,Expired
-2025-04-16,BBNG-0020587,AB+,Red blood cells,1,Damage
-2025-04-18,BBNG-0020447,B-,Platelets,1,Expired
-2025-04-18,BBNG-0020531,O+,Red blood cells,1,Temperature excursion
-2025-04-19,BBNG-0020480,A+,Platelets,1,Expired
-2025-04-19,BBNG-0020492,B-,Platelets,1,Expired
-2025-04-20,BBNG-0020555,A+,Platelets,1,Expired
-2025-04-20,BBNG-0020556,A+,Platelets,1,Expired
-2025-04-20,BBNG-0020557,A+,Platelets,1,Expired
-2025-04-20,BBNG-0020558,A+,Platelets,1,Expired
-2025-04-20,BBNG-0020589,AB+,Platelets,1,Expired
-2025-04-21,BBNG-0020631,A+,Platelets,1,Expired
-2025-04-22,BBNG-0020707,O+,Platelets,1,Expired
-2025-04-22,BBNG-0020708,O+,Platelets,1,Expired
-2025-04-23,BBNG-0020759,O+,Platelets,1,Expired
-2025-04-27,BBNG-0020947,A-,Platelets,1,Expired
-2025-04-27,BBNG-0020968,AB-,Platelets,1,Expired
-2025-05-03,BBNG-0021353,B-,Platelets,1,Expired
-2025-05-05,BBNG-0021684,O+,Whole blood,1,Damage
-2025-05-06,BBNG-0021317,A-,Whole blood,1,Other documented reason
-2025-05-08,BBNG-0021642,A-,Platelets,1,Expired
-2025-05-08,BBNG-0021650,AB+,Platelets,1,Expired
-2025-05-08,BBNG-0021651,AB+,Platelets,1,Expired
-2025-05-11,BBNG-0021827,B-,Platelets,1,Expired
-2025-05-12,BBNG-0022162,A+,Red blood cells,1,Other documented reason
-2025-05-12,BBNG-0022154,O+,Platelets,1,Temperature excursion
-2025-05-12,BBNG-0021960,O-,Platelets,1,Expired
-2025-05-13,BBNG-0022177,A+,Red blood cells,1,Damage
-2025-05-13,BBNG-0021997,B+,Platelets,1,Expired
-2025-05-13,BBNG-0022015,AB-,Platelets,1,Expired
-2025-05-14,BBNG-0022065,B+,Platelets,1,Expired
-2025-05-14,BBNG-0022066,B+,Platelets,1,Expired
-2025-05-14,BBNG-0022067,B+,Platelets,1,Expired
-2025-05-17,BBNG-0022486,O+,Plasma,1,Temperature excursion
-2025-05-19,BBNG-0022564,AB+,Plasma,1,Damage
-2025-05-19,BBNG-0022332,AB-,Platelets,1,Expired
-2025-05-20,BBNG-0022386,B+,Platelets,1,Expired
-2025-05-20,BBNG-0022387,B+,Platelets,1,Expired
-2025-05-20,BBNG-0022388,B+,Platelets,1,Expired
-2025-05-21,BBNG-0022451,A-,Platelets,1,Expired
-2025-05-22,BBNG-0022515,AB+,Platelets,1,Expired
-2025-05-22,BBNG-0022516,AB+,Platelets,1,Expired
-2025-05-26,BBNG-0022732,A+,Platelets,1,Expired
-2025-05-27,BBNG-0022826,B-,Platelets,1,Expired
-2025-05-27,BBNG-0022827,B-,Platelets,1,Expired
-2025-05-27,BBNG-0022967,O+,Red blood cells,1,Storage issue
-2025-05-31,BBNG-0023224,A+,Red blood cells,1,Damage
-2025-05-31,BBNG-0023033,AB-,Platelets,1,Expired
-2025-05-31,BBNG-0023034,AB-,Platelets,1,Expired
-2025-05-31,BBNG-0023432,O+,Plasma,1,Storage issue
-2025-06-01,BBNG-0023444,A+,Red blood cells,1,Damage
-2025-06-03,BBNG-0023431,O+,Plasma,1,Temperature excursion
-2025-06-04,BBNG-0023625,A+,Platelets,1,Storage issue
-2025-06-04,BBNG-0023357,A-,Platelets,1,Expired
-2025-06-04,BBNG-0023377,B+,Platelets,1,Expired
-2025-06-04,BBNG-0023378,B+,Platelets,1,Expired
-2025-06-05,BBNG-0023626,A+,Plasma,1,Storage issue
-2025-06-06,BBNG-0023554,A+,Red blood cells,1,Temperature excursion
-2025-06-06,BBNG-0023619,A+,Red blood cells,1,Damage
-2025-06-06,BBNG-0023498,B-,Platelets,1,Expired
-2025-06-06,BBNG-0023817,O-,Platelets,1,Damage
-2025-06-08,BBNG-0023650,AB+,Platelets,1,Expired
-2025-06-08,BBNG-0023651,AB+,Platelets,1,Expired
-2025-06-10,BBNG-0023787,AB-,Platelets,1,Expired
-2025-06-10,BBNG-0023815,O-,Platelets,1,Expired
-2025-06-10,BBNG-0023816,O-,Platelets,1,Expired
-2025-06-12,BBNG-0023976,B+,Red blood cells,1,Storage issue
-2025-06-12,BBNG-0023938,O-,Platelets,1,Expired
-2025-06-13,BBNG-0023949,B-,Platelets,1,Expired
-2025-06-14,BBNG-0023992,AB-,Platelets,1,Expired
-2025-06-15,BBNG-0024120,A+,Red blood cells,1,Damage
-2025-06-15,BBNG-0024069,O-,Platelets,1,Expired
-2025-06-16,BBNG-0024103,B-,Platelets,1,Expired
-2025-06-16,BBNG-0024104,B-,Platelets,1,Expired
-2025-06-16,BBNG-0024008,O+,Red blood cells,1,Damage
-2025-06-19,BBNG-0024179,AB+,Plasma,1,Storage issue
-2025-06-24,BBNG-0024498,B+,Whole blood,1,Storage issue
-2025-06-25,BBNG-0024431,AB+,Platelets,1,Expired
-2025-06-25,BBNG-0024432,AB+,Platelets,1,Expired
-2025-06-25,BBNG-0024433,AB+,Platelets,1,Expired
-2025-06-25,BBNG-0024434,AB-,Platelets,1,Expired
-2025-06-26,BBNG-0023639,B-,Plasma,1,Temperature excursion
-2025-07-07,BBNG-0024820,AB+,Platelets,1,Expired
-2025-07-08,BBNG-0024866,O-,Platelets,1,Expired
-2025-07-12,BBNG-0024949,A-,Platelets,1,Expired
-2025-07-12,BBNG-0024950,A-,Platelets,1,Expired
-2025-07-12,BBNG-0024964,B-,Platelets,1,Expired
-2025-07-13,BBNG-0025002,A+,Platelets,1,Expired
-2025-07-13,BBNG-0025003,A+,Platelets,1,Expired
-2025-07-14,BBNG-0025054,A+,Platelets,1,Expired
-2025-07-15,BBNG-0025112,AB-,Platelets,1,Expired
-2025-07-15,BBNG-0025125,O-,Platelets,1,Expired
-2025-07-17,BBNG-0025268,B+,Whole blood,1,Temperature excursion
-2025-07-21,BBNG-0025407,AB+,Platelets,1,Expired
-2025-07-22,BBNG-0025475,O-,Platelets,1,Expired
-2025-07-23,BBNG-0025502,B-,Platelets,1,Expired
-2025-07-25,BBNG-0025695,B-,Platelets,1,Other documented reason
-2025-07-26,BBNG-0025667,B+,Platelets,1,Temperature excursion
-2025-07-26,BBNG-0025607,AB-,Platelets,1,Expired
-2025-07-26,BBNG-0025709,O+,Platelets,1,Storage issue
-2025-07-27,BBNG-0025665,B+,Platelets,1,Expired
-2025-07-27,BBNG-0025666,B+,Platelets,1,Expired
-2025-07-27,BBNG-0025668,B+,Platelets,1,Expired
-2025-07-27,BBNG-0025669,B+,Platelets,1,Expired
-2025-07-27,BBNG-0025688,O-,Platelets,1,Expired
-2025-07-27,BBNG-0025689,O-,Platelets,1,Expired
-2025-07-29,BBNG-0025713,A-,Platelets,1,Expired
-2025-07-31,BBNG-0025737,A+,Red blood cells,1,Damage
-2025-08-01,BBNG-0025776,AB-,Platelets,1,Expired
-2025-08-04,BBNG-0025832,A+,Platelets,1,Expired
-2025-08-05,BBNG-0025900,O-,Platelets,1,Expired
-2025-08-06,BBNG-0025925,B-,Platelets,1,Expired
-2025-08-07,BBNG-0025974,AB-,Platelets,1,Expired
-2025-08-07,BBNG-0025975,AB-,Platelets,1,Expired
-2025-08-10,BBNG-0026099,B-,Platelets,1,Expired
-2025-08-10,BBNG-0026101,AB+,Platelets,1,Expired
-2025-08-10,BBNG-0026113,O+,Platelets,1,Expired
-2025-08-10,BBNG-0026114,O+,Platelets,1,Expired
-2025-08-10,BBNG-0026115,O+,Platelets,1,Expired
-2025-08-10,BBNG-0026252,O+,Platelets,1,Storage issue
-2025-08-10,BBNG-0026120,O-,Platelets,1,Expired
-2025-08-11,BBNG-0026129,A-,Platelets,1,Expired
-2025-08-12,BBNG-0026289,B+,Red blood cells,1,Temperature excursion
-2025-08-12,BBNG-0026191,O+,Red blood cells,1,Temperature excursion
-2025-08-12,BBNG-0026216,O-,Platelets,1,Expired
-2025-08-14,BBNG-0026229,A+,Plasma,1,Other documented reason
-2025-08-17,BBNG-0026341,A-,Platelets,1,Expired
-2025-08-17,BBNG-0026342,A-,Platelets,1,Expired
-2025-08-17,BBNG-0026353,B+,Platelets,1,Expired
-2025-08-17,BBNG-0026354,B+,Platelets,1,Expired
-2025-08-17,BBNG-0026365,AB+,Platelets,1,Expired
-2025-08-18,BBNG-0026409,B-,Platelets,1,Expired
-2025-08-18,BBNG-0026410,AB-,Platelets,1,Expired
-2025-08-18,BBNG-0026420,O-,Platelets,1,Expired
-2025-08-19,BBNG-0026441,A+,Platelets,1,Expired
-2025-08-19,BBNG-0026442,A+,Platelets,1,Expired
-2025-08-20,BBNG-0026685,O-,Whole blood,1,Storage issue
-2025-08-21,BBNG-0026506,B+,Platelets,1,Expired
-2025-08-21,BBNG-0026507,B+,Platelets,1,Expired
-2025-08-21,BBNG-0026508,B+,Platelets,1,Expired
-2025-08-23,BBNG-0026577,A-,Platelets,1,Expired
-2025-08-23,BBNG-0026591,B-,Platelets,1,Expired
-2025-08-23,BBNG-0026592,B-,Plasma,1,Temperature excursion
-2025-08-25,BBNG-0026726,AB+,Platelets,1,Expired
-2025-08-25,BBNG-0026727,AB+,Platelets,1,Expired
-2025-08-26,BBNG-0026814,AB-,Platelets,1,Expired
-2025-08-26,BBNG-0026815,AB-,Platelets,1,Expired
-2025-08-27,BBNG-0026882,A+,Platelets,1,Expired
-2025-08-27,BBNG-0026898,AB+,Platelets,1,Expired
-2025-08-29,BBNG-0026982,B-,Platelets,1,Expired
-2025-08-30,BBNG-0027108,O+,Red blood cells,1,Temperature excursion
-2025-08-31,BBNG-0027070,AB-,Platelets,1,Expired
-2025-08-31,BBNG-0027071,AB-,Platelets,1,Expired
-2025-08-31,BBNG-0027161,O+,Red blood cells,1,Damage
-2025-09-01,BBNG-0027094,A-,Platelets,1,Expired
-2025-09-01,BBNG-0027118,O+,Plasma,1,Storage issue
-2025-09-03,BBNG-0027296,A+,Whole blood,1,Storage issue
-2025-09-04,BBNG-0027207,O+,Red blood cells,1,Damage
-2025-09-04,BBNG-0027239,O-,Platelets,1,Expired
-2025-09-06,BBNG-0027255,O+,Red blood cells,1,Storage issue
-2025-09-09,BBNG-0027417,O-,Platelets,1,Expired
-2025-09-10,BBNG-0027425,A+,Platelets,1,Expired
-2025-09-11,BBNG-0027461,A+,Platelets,1,Expired
-2025-09-11,BBNG-0027509,B+,Whole blood,1,Storage issue
-2025-09-12,BBNG-0027486,A+,Platelets,1,Expired
-2025-09-12,BBNG-0027493,AB+,Platelets,1,Expired
-2025-09-12,BBNG-0027494,AB-,Platelets,1,Expired
-2025-09-12,BBNG-0027498,O+,Platelets,1,Expired
-2025-09-14,BBNG-0027555,B-,Platelets,1,Expired
-2025-09-14,BBNG-0027556,B-,Platelets,1,Expired
-2025-09-14,BBNG-0027572,O+,Platelets,1,Expired
-2025-09-14,BBNG-0027573,O+,Platelets,1,Expired
-2025-09-15,BBNG-0027580,A+,Platelets,1,Expired
-2025-09-15,BBNG-0027581,A+,Platelets,1,Expired
-2025-09-15,BBNG-0027592,B+,Platelets,1,Expired
-2025-09-15,BBNG-0027593,B+,Platelets,1,Expired
-2025-09-15,BBNG-0027614,O-,Platelets,1,Expired
-2025-09-16,BBNG-0027636,O+,Platelets,1,Expired
-2025-09-16,BBNG-0027637,O+,Platelets,1,Expired
-2025-09-16,BBNG-0027638,O+,Platelets,1,Expired
-2025-09-16,BBNG-0027639,O+,Platelets,1,Expired
-2025-09-17,BBNG-0027660,AB-,Platelets,1,Expired
-2025-09-18,BBNG-0027736,AB+,Red blood cells,1,Temperature excursion
-2025-09-19,BBNG-0027704,B+,Platelets,1,Expired
-2025-09-19,BBNG-0027707,B-,Platelets,1,Expired
-2025-09-19,BBNG-0027709,AB+,Platelets,1,Expired
-2025-09-19,BBNG-0027714,O+,Platelets,1,Expired
-2025-09-19,BBNG-0027715,O+,Platelets,1,Expired
-2025-09-20,BBNG-0027724,A+,Platelets,1,Expired
-2025-09-20,BBNG-0027726,A-,Platelets,1,Expired
-2025-09-21,BBNG-0027747,A+,Platelets,1,Expired
-2025-09-21,BBNG-0027794,B-,Red blood cells,1,Damage
-2025-09-22,BBNG-0027780,A+,Platelets,1,Expired
-2025-09-22,BBNG-0027781,A+,Platelets,1,Expired
-2025-09-22,BBNG-0027782,A+,Platelets,1,Expired
-2025-09-22,BBNG-0027797,B-,Platelets,1,Expired
-2025-09-22,BBNG-0027823,O-,Platelets,1,Expired
-2025-09-23,BBNG-0027949,B+,Platelets,1,Damage
-2025-09-24,BBNG-0027893,O-,Platelets,1,Expired
-2025-09-25,BBNG-0027995,A+,Plasma,1,Damage
-2025-09-25,BBNG-0027905,AB-,Platelets,1,Expired
-2025-09-27,BBNG-0027938,A-,Platelets,1,Expired
-2025-09-28,BBNG-0027942,B+,Red blood cells,1,Temperature excursion
-2025-09-29,BBNG-0028032,A+,Platelets,1,Expired
-2025-09-29,BBNG-0028033,A+,Platelets,1,Expired
-2025-09-29,BBNG-0028034,A+,Platelets,1,Expired
-2025-09-29,BBNG-0028036,A-,Platelets,1,Expired
-2025-10-01,BBNG-0028089,B-,Platelets,1,Expired
-2025-10-01,BBNG-0028092,AB-,Platelets,1,Expired
-2025-10-04,BBNG-0028186,AB-,Platelets,1,Expired
-2025-10-05,BBNG-0028267,A-,Platelets,1,Expired
-2025-10-05,BBNG-0028268,A-,Platelets,1,Expired
-2025-10-05,BBNG-0028281,B-,Platelets,1,Expired
-2025-10-06,BBNG-0028347,A+,Platelets,1,Expired
-2025-10-06,BBNG-0028545,O+,Red blood cells,1,Temperature excursion
-2025-10-07,BBNG-0028418,B-,Platelets,1,Expired
-2025-10-07,BBNG-0028290,AB+,Red blood cells,1,Storage issue
-2025-10-08,BBNG-0028461,A+,Platelets,1,Expired
-2025-10-10,BBNG-0028539,A-,Platelets,1,Expired
-2025-10-10,BBNG-0028544,AB-,Platelets,1,Expired
-2025-10-11,BBNG-0028682,A+,Whole blood,1,Storage issue
-2025-10-11,BBNG-0028602,O+,Platelets,1,Expired
-2025-10-11,BBNG-0028603,O+,Platelets,1,Expired
-2025-10-12,BBNG-0028746,AB+,Whole blood,1,Damage
-2025-10-12,BBNG-0028674,O+,Platelets,1,Expired
-2025-10-12,BBNG-0028675,O+,Platelets,1,Expired
-2025-10-13,BBNG-0028713,AB+,Platelets,1,Expired
-2025-10-16,BBNG-0028931,A+,Whole blood,1,Damage
-2025-10-16,BBNG-0028830,AB-,Platelets,1,Expired
-2025-10-17,BBNG-0027657,AB-,Whole blood,1,Expired
-2025-10-17,BBNG-0027658,AB-,Whole blood,1,Expired
-2025-10-17,BBNG-0027659,AB-,Whole blood,1,Expired
-2025-10-21,BBNG-0028975,B-,Platelets,1,Expired
-2025-10-21,BBNG-0028976,B-,Platelets,1,Expired
-2025-10-21,BBNG-0028977,B-,Platelets,1,Expired
-2025-10-22,BBNG-0029000,A+,Platelets,1,Expired
-2025-10-22,BBNG-0029001,A+,Platelets,1,Expired
-2025-10-22,BBNG-0029008,B+,Platelets,1,Expired
-2025-10-22,BBNG-0029009,B+,Platelets,1,Expired
-2025-10-22,BBNG-0029010,B+,Platelets,1,Expired
-2025-10-22,BBNG-0029050,O+,Whole blood,1,Temperature excursion
-2025-10-24,BBNG-0029186,AB+,Plasma,1,Other documented reason
-2025-10-24,BBNG-0029082,O-,Platelets,1,Expired
-2025-10-26,BBNG-0029135,AB-,Platelets,1,Expired
-2025-10-26,BBNG-0029162,O-,Platelets,1,Expired
-2025-10-27,BBNG-0029171,A-,Platelets,1,Expired
-2025-10-28,BBNG-0029233,B-,Platelets,1,Expired
-2025-10-29,BBNG-0029280,AB+,Platelets,1,Expired
-2025-10-30,BBNG-0029315,B-,Platelets,1,Expired
-2025-10-31,BBNG-0029580,A+,Red blood cells,1,Other documented reason
-2025-11-01,BBNG-0029374,A-,Platelets,1,Expired
-2025-11-01,BBNG-0029391,AB-,Platelets,1,Expired
-2025-11-03,BBNG-0029489,A+,Platelets,1,Expired
-2025-11-03,BBNG-0029490,A+,Platelets,1,Expired
-2025-11-03,BBNG-0029523,AB-,Platelets,1,Expired
-2025-11-03,BBNG-0029555,O+,Platelets,1,Expired
-2025-11-03,BBNG-0029561,O-,Platelets,1,Expired
-2025-11-03,BBNG-0029562,O-,Platelets,1,Expired
-2025-11-04,BBNG-0029576,A+,Red blood cells,1,Damage
-2025-11-04,BBNG-0029612,AB+,Platelets,1,Expired
-2025-11-04,BBNG-0029613,AB+,Platelets,1,Expired
-2025-11-04,BBNG-0029614,AB+,Platelets,1,Expired
-2025-11-04,BBNG-0029615,AB+,Platelets,1,Expired
-2025-11-04,BBNG-0029616,AB+,Platelets,1,Expired
-2025-11-04,BBNG-0029668,O+,Platelets,1,Expired
-2025-11-04,BBNG-0029669,O+,Platelets,1,Expired
-2025-11-05,BBNG-0029581,A+,Red blood cells,1,Temperature excursion
-2025-11-05,BBNG-0029694,A-,Platelets,1,Expired
-2025-11-05,BBNG-0029713,B-,Platelets,1,Expired
-2025-11-06,BBNG-0029776,O+,Platelets,1,Expired
-2025-11-07,BBNG-0029788,O+,Platelets,1,Expired
-2025-11-07,BBNG-0029789,O+,Platelets,1,Expired
-2025-11-08,BBNG-0029896,A+,Red blood cells,1,Temperature excursion
-2025-11-09,BBNG-0029843,B-,Platelets,1,Expired
-2025-11-10,BBNG-0029873,B+,Platelets,1,Expired
-2025-11-10,BBNG-0029748,O-,Whole blood,1,Damage
-2025-11-11,BBNG-0029914,B+,Platelets,1,Expired
-2025-11-11,BBNG-0029916,B+,Plasma,1,Damage
-2025-11-14,BBNG-0030037,O-,Platelets,1,Expired
-2025-11-15,BBNG-0030074,O-,Platelets,1,Expired
-2025-11-16,BBNG-0030084,A+,Platelets,1,Expired
-2025-11-16,BBNG-0030085,A+,Platelets,1,Expired
-2025-11-16,BBNG-0030086,A-,Platelets,1,Expired
-2025-11-16,BBNG-0030132,O-,Platelets,1,Expired
-2025-11-17,BBNG-0030164,AB-,Platelets,1,Expired
-2025-11-19,BBNG-0030345,A+,Red blood cells,1,Damage
-2025-11-20,BBNG-0030278,O+,Platelets,1,Expired
-2025-11-21,BBNG-0030298,AB-,Platelets,1,Expired
-2025-11-21,BBNG-0030306,O-,Platelets,1,Expired
-2025-11-23,BBNG-0030378,O+,Platelets,1,Expired
-2025-11-24,BBNG-0030386,A-,Platelets,1,Expired
-2025-11-24,BBNG-0030397,B-,Platelets,1,Expired
-2025-11-25,BBNG-0030425,A-,Platelets,1,Expired
-2025-11-25,BBNG-0030433,B+,Platelets,1,Expired
-2025-11-25,BBNG-0030434,B+,Platelets,1,Expired
-2025-11-25,BBNG-0030435,B+,Platelets,1,Expired
-2025-11-25,BBNG-0030439,AB+,Platelets,1,Expired
-2025-11-25,BBNG-0030477,O+,Plasma,1,Storage issue
-2025-11-26,BBNG-0030462,B+,Platelets,1,Expired
-2025-11-26,BBNG-0030471,AB-,Platelets,1,Expired
-2025-11-29,BBNG-0030767,B+,Whole blood,1,Other documented reason
-2025-12-02,BBNG-0030679,A-,Platelets,1,Expired
-2025-12-02,BBNG-0030710,AB-,Platelets,1,Expired
-2025-12-03,BBNG-0030781,B+,Platelets,1,Expired
-2025-12-03,BBNG-0030782,B+,Platelets,1,Expired
-2025-12-03,BBNG-0030783,B+,Platelets,1,Expired
-2025-12-05,BBNG-0030845,O-,Platelets,1,Expired
-2025-12-06,BBNG-0030872,AB+,Platelets,1,Expired
-2025-12-06,BBNG-0030873,AB+,Platelets,1,Expired
-2025-12-06,BBNG-0030874,AB+,Platelets,1,Expired
-2025-12-07,BBNG-0030933,AB+,Platelets,1,Expired
-2025-12-07,BBNG-0030935,AB-,Platelets,1,Expired
-2025-12-08,BBNG-0031096,O+,Red blood cells,1,Storage issue
-2025-12-08,BBNG-0030999,O-,Platelets,1,Expired
-2025-12-09,BBNG-0031016,A-,Platelets,1,Expired
-2025-12-09,BBNG-0031033,AB-,Platelets,1,Expired
-2025-12-10,BBNG-0031057,A+,Platelets,1,Expired
-2025-12-10,BBNG-0031068,B-,Platelets,1,Expired
-2025-12-10,BBNG-0031069,B-,Platelets,1,Expired
-2025-12-10,BBNG-0031070,B-,Platelets,1,Expired
-2025-12-10,BBNG-0031071,B-,Platelets,1,Expired
-2025-12-11,BBNG-0031133,O-,Platelets,1,Expired
-2025-12-12,BBNG-0031175,O+,Plasma,1,Other documented reason
-2025-12-13,BBNG-0031152,A+,Platelets,1,Expired
-2025-12-13,BBNG-0031153,A+,Platelets,1,Expired
-2025-12-14,BBNG-0031220,O-,Platelets,1,Expired
-2025-12-15,BBNG-0031252,B-,Platelets,1,Expired
-2025-12-15,BBNG-0031265,O+,Red blood cells,1,Temperature excursion
-2025-12-16,BBNG-0031439,A+,Platelets,1,Storage issue
-2025-12-16,BBNG-0031321,B-,Platelets,1,Expired
-2025-12-16,BBNG-0031326,AB-,Platelets,1,Expired
-2025-12-16,BBNG-0031327,AB-,Platelets,1,Expired
-2025-12-16,BBNG-0031492,O+,Whole blood,1,Damage
-2025-12-16,BBNG-0031344,O+,Red blood cells,1,Storage issue
-2025-12-17,BBNG-0031366,B+,Platelets,1,Expired
-2025-12-17,BBNG-0031385,O+,Platelets,1,Expired
-2025-12-17,BBNG-0031386,O+,Platelets,1,Expired
-2025-12-19,BBNG-0031432,O+,Platelets,1,Expired
-2025-12-20,BBNG-0031445,A-,Platelets,1,Expired
-2025-12-20,BBNG-0031446,A-,Platelets,1,Expired
-2025-12-21,BBNG-0031511,A+,Platelets,1,Expired
-2025-12-21,BBNG-0031651,A-,Red blood cells,1,Damage
-2025-12-22,BBNG-0031567,O-,Platelets,1,Expired
-2025-12-25,BBNG-0031663,AB-,Platelets,1,Expired
-2025-12-25,BBNG-0031672,O-,Platelets,1,Expired
-2025-12-26,BBNG-0031936,O+,Platelets,1,Temperature excursion
-2025-12-27,BBNG-0031714,A+,Platelets,1,Expired
-2025-12-27,BBNG-0031717,A-,Platelets,1,Expired
-2025-12-27,BBNG-0032000,O+,Whole blood,1,Storage issue
-2025-12-28,BBNG-0031795,B-,Platelets,1,Expired
-2025-12-30,BBNG-0031895,A-,Platelets,1,Expired
-2026-01-01,BBNG-0032042,AB-,Platelets,1,Expired
-2026-01-03,BBNG-0032132,B+,Platelets,1,Expired
-2026-01-03,BBNG-0032133,B+,Platelets,1,Expired
-2026-01-03,BBNG-0032141,AB+,Platelets,1,Expired
-2026-01-04,BBNG-0032221,B-,Platelets,1,Expired
-2026-01-04,BBNG-0032234,AB+,Platelets,1,Expired
-2026-01-04,BBNG-0032237,AB-,Platelets,1,Expired
-2026-01-05,BBNG-0032343,A+,Red blood cells,1,Other documented reason
-2026-01-05,BBNG-0032303,B+,Platelets,1,Expired
-2026-01-05,BBNG-0032382,O+,Red blood cells,1,Damage
-2026-01-05,BBNG-0032334,O-,Platelets,1,Expired
-2026-01-06,BBNG-0032359,B+,Platelets,1,Expired
-2026-01-06,BBNG-0032367,AB+,Platelets,1,Expired
-2026-01-06,BBNG-0032368,AB+,Platelets,1,Expired
-2026-01-10,BBNG-0032526,O-,Platelets,1,Expired
-2026-01-11,BBNG-0032572,B-,Whole blood,1,Storage issue
-2026-01-11,BBNG-0032458,B-,Plasma,1,Storage issue
-2026-01-11,BBNG-0032578,AB+,Red blood cells,1,Storage issue
-2026-01-13,BBNG-0032601,A-,Platelets,1,Expired
-2026-01-14,BBNG-0032636,A-,Platelets,1,Expired
-2026-01-14,BBNG-0032826,O+,Platelets,1,Other documented reason
-2026-01-16,BBNG-0032725,A+,Platelets,1,Expired
-2026-01-16,BBNG-0032726,A+,Platelets,1,Expired
-2026-01-16,BBNG-0032727,A+,Platelets,1,Expired
-2026-01-18,BBNG-0032810,B-,Platelets,1,Expired
-2026-01-19,BBNG-0032839,A+,Whole blood,1,Temperature excursion
-2026-01-19,BBNG-0032875,AB-,Platelets,1,Expired
-2026-01-19,BBNG-0032876,AB-,Platelets,1,Expired
-2026-01-19,BBNG-0032877,AB-,Platelets,1,Expired
-2026-01-20,BBNG-0032925,A-,Platelets,1,Expired
-2026-01-20,BBNG-0033093,O+,Whole blood,1,Temperature excursion
-2026-01-21,BBNG-0032987,B-,Platelets,1,Expired
-2026-01-21,BBNG-0032991,AB+,Platelets,1,Expired
-2026-01-21,BBNG-0033008,O-,Platelets,1,Expired
-2026-01-22,BBNG-0033020,B+,Platelets,1,Expired
-2026-01-22,BBNG-0033025,AB+,Platelets,1,Expired
-2026-01-22,BBNG-0033026,AB+,Platelets,1,Expired
-2026-01-23,BBNG-0033231,B+,Red blood cells,1,Storage issue
-2026-01-24,BBNG-0033288,B+,Whole blood,1,Other documented reason
-2026-01-24,BBNG-0033110,O+,Red blood cells,1,Other documented reason
-2026-01-25,BBNG-0033137,A-,Platelets,1,Expired
-2026-01-26,BBNG-0033339,A+,Plasma,1,Damage
-2026-01-26,BBNG-0033312,AB+,Platelets,1,Damage
-2026-01-26,BBNG-0033193,AB-,Platelets,1,Expired
-2026-01-26,BBNG-0033213,O+,Platelets,1,Expired
-2026-01-26,BBNG-0033214,O+,Platelets,1,Expired
-2026-01-26,BBNG-0033215,O+,Platelets,1,Expired
-2026-01-26,BBNG-0033216,O+,Platelets,1,Expired
-2026-01-26,BBNG-0033217,O+,Platelets,1,Expired
-2026-01-26,BBNG-0033218,O+,Platelets,1,Expired
-2026-01-26,BBNG-0033219,O+,Platelets,1,Expired
-2026-01-26,BBNG-0033220,O+,Platelets,1,Expired
-2026-01-27,BBNG-0033246,B-,Platelets,1,Expired
-2026-01-27,BBNG-0033311,AB+,Platelets,1,Storage issue
-2026-01-30,BBNG-0033526,B+,Red blood cells,1,Damage
-2026-01-30,BBNG-0033599,B+,Plasma,1,Storage issue
-2026-01-31,BBNG-0033422,A-,Platelets,1,Expired
-2026-01-31,BBNG-0033431,B-,Platelets,1,Expired
-2026-01-31,BBNG-0033439,AB-,Platelets,1,Expired
-2026-02-01,BBNG-0033514,A-,Platelets,1,Expired
-2026-02-03,BBNG-0033793,A+,Red blood cells,1,Storage issue
-2026-02-03,BBNG-0033703,O+,Platelets,1,Expired
-2026-02-03,BBNG-0033704,O+,Platelets,1,Expired
-2026-02-03,BBNG-0033705,O+,Platelets,1,Expired
-2026-02-03,BBNG-0033706,O+,Platelets,1,Expired
-2026-02-03,BBNG-0033707,O+,Platelets,1,Expired
-2026-02-03,BBNG-0033708,O+,Platelets,1,Expired
-2026-02-04,BBNG-0033760,B+,Platelets,1,Expired
-2026-02-04,BBNG-0033761,B+,Platelets,1,Expired
-2026-02-04,BBNG-0033769,AB+,Platelets,1,Expired
-2026-02-04,BBNG-0033771,AB-,Platelets,1,Expired
-2026-02-05,BBNG-0033818,O-,Platelets,1,Expired
-2026-02-07,BBNG-0033844,B+,Platelets,1,Expired
-2026-02-07,BBNG-0033845,B+,Platelets,1,Expired
-2026-02-07,BBNG-0033846,B+,Platelets,1,Expired
-2026-02-07,BBNG-0034002,O+,Plasma,1,Damage
-2026-02-07,BBNG-0033870,O-,Platelets,1,Expired
-2026-02-08,BBNG-0033941,O-,Platelets,1,Expired
-2026-02-09,BBNG-0034072,A+,Red blood cells,1,Storage issue
-2026-02-09,BBNG-0033956,B+,Platelets,1,Expired
-2026-02-09,BBNG-0033957,B+,Platelets,1,Expired
-2026-02-09,BBNG-0033962,B-,Platelets,1,Expired
-2026-02-09,BBNG-0034007,O-,Platelets,1,Expired
-2026-02-10,BBNG-0034034,AB-,Platelets,1,Expired
-2026-02-10,BBNG-0034200,O+,Whole blood,1,Storage issue
-2026-02-11,BBNG-0034081,A+,Platelets,1,Expired
-2026-02-11,BBNG-0034087,A-,Platelets,1,Expired
-2026-02-11,BBNG-0034229,A-,Plasma,1,Storage issue
-2026-02-11,BBNG-0034109,B-,Platelets,1,Expired
-2026-02-11,BBNG-0034110,B-,Platelets,1,Expired
-2026-02-11,BBNG-0034331,O+,Red blood cells,1,Temperature excursion
-2026-02-12,BBNG-0034140,A+,Platelets,1,Expired
-2026-02-17,BBNG-0034587,O+,Whole blood,1,Damage
-2026-02-19,BBNG-0034503,AB+,Platelets,1,Expired
-2026-02-21,BBNG-0034826,O-,Whole blood,1,Temperature excursion
-2026-02-23,BBNG-0034873,O+,Red blood cells,1,Temperature excursion
-2026-02-23,BBNG-0034710,O-,Platelets,1,Expired
-2026-02-24,BBNG-0034756,AB+,Platelets,1,Expired
-2026-02-24,BBNG-0034758,AB-,Platelets,1,Expired
-2026-02-25,BBNG-0034791,A-,Platelets,1,Expired
-2026-02-25,BBNG-0034792,A-,Platelets,1,Expired
-2026-02-26,BBNG-0034835,A-,Platelets,1,Expired
-2026-02-27,BBNG-0034897,A-,Plasma,1,Damage
-2026-02-27,BBNG-0034994,B+,Red blood cells,1,Temperature excursion
-2026-03-02,BBNG-0035102,B+,Plasma,1,Storage issue
-2026-03-03,BBNG-0035186,AB-,Plasma,1,Temperature excursion
-2026-03-05,BBNG-0035156,B-,Platelets,1,Expired
-2026-03-08,BBNG-0035269,AB-,Platelets,1,Expired
-2026-03-09,BBNG-0035493,B-,Platelets,1,Other documented reason
-2026-03-11,BBNG-0035415,AB+,Platelets,1,Expired
-2026-03-11,BBNG-0035416,AB+,Platelets,1,Expired
-2026-03-12,BBNG-0035457,B+,Plasma,1,Temperature excursion
-2026-03-12,BBNG-0035663,AB+,Whole blood,1,Storage issue
-2026-03-13,BBNG-0035769,O-,Platelets,1,Temperature excursion
-2026-03-14,BBNG-0035795,B+,Plasma,1,Damage
-2026-03-14,BBNG-0035571,O+,Platelets,1,Expired
-2026-03-15,BBNG-0035611,B-,Platelets,1,Expired
-2026-03-15,BBNG-0035864,O+,Plasma,1,Storage issue
-2026-03-17,BBNG-0035951,O+,Whole blood,1,Other documented reason
-2026-03-18,BBNG-0035803,AB+,Platelets,1,Expired
-2026-03-18,BBNG-0035700,O-,Red blood cells,1,Damage
-2026-03-21,BBNG-0035938,B-,Platelets,1,Expired
-2026-03-21,BBNG-0035943,AB-,Platelets,1,Expired
-2026-03-21,BBNG-0035980,O-,Platelets,1,Expired
-2026-03-22,BBNG-0035995,A+,Platelets,1,Expired
-2026-03-24,BBNG-0036180,A+,Whole blood,1,Storage issue
-2026-03-25,BBNG-0036219,B+,Platelets,1,Expired
-2026-03-25,BBNG-0036220,B+,Platelets,1,Expired
-2026-03-25,BBNG-0036221,B+,Platelets,1,Expired
-2026-03-25,BBNG-0036225,B-,Platelets,1,Expired
-2026-03-27,BBNG-0036330,O-,Platelets,1,Expired
-2026-03-28,BBNG-0036339,A+,Platelets,1,Expired
-2026-03-28,BBNG-0036340,A+,Platelets,1,Expired
-2026-03-28,BBNG-0036382,AB+,Platelets,1,Expired
-2026-03-28,BBNG-0036383,AB+,Platelets,1,Expired
-2026-03-29,BBNG-0036431,A-,Platelets,1,Expired
-2026-03-29,BBNG-0036432,A-,Platelets,1,Expired
-2026-03-29,BBNG-0036433,A-,Platelets,1,Expired
-2026-03-29,BBNG-0036480,O-,Platelets,1,Expired
-2026-03-30,BBNG-0036509,B-,Platelets,1,Expired
-2026-03-31,BBNG-0036576,AB-,Platelets,1,Expired
-2026-03-31,BBNG-0036577,AB-,Platelets,1,Expired
-2026-03-31,BBNG-0036578,AB-,Platelets,1,Expired
-2026-03-31,BBNG-0036579,AB-,Platelets,1,Expired
-2026-04-03,BBNG-0036786,A-,Platelets,1,Expired
-2026-04-04,BBNG-0037076,A+,Red blood cells,1,Temperature excursion
-2026-04-04,BBNG-0036840,A+,Platelets,1,Expired
-2026-04-04,BBNG-0036841,A+,Platelets,1,Expired
-2026-04-04,BBNG-0036842,A+,Platelets,1,Expired
-2026-04-05,BBNG-0036932,AB-,Platelets,1,Expired
-2026-04-05,BBNG-0036933,AB-,Platelets,1,Expired
-2026-04-06,BBNG-0037007,B+,Platelets,1,Expired
-2026-04-07,BBNG-0037088,B+,Platelets,1,Expired
-2026-04-07,BBNG-0037089,B+,Platelets,1,Expired
-2026-04-07,BBNG-0037090,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037156,A+,Platelets,1,Expired
-2026-04-08,BBNG-0037157,A+,Platelets,1,Expired
-2026-04-08,BBNG-0037158,A+,Platelets,1,Expired
-2026-04-08,BBNG-0037159,A+,Platelets,1,Expired
-2026-04-08,BBNG-0037160,A+,Platelets,1,Expired
-2026-04-08,BBNG-0037161,A+,Platelets,1,Expired
-2026-04-08,BBNG-0037188,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037189,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037190,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037191,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037192,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037193,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037194,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037195,B+,Platelets,1,Expired
-2026-04-08,BBNG-0037226,O+,Platelets,1,Expired
-2026-04-11,BBNG-0037315,AB+,Platelets,1,Expired
-2026-04-11,BBNG-0037341,O+,Platelets,1,Expired
-2026-04-11,BBNG-0037342,O+,Platelets,1,Expired
-2026-04-11,BBNG-0037343,O+,Platelets,1,Expired
-2026-04-12,BBNG-0037406,A+,Whole blood,1,Storage issue
-2026-04-13,BBNG-0037587,O+,Red blood cells,1,Damage
-2026-04-15,BBNG-0037555,B+,Platelets,1,Expired
-2026-04-15,BBNG-0037556,B+,Platelets,1,Expired
-2026-04-15,BBNG-0037557,B+,Platelets,1,Expired
-2026-04-15,BBNG-0037558,B+,Platelets,1,Expired
-2026-04-15,BBNG-0037559,B+,Platelets,1,Expired
-2026-04-15,BBNG-0037560,B+,Platelets,1,Expired
-2026-04-15,BBNG-0037561,B+,Platelets,1,Expired
-2026-04-15,BBNG-0037571,AB-,Platelets,1,Expired
-2026-04-16,BBNG-0037602,A-,Platelets,1,Expired
-2026-04-16,BBNG-0037633,O-,Platelets,1,Expired
-2026-04-20,BBNG-0037919,B+,Whole blood,1,Damage
-2026-04-21,BBNG-0037890,O-,Platelets,1,Expired
-2026-04-21,BBNG-0037891,O-,Platelets,1,Expired
-2026-04-24,BBNG-0038025,B-,Platelets,1,Expired
-2026-04-25,BBNG-0038160,A+,Red blood cells,1,Temperature excursion
-2026-04-25,BBNG-0038065,A-,Platelets,1,Expired
-2026-04-25,BBNG-0038079,AB+,Platelets,1,Expired
-2026-04-25,BBNG-0038080,AB+,Platelets,1,Expired
-2026-04-26,BBNG-0038127,AB+,Platelets,1,Expired
-2026-04-26,BBNG-0038149,O-,Platelets,1,Expired
-2026-04-26,BBNG-0038150,O-,Platelets,1,Expired
-2026-04-26,BBNG-0038151,O-,Platelets,1,Expired
-2026-04-28,BBNG-0038212,B-,Platelets,1,Expired
-2026-04-29,BBNG-0038233,A+,Platelets,1,Expired
-2026-04-30,BBNG-0038316,A+,Platelets,1,Expired
-2026-04-30,BBNG-0038317,A+,Platelets,1,Expired
-2026-04-30,BBNG-0038098,O-,Red blood cells,1,Storage issue
-2026-05-01,BBNG-0038330,A-,Platelets,1,Expired
-2026-05-01,BBNG-0038331,A-,Platelets,1,Expired
-2026-05-01,BBNG-0038381,AB+,Red blood cells,1,Storage issue
-2026-05-01,BBNG-0038345,AB-,Platelets,1,Expired
-2026-05-01,BBNG-0038346,AB-,Platelets,1,Expired
-2026-05-04,BBNG-0038470,B-,Platelets,1,Expired
-2026-05-04,BBNG-0037971,O-,Red blood cells,1,Storage issue
-2026-05-05,BBNG-0038531,B+,Platelets,1,Expired
-2026-05-05,BBNG-0038532,B+,Platelets,1,Expired
-2026-05-05,BBNG-0038533,B+,Platelets,1,Expired
-2026-05-05,BBNG-0038534,B+,Platelets,1,Expired
-2026-05-05,BBNG-0038537,AB+,Platelets,1,Expired
-2026-05-05,BBNG-0038538,AB+,Platelets,1,Expired
-2026-05-06,BBNG-0038608,B-,Platelets,1,Expired
-2026-05-07,BBNG-0038711,A+,Whole blood,1,Storage issue
-2026-05-07,BBNG-0038745,O+,Whole blood,1,Temperature excursion
-2026-05-09,BBNG-0038680,A-,Platelets,1,Expired
-2026-05-10,BBNG-0038757,O-,Platelets,1,Expired
-2026-05-10,BBNG-0038758,O-,Platelets,1,Expired
-2026-05-15,BBNG-0039163,A+,Whole blood,1,Temperature excursion
-2026-05-16,BBNG-0039043,O-,Platelets,1,Expired
-2026-05-19,BBNG-0039176,A+,Platelets,1,Expired
-2026-05-19,BBNG-0039210,AB+,Platelets,1,Expired
-2026-05-19,BBNG-0039211,AB+,Platelets,1,Expired
-2026-05-20,BBNG-0039256,A+,Platelets,1,Expired
-2026-05-20,BBNG-0039272,AB-,Platelets,1,Expired
-2026-05-21,BBNG-0039295,A+,Platelets,1,Expired
-2026-05-21,BBNG-0039304,B-,Platelets,1,Expired
-2026-05-22,BBNG-0039615,A+,Red blood cells,1,Temperature excursion
-2026-05-22,BBNG-0039339,B-,Platelets,1,Expired
-2026-05-25,BBNG-0039571,AB-,Platelets,1,Expired
-2026-05-26,BBNG-0039655,AB-,Platelets,1,Expired
-2026-05-29,BBNG-0039965,O+,Red blood cells,1,Other documented reason
-2026-05-30,BBNG-0039857,B+,Platelets,1,Expired
-2026-05-31,BBNG-0039940,B+,Platelets,1,Expired
-2026-06-03,BBNG-0040161,AB-,Platelets,1,Expired
-2026-06-05,BBNG-0040232,O-,Platelets,1,Expired
-2026-06-07,BBNG-0040296,A+,Platelets,1,Expired
-2026-06-07,BBNG-0040297,A+,Platelets,1,Expired
-2026-06-07,BBNG-0040386,O+,Red blood cells,1,Damage
-2026-06-08,BBNG-0040361,B+,Platelets,1,Expired
-2026-06-08,BBNG-0040375,AB-,Platelets,1,Expired
-2026-06-08,BBNG-0040396,O-,Platelets,1,Expired
-2026-06-09,BBNG-0040409,A-,Platelets,1,Expired
-2026-06-09,BBNG-0040427,B+,Platelets,1,Expired
-2026-06-10,BBNG-0040482,B+,Platelets,1,Expired
-2026-06-10,BBNG-0040485,B-,Platelets,1,Expired
-2026-06-11,BBNG-0040523,B+,Platelets,1,Expired
-2026-06-12,BBNG-0040538,O-,Whole blood,1,Damage
-2026-06-13,BBNG-0040590,AB-,Platelets,1,Expired
-2026-06-17,BBNG-0040770,O-,Platelets,1,Expired
-2026-06-18,BBNG-0040798,AB+,Platelets,1,Expired
-2026-06-18,BBNG-0040919,AB+,Platelets,1,Storage issue
-2026-06-18,BBNG-0040825,O-,Platelets,1,Expired
-2026-06-20,BBNG-0041148,B+,Red blood cells,1,Storage issue
-2026-06-20,BBNG-0040918,AB+,Platelets,1,Expired
-2026-06-21,BBNG-0040968,A-,Platelets,1,Expired
-2026-06-21,BBNG-0041225,B+,Whole blood,1,Temperature excursion
-2026-06-21,BBNG-0040993,AB-,Platelets,1,Expired
-2026-06-22,BBNG-0041236,B+,Platelets,1,Storage issue
-2026-06-22,BBNG-0041179,O+,Red blood cells,1,Other documented reason
-2026-06-23,BBNG-0041242,B-,Whole blood,1,Storage issue
-2026-06-24,BBNG-0041291,O-,Platelets,1,Expired
-2026-06-25,BBNG-0041328,B-,Platelets,1,Expired
-2026-06-25,BBNG-0041329,B-,Platelets,1,Expired
-2026-06-25,BBNG-0041330,B-,Platelets,1,Expired
-2026-06-26,BBNG-0041380,B-,Platelets,1,Expired
-2026-06-28,BBNG-0041575,A+,Red blood cells,1,Storage issue
-2026-06-29,BBNG-0041507,A-,Platelets,1,Expired
-2026-06-29,BBNG-0041508,A-,Platelets,1,Expired
-2026-06-30,BBNG-0041609,AB+,Platelets,1,Expired
-2026-06-30,BBNG-0041717,O+,Whole blood,1,Damage
-2026-06-30,BBNG-0041628,O+,Red blood cells,1,Damage
-2026-06-30,BBNG-0041643,O+,Platelets,1,Expired
-2026-06-30,BBNG-0041644,O+,Platelets,1,Expired
-2026-07-01,BBNG-0041676,AB+,Platelets,1,Expired
-2026-07-01,BBNG-0041677,AB-,Platelets,1,Expired
-2026-07-01,BBNG-0041678,AB-,Platelets,1,Expired
-2026-07-01,BBNG-0041679,AB-,Platelets,1,Expired
-2026-07-02,BBNG-0041715,AB+,Platelets,1,Expired
-2026-07-02,BBNG-0041716,AB+,Platelets,1,Expired
-2026-07-04,BBNG-0041990,B+,Whole blood,1,Storage issue
-2026-07-04,BBNG-0041790,O+,Platelets,1,Expired
-2026-07-04,BBNG-0041791,O+,Platelets,1,Expired
-2026-07-04,BBNG-0041792,O+,Platelets,1,Expired
-2026-07-04,BBNG-0041793,O+,Platelets,1,Expired
-2026-07-04,BBNG-0041794,O+,Platelets,1,Expired
-2026-07-04,BBNG-0041795,O+,Platelets,1,Expired
-2026-07-04,BBNG-0041796,O+,Platelets,1,Expired
-2026-07-05,BBNG-0041860,A+,Whole blood,1,Storage issue
-2026-07-05,BBNG-0041836,B-,Platelets,1,Expired
-2026-07-06,BBNG-0041954,O+,Whole blood,1,Storage issue
-2026-07-08,BBNG-0042110,A+,Red blood cells,1,Damage
-2026-07-11,BBNG-0042147,AB-,Platelets,1,Expired
-2026-07-11,BBNG-0042148,AB-,Platelets,1,Expired
-2026-07-11,BBNG-0042149,AB-,Platelets,1,Expired
-2026-07-12,BBNG-0042209,B+,Platelets,1,Expired
-2026-07-13,BBNG-0042306,B+,Platelets,1,Expired
-2026-07-13,BBNG-0042307,B+,Platelets,1,Expired
-2026-07-13,BBNG-0042334,O+,Platelets,1,Expired
-2026-07-13,BBNG-0042335,O+,Platelets,1,Expired
-2026-07-13,BBNG-0042336,O+,Platelets,1,Expired
-2026-07-13,BBNG-0042337,O+,Platelets,1,Expired
-2026-07-14,BBNG-0042386,A-,Platelets,1,Expired
-2026-07-16,BBNG-0042585,O-,Platelets,1,Expired
-2026-07-19,BBNG-0042687,A-,Platelets,1,Expired
-2026-07-19,BBNG-0042688,A-,Platelets,1,Expired
-2026-07-19,BBNG-0042689,A-,Platelets,1,Expired
-2026-07-21,BBNG-0043000,A+,Whole blood,1,Other documented reason
-2026-07-21,BBNG-0042875,O-,Platelets,1,Expired
-2026-07-22,BBNG-0043091,A+,Plasma,1,Damage
-2026-07-22,BBNG-0042974,B+,Red blood cells,1,Damage
-2026-07-22,BBNG-0042919,AB-,Platelets,1,Expired
-2026-07-22,BBNG-0042948,O-,Platelets,1,Expired
-2026-07-23,BBNG-0042905,B+,Red blood cells,1,Damage
-2026-07-23,BBNG-0042874,O-,Red blood cells,1,Storage issue
-2026-07-26,BBNG-0043086,A+,Platelets,1,Expired
-2026-07-26,BBNG-0043087,A+,Platelets,1,Expired
-2026-07-27,BBNG-0043207,O+,Platelets,1,Expired
-2026-07-27,BBNG-0043208,O+,Platelets,1,Expired
-2026-07-28,BBNG-0043217,A-,Platelets,1,Expired
-2026-07-28,BBNG-0043218,A-,Platelets,1,Expired
-2026-07-28,BBNG-0043238,AB-,Platelets,1,Expired
-2026-07-28,BBNG-0043256,O-,Platelets,1,Expired
-2026-07-28,BBNG-0043257,O-,Platelets,1,Expired
-2026-07-29,BBNG-0043287,A-,Platelets,1,Expired
-2026-07-29,BBNG-0043288,A-,Platelets,1,Expired
-2026-07-29,BBNG-0043311,AB-,Platelets,1,Expired
-2026-07-29,BBNG-0043565,O+,Whole blood,1,Storage issue
-2026-08-01,BBNG-0043462,AB+,Platelets,1,Expired
-2026-08-01,BBNG-0043463,AB+,Platelets,1,Expired
-2026-08-01,BBNG-0043464,AB+,Platelets,1,Expired
-2026-08-01,BBNG-0043465,AB+,Platelets,1,Expired
-2026-08-01,BBNG-0043466,AB+,Platelets,1,Expired
-2026-08-01,BBNG-0043467,AB+,Platelets,1,Expired
-2026-08-02,BBNG-0043500,A-,Plasma,1,Damage
-2026-08-02,BBNG-0043531,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043649,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043650,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043651,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043652,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043653,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043654,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043655,B+,Platelets,1,Expired
-2026-08-03,BBNG-0043534,B+,Plasma,1,Damage
-2026-08-03,BBNG-0043659,B-,Platelets,1,Expired
-2026-08-04,BBNG-0043745,B+,Platelets,1,Expired
-2026-08-04,BBNG-0043746,B+,Platelets,1,Expired
-2026-08-06,BBNG-0043899,AB+,Platelets,1,Expired
-2026-08-10,BBNG-0044107,A-,Platelets,1,Expired
-2026-08-10,BBNG-0044120,AB-,Platelets,1,Expired
-2026-08-11,BBNG-0044155,A+,Platelets,1,Expired
-2026-08-11,BBNG-0044156,A+,Platelets,1,Expired
-2026-08-11,BBNG-0044163,A-,Platelets,1,Expired
-2026-08-11,BBNG-0044181,AB-,Platelets,1,Expired
-2026-08-12,BBNG-0044095,A+,Red blood cells,1,Temperature excursion
-2026-08-12,BBNG-0044248,A+,Platelets,1,Expired
-2026-08-12,BBNG-0044280,AB+,Platelets,1,Expired
-2026-08-12,BBNG-0044281,AB+,Platelets,1,Expired
-2026-08-13,BBNG-0044150,A+,Red blood cells,1,Damage
-2026-08-13,BBNG-0044327,A+,Platelets,1,Expired
-2026-08-13,BBNG-0044329,B+,Platelets,1,Expired
-2026-08-13,BBNG-0044330,B+,Platelets,1,Expired
-2026-08-13,BBNG-0044331,B+,Platelets,1,Expired
-2026-08-14,BBNG-0044363,B-,Platelets,1,Expired
-2026-08-14,BBNG-0044387,O+,Platelets,1,Expired
-2026-08-14,BBNG-0044388,O+,Platelets,1,Expired
-2026-08-14,BBNG-0044389,O+,Platelets,1,Expired
-2026-08-15,BBNG-0044393,A+,Platelets,1,Expired
-2026-08-15,BBNG-0044394,A+,Platelets,1,Expired
-2026-08-15,BBNG-0044395,A+,Platelets,1,Expired
-2026-08-15,BBNG-0044396,A+,Platelets,1,Expired
-2026-08-15,BBNG-0044410,B-,Platelets,1,Expired
-2026-08-15,BBNG-0044411,B-,Platelets,1,Expired
-2026-08-15,BBNG-0044412,B-,Platelets,1,Expired
-2026-08-15,BBNG-0044426,O+,Platelets,1,Expired
-2026-08-15,BBNG-0044427,O+,Platelets,1,Expired
-2026-08-15,BBNG-0044434,O-,Platelets,1,Expired
-2026-08-16,BBNG-0044457,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044458,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044459,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044460,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044461,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044462,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044463,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044464,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044465,O+,Platelets,1,Expired
-2026-08-16,BBNG-0044466,O+,Platelets,1,Expired
-2026-08-18,BBNG-0044527,AB+,Platelets,1,Expired
-2026-08-19,BBNG-0044577,O-,Platelets,1,Expired
-2026-08-20,BBNG-0044592,B+,Plasma,1,Other documented reason
-2026-08-21,BBNG-0044609,B-,Platelets,1,Expired
-2026-08-21,BBNG-0044622,O+,Platelets,1,Expired
-2026-08-21,BBNG-0044625,O-,Platelets,1,Expired
-2026-08-22,BBNG-0044284,AB-,Whole blood,1,Temperature excursion
-2026-08-22,BBNG-0044640,AB-,Platelets,1,Expired
-2026-08-23,BBNG-0044743,A+,Whole blood,1,Damage
-2026-08-23,BBNG-0044670,A+,Platelets,1,Expired
-2026-08-24,BBNG-0044699,A+,Platelets,1,Expired
-2026-08-24,BBNG-0044766,O+,Red blood cells,1,Other documented reason
-2026-08-27,BBNG-0044785,AB+,Platelets,1,Expired
-2026-08-29,BBNG-0045045,O+,Platelets,1,Temperature excursion
-2026-08-30,BBNG-0044880,B+,Platelets,1,Expired
-2026-08-30,BBNG-0044881,B+,Platelets,1,Expired
-2026-08-30,BBNG-0044884,AB+,Platelets,1,Expired
-2026-08-30,BBNG-0044885,AB+,Platelets,1,Expired
-2026-08-31,BBNG-0044920,B+,Platelets,1,Expired
-2026-09-01,BBNG-0045003,O-,Platelets,1,Expired
-2026-09-02,BBNG-0045018,B-,Platelets,1,Expired
-2026-09-06,BBNG-0045137,O-,Platelets,1,Expired
-2026-09-06,BBNG-0045138,O-,Platelets,1,Expired
-2026-09-07,BBNG-0045141,A+,Platelets,1,Expired
-2026-09-07,BBNG-0045142,A+,Platelets,1,Expired
-2026-09-07,BBNG-0045143,A+,Platelets,1,Expired
-2026-09-07,BBNG-0045144,A+,Platelets,1,Expired
-2026-09-09,BBNG-0045223,A-,Platelets,1,Expired
-2026-09-09,BBNG-0045224,A-,Platelets,1,Expired
-2026-09-09,BBNG-0045225,A-,Platelets,1,Expired
-2026-09-09,BBNG-0045251,AB+,Platelets,1,Expired
-2026-09-10,BBNG-0045318,AB-,Platelets,1,Expired
-2026-09-11,BBNG-0045548,O+,Plasma,1,Storage issue
-2026-09-13,BBNG-0045503,AB-,Platelets,1,Expired
-2026-09-14,BBNG-0045743,A+,Red blood cells,1,Other documented reason
-2026-09-14,BBNG-0045583,A-,Platelets,1,Expired
-2026-09-14,BBNG-0045584,A-,Platelets,1,Expired
-2026-09-16,BBNG-0045808,O-,Platelets,1,Expired
-2026-09-17,BBNG-0045844,B+,Platelets,1,Expired
-2026-09-17,BBNG-0045858,AB+,Platelets,1,Expired
-2026-09-17,BBNG-0045859,AB+,Platelets,1,Expired
-2026-09-18,BBNG-0045896,B+,Platelets,1,Expired
-2026-09-18,BBNG-0045876,O+,Plasma,1,Storage issue
-2026-09-19,BBNG-0045936,AB-,Platelets,1,Expired
-2026-09-19,BBNG-0045948,O+,Red blood cells,1,Damage
-2026-09-20,BBNG-0045801,O+,Plasma,1,Other documented reason
-2026-09-21,BBNG-0046028,A-,Platelets,1,Expired
-2026-09-21,BBNG-0046040,B+,Platelets,1,Expired
-2026-09-21,BBNG-0046043,B-,Platelets,1,Expired
-2026-09-21,BBNG-0045945,O+,Red blood cells,1,Damage
-2026-09-22,BBNG-0046201,A-,Platelets,1,Temperature excursion
-2026-09-22,BBNG-0046088,B-,Platelets,1,Expired
-2026-09-22,BBNG-0046111,O-,Platelets,1,Expired
-2026-09-23,BBNG-0046136,B+,Platelets,1,Expired
-2026-09-23,BBNG-0046137,B+,Platelets,1,Expired
-2026-09-23,BBNG-0046138,B+,Platelets,1,Expired
-2026-09-23,BBNG-0046139,B+,Platelets,1,Expired
-2026-09-23,BBNG-0046140,B+,Platelets,1,Expired
-2026-09-23,BBNG-0046225,O+,Platelets,1,Temperature excursion
-2026-09-24,BBNG-0046173,B-,Platelets,1,Expired
-2026-09-24,BBNG-0046176,AB-,Platelets,1,Expired
-2026-09-25,BBNG-0046199,O-,Platelets,1,Expired
-2026-09-26,BBNG-0046202,A-,Platelets,1,Expired
-2026-09-28,BBNG-0046182,A-,Whole blood,1,Damage
-2026-09-28,BBNG-0046321,O+,Platelets,1,Expired
-2026-09-28,BBNG-0046322,O+,Platelets,1,Expired
-2026-09-28,BBNG-0046323,O+,Platelets,1,Expired
-2026-09-29,BBNG-0046338,A+,Platelets,1,Expired
-2026-09-29,BBNG-0046339,A+,Platelets,1,Expired
-2026-09-29,BBNG-0046340,A+,Platelets,1,Expired
-2026-09-29,BBNG-0046371,O+,Platelets,1,Expired
-2026-09-29,BBNG-0046372,O+,Platelets,1,Expired
-2026-09-29,BBNG-0046373,O+,Platelets,1,Expired
-2026-09-29,BBNG-0046374,O+,Platelets,1,Expired
-2026-09-29,BBNG-0046375,O+,Platelets,1,Expired
-2026-09-29,BBNG-0046376,O+,Platelets,1,Expired
-2026-09-29,BBNG-0046377,O+,Platelets,1,Expired
-2026-09-30,BBNG-0046433,O+,Platelets,1,Expired
-2026-10-01,BBNG-0046445,AB-,Platelets,1,Expired
-2026-10-02,BBNG-0046620,B-,Red blood cells,1,Storage issue
-2026-10-02,BBNG-0046494,O-,Platelets,1,Expired
-2026-10-03,BBNG-0046516,B+,Platelets,1,Expired
-2026-10-03,BBNG-0046517,B+,Platelets,1,Expired
-2026-10-03,BBNG-0046518,B+,Platelets,1,Expired
-2026-10-03,BBNG-0046519,AB+,Platelets,1,Expired
-2026-10-03,BBNG-0046520,AB+,Platelets,1,Expired
-2026-10-03,BBNG-0046521,AB+,Platelets,1,Expired
-2026-10-03,BBNG-0046522,AB+,Platelets,1,Expired
-2026-10-03,BBNG-0046523,AB+,Platelets,1,Expired
-2026-10-04,BBNG-0046569,A-,Platelets,1,Expired
-2026-10-04,BBNG-0046634,O+,Red blood cells,1,Temperature excursion
-2026-10-05,BBNG-0046612,A+,Platelets,1,Expired
-2026-10-05,BBNG-0046627,AB-,Platelets,1,Expired
-2026-10-06,BBNG-0046653,A-,Platelets,1,Expired
-2026-10-06,BBNG-0046659,B-,Platelets,1,Expired
-2026-10-06,BBNG-0046663,AB+,Red blood cells,1,Temperature excursion
-2026-10-07,BBNG-0046712,O+,Platelets,1,Expired
-2026-10-07,BBNG-0046713,O+,Platelets,1,Expired
-2026-10-07,BBNG-0046714,O+,Platelets,1,Expired
-2026-10-07,BBNG-0046715,O+,Platelets,1,Expired
-2026-10-09,BBNG-0047056,O+,Whole blood,1,Temperature excursion
-2026-10-10,BBNG-0046824,B+,Platelets,1,Expired
-2026-10-10,BBNG-0046825,B+,Platelets,1,Expired
-2026-10-11,BBNG-0046884,B+,Platelets,1,Expired
-2026-10-11,BBNG-0046890,B-,Platelets,1,Expired
-2026-10-11,BBNG-0046891,B-,Platelets,1,Expired
-2026-10-11,BBNG-0046892,B-,Platelets,1,Expired
-2026-10-11,BBNG-0046901,AB+,Platelets,1,Expired
-2026-10-11,BBNG-0046902,AB+,Platelets,1,Expired
-2026-10-12,BBNG-0047087,A+,Whole blood,1,Storage issue
-2026-10-12,BBNG-0046944,A+,Platelets,1,Expired
-2026-10-12,BBNG-0046945,A+,Platelets,1,Expired
-2026-10-12,BBNG-0046946,A+,Platelets,1,Expired
-2026-10-12,BBNG-0046947,A+,Platelets,1,Expired
-2026-10-12,BBNG-0046948,A+,Platelets,1,Expired
-2026-10-12,BBNG-0046949,A+,Platelets,1,Expired
-2026-10-12,BBNG-0047038,B+,Whole blood,1,Damage
-2026-10-12,BBNG-0046961,B+,Platelets,1,Expired
-2026-10-12,BBNG-0046972,AB-,Platelets,1,Expired
-2026-10-12,BBNG-0047011,O-,Platelets,1,Expired
-2026-10-12,BBNG-0047012,O-,Platelets,1,Expired
-2026-10-14,BBNG-0047096,A-,Platelets,1,Expired
-2026-10-16,BBNG-0047201,A+,Red blood cells,1,Temperature excursion
-2026-10-16,BBNG-0047234,O+,Red blood cells,1,Temperature excursion
-2026-10-17,BBNG-0047225,AB-,Platelets,1,Expired
-2026-10-18,BBNG-0047284,O-,Platelets,1,Expired
-2026-10-19,BBNG-0047329,O-,Platelets,1,Expired
-2026-10-20,BBNG-0047486,O+,Platelets,1,Storage issue
-2026-10-22,BBNG-0046687,A-,Plasma,1,Storage issue
-2026-10-24,BBNG-0047601,A+,Platelets,1,Temperature excursion
-2026-10-24,BBNG-0047522,AB+,Platelets,1,Expired
-2026-10-25,BBNG-0047539,A+,Platelets,1,Expired
-2026-10-25,BBNG-0047548,AB-,Platelets,1,Expired
-2026-10-27,BBNG-0047609,B-,Platelets,1,Expired
-2026-10-27,BBNG-0047610,B-,Platelets,1,Expired
-2026-10-27,BBNG-0047611,B-,Platelets,1,Expired
-2026-10-27,BBNG-0047685,O+,Red blood cells,1,Temperature excursion
-2026-10-28,BBNG-0047646,B+,Platelets,1,Expired
-2026-10-29,BBNG-0047672,B+,Platelets,1,Expired
-2026-10-29,BBNG-0047673,B+,Platelets,1,Expired
-2026-10-29,BBNG-0047674,B+,Platelets,1,Expired
-2026-10-30,BBNG-0047808,B+,Red blood cells,1,Temperature excursion
-2026-10-30,BBNG-0047974,O+,Whole blood,1,Temperature excursion
+2024-01-06,BBNG-0000125,B-,Platelets,1,Expired
+2024-01-06,BBNG-0000126,B-,Platelets,1,Expired
+2024-01-06,BBNG-0000127,B-,Platelets,1,Expired
+2024-01-06,BBNG-0000155,AB-,Platelets,1,Expired
+2024-01-06,BBNG-0000258,O-,Platelets,1,Expired
+2024-01-06,BBNG-0000259,O-,Platelets,1,Expired
+2024-01-07,BBNG-0000291,O+,Platelets,1,Expired
+2024-01-07,BBNG-0000292,O+,Platelets,1,Expired
+2024-01-07,BBNG-0000293,O+,Platelets,1,Expired
+2024-01-08,BBNG-0000310,AB+,Platelets,1,Expired
+2024-01-08,BBNG-0000311,AB+,Platelets,1,Expired
+2024-01-08,BBNG-0000312,AB+,Platelets,1,Expired
+2024-01-09,BBNG-0000331,A+,Platelets,1,Expired
+2024-01-09,BBNG-0000332,A+,Platelets,1,Expired
+2024-01-09,BBNG-0000333,A+,Platelets,1,Expired
+2024-01-09,BBNG-0000252,O-,Whole blood,1,Damage
+2024-01-10,BBNG-0000356,A-,Platelets,1,Expired
+2024-01-10,BBNG-0000357,A-,Platelets,1,Expired
+2024-01-10,BBNG-0000487,AB+,Red blood cells,1,Damage
+2024-01-11,BBNG-0000538,B+,Whole blood,1,Other documented reason
+2024-01-16,BBNG-0000621,B-,Platelets,1,Expired
+2024-01-16,BBNG-0000658,O-,Platelets,1,Expired
+2024-01-16,BBNG-0000659,O-,Platelets,1,Expired
+2024-01-17,BBNG-0000687,B-,Platelets,1,Expired
+2024-01-18,BBNG-0000900,A+,Whole blood,1,Storage issue
+2024-01-18,BBNG-0000752,AB-,Platelets,1,Expired
+2024-01-21,BBNG-0000965,A+,Whole blood,1,Temperature excursion
+2024-01-23,BBNG-0000975,B+,Platelets,1,Expired
+2024-01-23,BBNG-0001002,O+,Platelets,1,Expired
+2024-01-23,BBNG-0001003,O+,Platelets,1,Expired
+2024-01-24,BBNG-0001015,B+,Platelets,1,Expired
+2024-01-25,BBNG-0001035,AB-,Platelets,1,Expired
+2024-01-25,BBNG-0001036,AB-,Platelets,1,Expired
+2024-01-25,BBNG-0001114,O+,Red blood cells,1,Storage issue
+2024-01-29,BBNG-0001139,A-,Platelets,1,Expired
+2024-01-29,BBNG-0001140,A-,Platelets,1,Expired
+2024-01-29,BBNG-0001141,A-,Platelets,1,Expired
+2024-01-29,BBNG-0001165,AB+,Platelets,1,Expired
+2024-01-29,BBNG-0001183,O+,Platelets,1,Expired
+2024-01-29,BBNG-0001184,O+,Platelets,1,Expired
+2024-01-29,BBNG-0001185,O-,Platelets,1,Expired
+2024-01-29,BBNG-0001186,O-,Platelets,1,Expired
+2024-02-03,BBNG-0001558,A+,Red blood cells,1,Damage
+2024-02-04,BBNG-0001395,B-,Platelets,1,Expired
+2024-02-05,BBNG-0001521,AB+,Red blood cells,1,Storage issue
+2024-02-05,BBNG-0001462,AB+,Platelets,1,Expired
+2024-02-05,BBNG-0000148,AB-,Whole blood,1,Expired
+2024-02-05,BBNG-0000149,AB-,Whole blood,1,Expired
+2024-02-05,BBNG-0000150,AB-,Whole blood,1,Expired
+2024-02-06,BBNG-0001500,A+,Platelets,1,Expired
+2024-02-06,BBNG-0001501,A+,Platelets,1,Expired
+2024-02-06,BBNG-0001502,A+,Platelets,1,Expired
+2024-02-06,BBNG-0001503,A+,Platelets,1,Expired
+2024-02-06,BBNG-0001504,A+,Platelets,1,Expired
+2024-02-06,BBNG-0001519,B-,Platelets,1,Expired
+2024-02-09,BBNG-0001790,A+,Plasma,1,Damage
+2024-02-10,BBNG-0001685,AB-,Platelets,1,Expired
+2024-02-12,BBNG-0001793,A-,Platelets,1,Expired
+2024-02-12,BBNG-0001804,B-,Platelets,1,Expired
+2024-02-12,BBNG-0001813,AB+,Platelets,1,Expired
+2024-02-12,BBNG-0001817,AB-,Platelets,1,Expired
+2024-02-12,BBNG-0001983,AB-,Platelets,1,Storage issue
+2024-02-13,BBNG-0001866,A-,Platelets,1,Expired
+2024-02-13,BBNG-0001867,A-,Platelets,1,Expired
+2024-02-13,BBNG-0001876,B-,Platelets,1,Expired
+2024-02-14,BBNG-0002084,O+,Red blood cells,1,Temperature excursion
+2024-02-15,BBNG-0001993,O+,Platelets,1,Expired
+2024-02-15,BBNG-0001994,O+,Platelets,1,Expired
+2024-02-16,BBNG-0002000,A+,Platelets,1,Expired
+2024-02-16,BBNG-0002001,A+,Platelets,1,Expired
+2024-02-16,BBNG-0002002,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002041,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002042,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002043,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002044,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002045,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002046,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002047,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002048,A+,Platelets,1,Expired
+2024-02-17,BBNG-0002103,O+,Platelets,1,Expired
+2024-02-17,BBNG-0002104,O+,Platelets,1,Expired
+2024-02-18,BBNG-0002133,A-,Platelets,1,Expired
+2024-02-18,BBNG-0002171,O-,Platelets,1,Expired
+2024-02-18,BBNG-0002172,O-,Platelets,1,Expired
+2024-02-18,BBNG-0002173,O-,Platelets,1,Expired
+2024-02-19,BBNG-0002186,B-,Platelets,1,Expired
+2024-02-19,BBNG-0002187,B-,Platelets,1,Expired
+2024-02-21,BBNG-0002271,B+,Plasma,1,Storage issue
+2024-02-21,BBNG-0002239,AB-,Platelets,1,Expired
+2024-02-24,BBNG-0002319,B+,Platelets,1,Expired
+2024-02-24,BBNG-0002320,B+,Platelets,1,Expired
+2024-02-24,BBNG-0002321,B+,Platelets,1,Expired
+2024-02-24,BBNG-0002322,B+,Platelets,1,Expired
+2024-02-24,BBNG-0002328,AB+,Platelets,1,Expired
+2024-02-26,BBNG-0002385,A-,Platelets,1,Expired
+2024-02-26,BBNG-0002386,A-,Platelets,1,Expired
+2024-02-26,BBNG-0002387,A-,Platelets,1,Expired
+2024-02-27,BBNG-0002558,B+,Platelets,1,Storage issue
+2024-02-27,BBNG-0002431,AB+,Platelets,1,Expired
+2024-02-27,BBNG-0002432,AB+,Platelets,1,Expired
+2024-02-27,BBNG-0002441,O-,Platelets,1,Expired
+2024-02-28,BBNG-0002615,B+,Red blood cells,1,Storage issue
+2024-02-28,BBNG-0002557,B+,Platelets,1,Damage
+2024-02-28,BBNG-0002470,AB-,Platelets,1,Expired
+2024-02-28,BBNG-0002471,AB-,Platelets,1,Expired
+2024-02-29,BBNG-0002710,O+,Whole blood,1,Storage issue
+2024-03-02,BBNG-0002560,B-,Platelets,1,Expired
+2024-03-03,BBNG-0002634,AB+,Platelets,1,Expired
+2024-03-04,BBNG-0002671,A+,Red blood cells,1,Storage issue
+2024-03-04,BBNG-0002693,A-,Platelets,1,Expired
+2024-03-04,BBNG-0002739,O-,Platelets,1,Expired
+2024-03-04,BBNG-0002740,O-,Platelets,1,Expired
+2024-03-06,BBNG-0002803,B+,Platelets,1,Expired
+2024-03-06,BBNG-0002934,O+,Red blood cells,1,Temperature excursion
+2024-03-07,BBNG-0002838,B+,Platelets,1,Expired
+2024-03-07,BBNG-0002839,B+,Platelets,1,Expired
+2024-03-09,BBNG-0002872,B-,Platelets,1,Expired
+2024-03-09,BBNG-0002873,B-,Platelets,1,Expired
+2024-03-09,BBNG-0002881,AB-,Platelets,1,Expired
+2024-03-10,BBNG-0002945,O-,Platelets,1,Expired
+2024-03-11,BBNG-0002961,A-,Platelets,1,Expired
+2024-03-11,BBNG-0003136,B+,Red blood cells,1,Damage
+2024-03-12,BBNG-0003020,A-,Platelets,1,Expired
+2024-03-13,BBNG-0003097,AB+,Red blood cells,1,Damage
+2024-03-16,BBNG-0003204,O-,Platelets,1,Expired
+2024-03-16,BBNG-0003205,O-,Platelets,1,Expired
+2024-03-16,BBNG-0003206,O-,Platelets,1,Expired
+2024-03-22,BBNG-0003417,B-,Platelets,1,Expired
+2024-03-24,BBNG-0003505,AB+,Platelets,1,Expired
+2024-03-24,BBNG-0003506,AB+,Platelets,1,Expired
+2024-03-25,BBNG-0003585,O-,Platelets,1,Expired
+2024-03-26,BBNG-0003743,A+,Plasma,1,Damage
+2024-03-27,BBNG-0003677,A-,Platelets,1,Expired
+2024-03-27,BBNG-0003878,AB+,Platelets,1,Storage issue
+2024-03-27,BBNG-0003699,AB-,Platelets,1,Expired
+2024-04-01,BBNG-0003932,AB+,Platelets,1,Expired
+2024-04-01,BBNG-0003933,AB+,Platelets,1,Expired
+2024-04-01,BBNG-0003952,O-,Platelets,1,Expired
+2024-04-01,BBNG-0003953,O-,Platelets,1,Expired
+2024-04-02,BBNG-0003984,B-,Platelets,1,Expired
+2024-04-02,BBNG-0004126,O+,Whole blood,1,Other documented reason
+2024-04-03,BBNG-0004031,A-,Platelets,1,Expired
+2024-04-03,BBNG-0004032,A-,Platelets,1,Expired
+2024-04-05,BBNG-0004162,AB-,Platelets,1,Expired
+2024-04-07,BBNG-0004301,O-,Platelets,1,Expired
+2024-04-10,BBNG-0004426,A-,Platelets,1,Expired
+2024-04-13,BBNG-0004763,A+,Platelets,1,Other documented reason
+2024-04-13,BBNG-0004560,B-,Platelets,1,Expired
+2024-04-13,BBNG-0004561,B-,Platelets,1,Expired
+2024-04-13,BBNG-0004562,B-,Platelets,1,Expired
+2024-04-15,BBNG-0004761,A+,Platelets,1,Damage
+2024-04-15,BBNG-0004664,AB+,Platelets,1,Expired
+2024-04-20,BBNG-0004959,AB+,Platelets,1,Expired
+2024-04-22,BBNG-0005162,A+,Platelets,1,Expired
+2024-04-22,BBNG-0005294,B+,Platelets,1,Temperature excursion
+2024-04-22,BBNG-0005194,B-,Platelets,1,Expired
+2024-04-22,BBNG-0005195,B-,Platelets,1,Expired
+2024-04-22,BBNG-0005196,B-,Platelets,1,Expired
+2024-04-22,BBNG-0005207,AB-,Platelets,1,Expired
+2024-04-22,BBNG-0005208,AB-,Platelets,1,Expired
+2024-04-23,BBNG-0005349,O+,Platelets,1,Expired
+2024-04-23,BBNG-0005350,O+,Platelets,1,Expired
+2024-04-23,BBNG-0005351,O+,Platelets,1,Expired
+2024-04-23,BBNG-0005352,O+,Platelets,1,Expired
+2024-04-23,BBNG-0005353,O+,Platelets,1,Expired
+2024-04-23,BBNG-0005354,O+,Platelets,1,Expired
+2024-04-24,BBNG-0005394,A-,Platelets,1,Expired
+2024-04-24,BBNG-0005395,A-,Platelets,1,Expired
+2024-04-24,BBNG-0005396,A-,Platelets,1,Expired
+2024-04-24,BBNG-0005397,A-,Platelets,1,Expired
+2024-04-24,BBNG-0005398,A-,Platelets,1,Expired
+2024-04-24,BBNG-0005399,A-,Platelets,1,Expired
+2024-04-24,BBNG-0005405,B+,Whole blood,1,Temperature excursion
+2024-04-24,BBNG-0005420,B+,Platelets,1,Expired
+2024-04-24,BBNG-0005451,O+,Platelets,1,Expired
+2024-04-24,BBNG-0005452,O+,Platelets,1,Expired
+2024-04-24,BBNG-0005453,O+,Platelets,1,Expired
+2024-04-24,BBNG-0005454,O+,Platelets,1,Expired
+2024-04-24,BBNG-0005455,O+,Platelets,1,Expired
+2024-04-24,BBNG-0005456,O+,Platelets,1,Expired
+2024-04-24,BBNG-0005457,O+,Platelets,1,Expired
+2024-04-26,BBNG-0005608,A+,Whole blood,1,Damage
+2024-04-28,BBNG-0005575,B+,Platelets,1,Expired
+2024-04-28,BBNG-0005583,AB+,Platelets,1,Expired
+2024-04-28,BBNG-0005584,AB+,Platelets,1,Expired
+2024-04-28,BBNG-0005585,AB+,Platelets,1,Expired
+2024-04-28,BBNG-0005754,O+,Red blood cells,1,Temperature excursion
+2024-04-29,BBNG-0005615,A+,Platelets,1,Expired
+2024-04-29,BBNG-0005616,A-,Platelets,1,Expired
+2024-04-29,BBNG-0005617,A-,Platelets,1,Expired
+2024-04-29,BBNG-0005632,B+,Platelets,1,Expired
+2024-04-29,BBNG-0005633,B+,Platelets,1,Expired
+2024-04-29,BBNG-0005634,B+,Platelets,1,Expired
+2024-04-29,BBNG-0005635,B+,Platelets,1,Expired
+2024-04-29,BBNG-0005642,AB-,Platelets,1,Expired
+2024-04-29,BBNG-0005800,O+,Red blood cells,1,Damage
+2024-04-29,BBNG-0005666,O-,Platelets,1,Expired
+2024-04-30,BBNG-0005676,B+,Platelets,1,Expired
+2024-04-30,BBNG-0005677,B+,Platelets,1,Expired
+2024-04-30,BBNG-0005678,B+,Platelets,1,Expired
+2024-04-30,BBNG-0005679,B+,Platelets,1,Expired
+2024-04-30,BBNG-0005683,AB-,Platelets,1,Expired
+2024-04-30,BBNG-0005701,O-,Platelets,1,Expired
+2024-05-04,BBNG-0005827,A+,Platelets,1,Expired
+2024-05-05,BBNG-0006041,B+,Red blood cells,1,Temperature excursion
+2024-05-05,BBNG-0005877,B-,Platelets,1,Expired
+2024-05-05,BBNG-0005885,AB-,Platelets,1,Expired
+2024-05-05,BBNG-0005911,O-,Platelets,1,Expired
+2024-05-06,BBNG-0005923,A-,Platelets,1,Expired
+2024-05-06,BBNG-0005924,A-,Platelets,1,Expired
+2024-05-06,BBNG-0005925,A-,Platelets,1,Expired
+2024-05-07,BBNG-0005989,AB+,Platelets,1,Expired
+2024-05-07,BBNG-0005990,AB+,Platelets,1,Expired
+2024-05-08,BBNG-0006056,AB+,Platelets,1,Expired
+2024-05-08,BBNG-0006057,AB+,Platelets,1,Expired
+2024-05-09,BBNG-0006180,A+,Platelets,1,Storage issue
+2024-05-11,BBNG-0006174,O-,Platelets,1,Expired
+2024-05-12,BBNG-0006185,A-,Platelets,1,Expired
+2024-05-12,BBNG-0006186,A-,Platelets,1,Expired
+2024-05-12,BBNG-0006187,A-,Platelets,1,Expired
+2024-05-13,BBNG-0006222,AB+,Platelets,1,Expired
+2024-05-13,BBNG-0006223,AB+,Platelets,1,Expired
+2024-05-13,BBNG-0006224,AB+,Platelets,1,Expired
+2024-05-13,BBNG-0006226,AB-,Platelets,1,Expired
+2024-05-14,BBNG-0006248,A+,Platelets,1,Expired
+2024-05-15,BBNG-0006350,B+,Plasma,1,Temperature excursion
+2024-05-15,BBNG-0006302,B-,Platelets,1,Expired
+2024-05-15,BBNG-0006305,AB-,Platelets,1,Expired
+2024-05-16,BBNG-0006335,O-,Red blood cells,1,Damage
+2024-05-17,BBNG-0006543,B+,Red blood cells,1,Other documented reason
+2024-05-19,BBNG-0006474,O-,Platelets,1,Expired
+2024-05-21,BBNG-0006552,AB-,Platelets,1,Expired
+2024-05-25,BBNG-0006771,B-,Platelets,1,Expired
+2024-05-25,BBNG-0006772,B-,Platelets,1,Expired
+2024-05-25,BBNG-0006818,O-,Platelets,1,Expired
+2024-05-26,BBNG-0006871,AB+,Platelets,1,Expired
+2024-05-26,BBNG-0006875,AB-,Platelets,1,Expired
+2024-05-27,BBNG-0006978,O-,Red blood cells,1,Storage issue
+2024-05-27,BBNG-0006934,O-,Platelets,1,Expired
+2024-05-29,BBNG-0006989,A-,Platelets,1,Expired
+2024-05-29,BBNG-0007025,AB-,Platelets,1,Expired
+2024-05-31,BBNG-0007096,B-,Platelets,1,Expired
+2024-05-31,BBNG-0007097,B-,Platelets,1,Expired
+2024-06-01,BBNG-0007428,O+,Red blood cells,1,Temperature excursion
+2024-06-03,BBNG-0007270,AB-,Platelets,1,Expired
+2024-06-04,BBNG-0007561,A+,Whole blood,1,Temperature excursion
+2024-06-04,BBNG-0007535,A+,Red blood cells,1,Storage issue
+2024-06-06,BBNG-0007459,A-,Platelets,1,Expired
+2024-06-06,BBNG-0007727,O+,Plasma,1,Storage issue
+2024-06-10,BBNG-0007592,B+,Red blood cells,1,Other documented reason
+2024-06-10,BBNG-0007787,AB-,Platelets,1,Expired
+2024-06-11,BBNG-0007839,A+,Platelets,1,Expired
+2024-06-11,BBNG-0007853,B+,Platelets,1,Expired
+2024-06-12,BBNG-0007912,B-,Platelets,1,Expired
+2024-06-12,BBNG-0007964,O+,Platelets,1,Expired
+2024-06-12,BBNG-0007965,O+,Platelets,1,Expired
+2024-06-13,BBNG-0007975,B+,Platelets,1,Expired
+2024-06-13,BBNG-0008112,O+,Red blood cells,1,Damage
+2024-06-13,BBNG-0007995,O+,Platelets,1,Expired
+2024-06-13,BBNG-0007996,O+,Platelets,1,Expired
+2024-06-13,BBNG-0007997,O+,Platelets,1,Expired
+2024-06-13,BBNG-0007998,O+,Platelets,1,Expired
+2024-06-13,BBNG-0007999,O-,Platelets,1,Expired
+2024-06-14,BBNG-0008029,O-,Platelets,1,Expired
+2024-06-15,BBNG-0008037,A-,Platelets,1,Expired
+2024-06-16,BBNG-0008067,A+,Platelets,1,Expired
+2024-06-16,BBNG-0008068,A+,Platelets,1,Expired
+2024-06-16,BBNG-0008101,AB-,Platelets,1,Expired
+2024-06-17,BBNG-0008142,A+,Platelets,1,Expired
+2024-06-17,BBNG-0008150,B+,Red blood cells,1,Temperature excursion
+2024-06-17,BBNG-0008153,AB+,Platelets,1,Expired
+2024-06-18,BBNG-0008173,A-,Platelets,1,Expired
+2024-06-18,BBNG-0008185,B+,Platelets,1,Expired
+2024-06-19,BBNG-0008221,B+,Platelets,1,Expired
+2024-06-19,BBNG-0008352,O+,Whole blood,1,Damage
+2024-06-19,BBNG-0008429,O+,Red blood cells,1,Damage
+2024-06-19,BBNG-0008255,O-,Platelets,1,Expired
+2024-06-20,BBNG-0008262,B+,Platelets,1,Expired
+2024-06-20,BBNG-0008264,B-,Platelets,1,Expired
+2024-06-20,BBNG-0008273,O+,Platelets,1,Expired
+2024-06-22,BBNG-0008324,A-,Platelets,1,Expired
+2024-06-22,BBNG-0008325,A-,Platelets,1,Expired
+2024-06-24,BBNG-0008462,B+,Platelets,1,Expired
+2024-06-24,BBNG-0008463,B+,Platelets,1,Expired
+2024-06-24,BBNG-0008471,AB-,Platelets,1,Expired
+2024-06-25,BBNG-0008543,AB-,Platelets,1,Expired
+2024-06-26,BBNG-0008595,B-,Platelets,1,Expired
+2024-06-26,BBNG-0008596,B-,Platelets,1,Expired
+2024-06-26,BBNG-0008597,B-,Platelets,1,Expired
+2024-06-26,BBNG-0008739,O+,Platelets,1,Temperature excursion
+2024-06-27,BBNG-0008818,A+,Red blood cells,1,Damage
+2024-06-27,BBNG-0008757,A+,Platelets,1,Storage issue
+2024-06-27,BBNG-0008862,O+,Whole blood,1,Damage
+2024-06-29,BBNG-0008745,O-,Platelets,1,Expired
+2024-06-30,BBNG-0008763,A-,Platelets,1,Expired
+2024-06-30,BBNG-0008986,O+,Red blood cells,1,Storage issue
+2024-07-01,BBNG-0008850,B-,Platelets,1,Expired
+2024-07-01,BBNG-0008860,AB-,Platelets,1,Expired
+2024-07-01,BBNG-0008874,O+,Red blood cells,1,Storage issue
+2024-07-02,BBNG-0009128,B+,Whole blood,1,Storage issue
+2024-07-03,BBNG-0009043,AB+,Platelets,1,Expired
+2024-07-04,BBNG-0009209,O+,Plasma,1,Other documented reason
+2024-07-06,BBNG-0009140,AB+,Platelets,1,Expired
+2024-07-06,BBNG-0009141,AB+,Platelets,1,Expired
+2024-07-07,BBNG-0009163,A+,Platelets,1,Expired
+2024-07-07,BBNG-0009164,A+,Platelets,1,Expired
+2024-07-07,BBNG-0009165,A+,Platelets,1,Expired
+2024-07-07,BBNG-0009166,A+,Platelets,1,Expired
+2024-07-07,BBNG-0009189,B-,Platelets,1,Expired
+2024-07-07,BBNG-0009190,B-,Platelets,1,Expired
+2024-07-07,BBNG-0009192,AB-,Platelets,1,Expired
+2024-07-08,BBNG-0009226,A-,Platelets,1,Expired
+2024-07-08,BBNG-0009227,A-,Platelets,1,Expired
+2024-07-08,BBNG-0009228,A-,Platelets,1,Expired
+2024-07-08,BBNG-0009229,A-,Platelets,1,Expired
+2024-07-08,BBNG-0009230,A-,Platelets,1,Expired
+2024-07-08,BBNG-0009255,AB+,Platelets,1,Expired
+2024-07-08,BBNG-0009256,AB+,Platelets,1,Expired
+2024-07-08,BBNG-0009257,AB+,Platelets,1,Expired
+2024-07-08,BBNG-0009258,AB+,Platelets,1,Expired
+2024-07-10,BBNG-0009372,O-,Platelets,1,Expired
+2024-07-10,BBNG-0009373,O-,Platelets,1,Expired
+2024-07-14,BBNG-0009451,AB-,Platelets,1,Expired
+2024-07-14,BBNG-0009452,AB-,Platelets,1,Expired
+2024-07-15,BBNG-0009545,AB+,Platelets,1,Expired
+2024-07-18,BBNG-0009980,O+,Platelets,1,Temperature excursion
+2024-07-21,BBNG-0009915,B+,Platelets,1,Expired
+2024-07-22,BBNG-0009960,B+,Platelets,1,Expired
+2024-07-22,BBNG-0009967,AB+,Platelets,1,Expired
+2024-07-22,BBNG-0010043,O+,Whole blood,1,Storage issue
+2024-07-22,BBNG-0009984,O-,Red blood cells,1,Damage
+2024-07-23,BBNG-0010000,A+,Platelets,1,Expired
+2024-07-25,BBNG-0010069,AB-,Platelets,1,Expired
+2024-07-27,BBNG-0010164,A+,Plasma,1,Damage
+2024-07-27,BBNG-0010165,A+,Plasma,1,Temperature excursion
+2024-07-27,BBNG-0010101,AB+,Platelets,1,Expired
+2024-07-27,BBNG-0010102,AB+,Platelets,1,Expired
+2024-07-27,BBNG-0010103,AB+,Platelets,1,Expired
+2024-07-29,BBNG-0010167,A-,Platelets,1,Expired
+2024-07-31,BBNG-0010327,O+,Platelets,1,Expired
+2024-08-01,BBNG-0010373,O+,Platelets,1,Expired
+2024-08-02,BBNG-0010389,B-,Platelets,1,Expired
+2024-08-02,BBNG-0010543,O+,Red blood cells,1,Damage
+2024-08-04,BBNG-0010462,A+,Platelets,1,Expired
+2024-08-04,BBNG-0010463,A+,Platelets,1,Expired
+2024-08-04,BBNG-0010600,A-,Red blood cells,1,Storage issue
+2024-08-04,BBNG-0010498,O-,Platelets,1,Expired
+2024-08-04,BBNG-0010499,O-,Platelets,1,Expired
+2024-08-05,BBNG-0010512,A+,Platelets,1,Expired
+2024-08-05,BBNG-0010552,O-,Platelets,1,Expired
+2024-08-05,BBNG-0010553,O-,Platelets,1,Expired
+2024-08-05,BBNG-0010554,O-,Platelets,1,Expired
+2024-08-06,BBNG-0010579,AB-,Platelets,1,Expired
+2024-08-07,BBNG-0010614,AB+,Platelets,1,Expired
+2024-08-07,BBNG-0010735,O+,Whole blood,1,Storage issue
+2024-08-08,BBNG-0010664,O+,Platelets,1,Expired
+2024-08-10,BBNG-0010682,A-,Platelets,1,Expired
+2024-08-10,BBNG-0010683,A-,Platelets,1,Expired
+2024-08-10,BBNG-0010691,B+,Platelets,1,Expired
+2024-08-10,BBNG-0010692,B+,Platelets,1,Expired
+2024-08-11,BBNG-0010751,O+,Platelets,1,Expired
+2024-08-11,BBNG-0010752,O+,Platelets,1,Expired
+2024-08-11,BBNG-0010876,O+,Plasma,1,Temperature excursion
+2024-08-13,BBNG-0010821,B-,Platelets,1,Expired
+2024-08-15,BBNG-0010878,O-,Platelets,1,Expired
+2024-08-17,BBNG-0010893,B-,Platelets,1,Expired
+2024-08-17,BBNG-0010894,B-,Platelets,1,Expired
+2024-08-20,BBNG-0010979,A-,Platelets,1,Expired
+2024-08-21,BBNG-0011032,A+,Platelets,1,Expired
+2024-08-24,BBNG-0011114,AB-,Platelets,1,Expired
+2024-08-27,BBNG-0011193,B-,Platelets,1,Expired
+2024-08-27,BBNG-0011194,B-,Platelets,1,Expired
+2024-08-27,BBNG-0011200,AB+,Platelets,1,Expired
+2024-08-30,BBNG-0011389,A+,Red blood cells,1,Other documented reason
+2024-08-31,BBNG-0011290,AB-,Platelets,1,Expired
+2024-09-02,BBNG-0011361,AB+,Platelets,1,Expired
+2024-09-03,BBNG-0011403,B-,Platelets,1,Expired
+2024-09-03,BBNG-0011413,AB-,Platelets,1,Expired
+2024-09-03,BBNG-0011428,O+,Platelets,1,Expired
+2024-09-03,BBNG-0011429,O+,Platelets,1,Expired
+2024-09-04,BBNG-0011438,A+,Platelets,1,Expired
+2024-09-04,BBNG-0011441,A-,Platelets,1,Expired
+2024-09-04,BBNG-0011449,B-,Platelets,1,Expired
+2024-09-07,BBNG-0010649,A-,Whole blood,1,Expired
+2024-09-07,BBNG-0011563,O-,Platelets,1,Expired
+2024-09-08,BBNG-0011758,O-,Red blood cells,1,Other documented reason
+2024-09-09,BBNG-0011620,A-,Platelets,1,Expired
+2024-09-09,BBNG-0011621,A-,Platelets,1,Expired
+2024-09-11,BBNG-0011735,AB-,Platelets,1,Expired
+2024-09-11,BBNG-0011895,O+,Whole blood,1,Damage
+2024-09-14,BBNG-0011848,A-,Platelets,1,Expired
+2024-09-16,BBNG-0011996,AB+,Platelets,1,Expired
+2024-09-17,BBNG-0012026,AB-,Platelets,1,Expired
+2024-09-20,BBNG-0012239,A+,Red blood cells,1,Temperature excursion
+2024-09-22,BBNG-0012173,A-,Platelets,1,Expired
+2024-09-22,BBNG-0012098,B+,Red blood cells,1,Storage issue
+2024-09-24,BBNG-0011715,A-,Plasma,1,Other documented reason
+2024-09-24,BBNG-0012253,AB+,Platelets,1,Expired
+2024-10-04,BBNG-0012530,AB-,Platelets,1,Expired
+2024-10-04,BBNG-0012651,O+,Whole blood,1,Damage
+2024-10-05,BBNG-0012556,AB-,Platelets,1,Expired
+2024-10-05,BBNG-0012696,O+,Whole blood,1,Damage
+2024-10-11,BBNG-0012755,AB-,Platelets,1,Expired
+2024-10-12,BBNG-0012794,B+,Platelets,1,Expired
+2024-10-12,BBNG-0012795,B+,Platelets,1,Expired
+2024-10-12,BBNG-0012953,O+,Red blood cells,1,Storage issue
+2024-10-14,BBNG-0012865,A+,Platelets,1,Expired
+2024-10-14,BBNG-0012869,A-,Platelets,1,Expired
+2024-10-14,BBNG-0012881,B+,Platelets,1,Expired
+2024-10-14,BBNG-0012886,B-,Platelets,1,Expired
+2024-10-14,BBNG-0012887,B-,Platelets,1,Expired
+2024-10-14,BBNG-0012907,O+,Platelets,1,Expired
+2024-10-14,BBNG-0012962,O+,Plasma,1,Temperature excursion
+2024-10-16,BBNG-0012990,AB-,Platelets,1,Expired
+2024-10-16,BBNG-0013007,O+,Platelets,1,Expired
+2024-10-16,BBNG-0013008,O+,Platelets,1,Expired
+2024-10-16,BBNG-0013009,O+,Platelets,1,Expired
+2024-10-16,BBNG-0013010,O+,Platelets,1,Expired
+2024-10-17,BBNG-0013030,AB+,Platelets,1,Expired
+2024-10-17,BBNG-0012961,O+,Plasma,1,Other documented reason
+2024-10-18,BBNG-0013055,AB+,Platelets,1,Expired
+2024-10-19,BBNG-0013098,B-,Platelets,1,Expired
+2024-10-19,BBNG-0013099,B-,Platelets,1,Expired
+2024-10-19,BBNG-0013100,B-,Platelets,1,Expired
+2024-10-20,BBNG-0013285,A+,Red blood cells,1,Storage issue
+2024-10-22,BBNG-0013342,A+,Platelets,1,Damage
+2024-10-22,BBNG-0013221,B+,Platelets,1,Expired
+2024-10-22,BBNG-0013222,B+,Platelets,1,Expired
+2024-10-22,BBNG-0013240,O+,Platelets,1,Expired
+2024-10-23,BBNG-0013248,A-,Platelets,1,Expired
+2024-10-23,BBNG-0013254,AB-,Platelets,1,Expired
+2024-10-23,BBNG-0013270,O+,Platelets,1,Expired
+2024-10-23,BBNG-0013271,O+,Platelets,1,Expired
+2024-10-23,BBNG-0013272,O+,Platelets,1,Expired
+2024-10-23,BBNG-0013273,O+,Platelets,1,Expired
+2024-10-23,BBNG-0013274,O+,Platelets,1,Expired
+2024-10-23,BBNG-0013275,O+,Platelets,1,Expired
+2024-10-24,BBNG-0013305,O+,Platelets,1,Expired
+2024-10-24,BBNG-0013419,O+,Plasma,1,Damage
+2024-10-25,BBNG-0013330,O-,Platelets,1,Expired
+2024-10-26,BBNG-0013424,A+,Red blood cells,1,Other documented reason
+2024-10-26,BBNG-0013346,A-,Platelets,1,Expired
+2024-10-26,BBNG-0013353,B-,Platelets,1,Expired
+2024-10-26,BBNG-0013354,B-,Platelets,1,Expired
+2024-10-26,BBNG-0013355,B-,Platelets,1,Expired
+2024-10-28,BBNG-0013429,A-,Platelets,1,Expired
+2024-10-28,BBNG-0013461,O-,Platelets,1,Expired
+2024-10-30,BBNG-0013575,O+,Red blood cells,1,Storage issue
+2024-10-31,BBNG-0013530,B+,Platelets,1,Expired
+2024-10-31,BBNG-0013531,B+,Platelets,1,Expired
+2024-10-31,BBNG-0013532,B+,Platelets,1,Expired
+2024-11-02,BBNG-0013567,B-,Platelets,1,Expired
+2024-11-02,BBNG-0013568,B-,Platelets,1,Expired
+2024-11-02,BBNG-0013569,B-,Platelets,1,Expired
+2024-11-03,BBNG-0013584,A+,Platelets,1,Expired
+2024-11-03,BBNG-0013598,AB-,Platelets,1,Expired
+2024-11-03,BBNG-0013599,AB-,Platelets,1,Expired
+2024-11-04,BBNG-0013763,B+,Plasma,1,Storage issue
+2024-11-04,BBNG-0013665,O+,Platelets,1,Expired
+2024-11-04,BBNG-0013666,O+,Platelets,1,Expired
+2024-11-05,BBNG-0013707,O+,Platelets,1,Expired
+2024-11-06,BBNG-0013711,A-,Platelets,1,Expired
+2024-11-06,BBNG-0013729,AB+,Platelets,1,Expired
+2024-11-06,BBNG-0013730,AB+,Platelets,1,Expired
+2024-11-06,BBNG-0013731,AB+,Platelets,1,Expired
+2024-11-06,BBNG-0013732,AB+,Platelets,1,Expired
+2024-11-06,BBNG-0013733,AB+,Platelets,1,Expired
+2024-11-07,BBNG-0013754,B-,Platelets,1,Expired
+2024-11-08,BBNG-0013768,AB-,Platelets,1,Expired
+2024-11-09,BBNG-0013872,O+,Platelets,1,Temperature excursion
+2024-11-10,BBNG-0013795,A-,Platelets,1,Expired
+2024-11-10,BBNG-0013796,A-,Platelets,1,Expired
+2024-11-10,BBNG-0013805,B+,Platelets,1,Expired
+2024-11-10,BBNG-0013806,B+,Platelets,1,Expired
+2024-11-10,BBNG-0013760,O+,Red blood cells,1,Storage issue
+2024-11-12,BBNG-0013857,B+,Platelets,1,Expired
+2024-11-12,BBNG-0013878,O-,Platelets,1,Expired
+2024-11-13,BBNG-0013890,A+,Platelets,1,Expired
+2024-11-13,BBNG-0013895,B+,Platelets,1,Expired
+2024-11-13,BBNG-0013897,B-,Platelets,1,Expired
+2024-11-13,BBNG-0013900,AB-,Platelets,1,Expired
+2024-11-13,BBNG-0013916,O-,Platelets,1,Expired
+2024-11-14,BBNG-0013932,B+,Platelets,1,Expired
+2024-11-14,BBNG-0013975,AB+,Red blood cells,1,Storage issue
+2024-11-15,BBNG-0014091,O+,Red blood cells,1,Damage
+2024-11-17,BBNG-0013983,A-,Platelets,1,Expired
+2024-11-18,BBNG-0014020,B-,Platelets,1,Expired
+2024-11-18,BBNG-0014021,B-,Platelets,1,Expired
+2024-11-18,BBNG-0014024,AB+,Platelets,1,Expired
+2024-11-18,BBNG-0014025,AB+,Platelets,1,Expired
+2024-11-18,BBNG-0014026,AB+,Platelets,1,Expired
+2024-11-18,BBNG-0014042,O-,Platelets,1,Expired
+2024-11-18,BBNG-0014043,O-,Platelets,1,Expired
+2024-11-19,BBNG-0014093,A+,Red blood cells,1,Other documented reason
+2024-11-19,BBNG-0014075,AB-,Platelets,1,Expired
+2024-11-19,BBNG-0014076,AB-,Platelets,1,Expired
+2024-11-20,BBNG-0014099,B+,Platelets,1,Expired
+2024-11-20,BBNG-0014100,B+,Platelets,1,Expired
+2024-11-20,BBNG-0014126,O-,Whole blood,1,Damage
+2024-11-22,BBNG-0014152,A+,Platelets,1,Expired
+2024-11-23,BBNG-0014169,A-,Platelets,1,Expired
+2024-11-23,BBNG-0014181,AB+,Platelets,1,Expired
+2024-11-23,BBNG-0014182,AB+,Platelets,1,Expired
+2024-11-24,BBNG-0013935,B-,Red blood cells,1,Other documented reason
+2024-11-24,BBNG-0014192,B-,Platelets,1,Expired
+2024-11-25,BBNG-0014246,O-,Platelets,1,Expired
+2024-11-26,BBNG-0014257,A+,Platelets,1,Expired
+2024-11-26,BBNG-0014279,O+,Red blood cells,1,Temperature excursion
+2024-11-27,BBNG-0014304,AB-,Platelets,1,Expired
+2024-11-27,BBNG-0014312,O-,Platelets,1,Expired
+2024-12-01,BBNG-0014383,A-,Platelets,1,Expired
+2024-12-02,BBNG-0014452,B-,Platelets,1,Expired
+2024-12-02,BBNG-0014478,O-,Platelets,1,Expired
+2024-12-03,BBNG-0014496,B+,Platelets,1,Expired
+2024-12-03,BBNG-0014504,AB-,Platelets,1,Expired
+2024-12-03,BBNG-0014511,O+,Platelets,1,Expired
+2024-12-03,BBNG-0014512,O+,Platelets,1,Expired
+2024-12-03,BBNG-0014513,O+,Platelets,1,Expired
+2024-12-03,BBNG-0014514,O+,Platelets,1,Expired
+2024-12-03,BBNG-0014515,O+,Platelets,1,Expired
+2024-12-03,BBNG-0014516,O+,Platelets,1,Expired
+2024-12-03,BBNG-0014517,O+,Platelets,1,Expired
+2024-12-03,BBNG-0014518,O+,Platelets,1,Expired
+2024-12-04,BBNG-0014550,B+,Platelets,1,Expired
+2024-12-04,BBNG-0014551,B+,Platelets,1,Expired
+2024-12-04,BBNG-0014552,B+,Platelets,1,Expired
+2024-12-04,BBNG-0014560,AB-,Platelets,1,Expired
+2024-12-04,BBNG-0014613,O+,Red blood cells,1,Storage issue
+2024-12-05,BBNG-0014596,A-,Platelets,1,Expired
+2024-12-06,BBNG-0013725,B-,Whole blood,1,Expired
+2024-12-07,BBNG-0014642,AB+,Platelets,1,Expired
+2024-12-09,BBNG-0014693,A-,Platelets,1,Expired
+2024-12-09,BBNG-0014720,O+,Platelets,1,Expired
+2024-12-09,BBNG-0014721,O+,Platelets,1,Expired
+2024-12-09,BBNG-0014722,O+,Platelets,1,Expired
+2024-12-09,BBNG-0014723,O+,Platelets,1,Expired
+2024-12-09,BBNG-0014724,O+,Platelets,1,Expired
+2024-12-10,BBNG-0014731,A-,Platelets,1,Expired
+2024-12-10,BBNG-0014736,B-,Platelets,1,Expired
+2024-12-11,BBNG-0014761,A+,Platelets,1,Expired
+2024-12-11,BBNG-0014762,A+,Platelets,1,Expired
+2024-12-11,BBNG-0014769,B+,Platelets,1,Expired
+2024-12-11,BBNG-0014776,AB-,Platelets,1,Expired
+2024-12-13,BBNG-0014794,B-,Platelets,1,Expired
+2024-12-13,BBNG-0014798,AB+,Platelets,1,Expired
+2024-12-16,BBNG-0014844,B-,Platelets,1,Expired
+2024-12-16,BBNG-0014845,AB-,Platelets,1,Expired
+2024-12-16,BBNG-0014864,O+,Platelets,1,Expired
+2024-12-16,BBNG-0014865,O+,Platelets,1,Expired
+2024-12-17,BBNG-0014882,A-,Platelets,1,Expired
+2024-12-17,BBNG-0014883,A-,Platelets,1,Expired
+2024-12-17,BBNG-0014884,A-,Platelets,1,Expired
+2024-12-19,BBNG-0014948,B+,Platelets,1,Expired
+2024-12-19,BBNG-0014951,AB+,Platelets,1,Expired
+2024-12-19,BBNG-0014952,AB+,Platelets,1,Expired
+2024-12-21,BBNG-0014995,AB-,Platelets,1,Expired
+2024-12-24,BBNG-0015061,A-,Platelets,1,Expired
+2024-12-24,BBNG-0015009,O-,Red blood cells,1,Storage issue
+2024-12-25,BBNG-0015080,A+,Platelets,1,Expired
+2024-12-25,BBNG-0015089,B+,Platelets,1,Expired
+2024-12-30,BBNG-0015201,AB+,Platelets,1,Expired
+2025-01-01,BBNG-0015276,AB-,Platelets,1,Expired
+2025-01-01,BBNG-0015277,AB-,Platelets,1,Expired
+2025-01-02,BBNG-0015440,O+,Plasma,1,Temperature excursion
+2025-01-04,BBNG-0015337,B-,Platelets,1,Expired
+2025-01-07,BBNG-0014403,AB-,Red blood cells,1,Expired
+2025-01-07,BBNG-0015484,AB-,Platelets,1,Expired
+2025-01-07,BBNG-0015619,O+,Plasma,1,Storage issue
+2025-01-08,BBNG-0015532,A+,Platelets,1,Expired
+2025-01-08,BBNG-0015533,A+,Platelets,1,Expired
+2025-01-08,BBNG-0015534,A+,Platelets,1,Expired
+2025-01-11,BBNG-0015690,O-,Platelets,1,Expired
+2025-01-12,BBNG-0015718,O-,Platelets,1,Expired
+2025-01-15,BBNG-0015810,A-,Platelets,1,Expired
+2025-01-15,BBNG-0015811,A-,Platelets,1,Expired
+2025-01-15,BBNG-0015812,A-,Platelets,1,Expired
+2025-01-18,BBNG-0016085,AB+,Red blood cells,1,Storage issue
+2025-01-18,BBNG-0015954,O-,Platelets,1,Expired
+2025-01-20,BBNG-0015997,A-,Platelets,1,Expired
+2025-01-20,BBNG-0016002,B+,Platelets,1,Expired
+2025-01-20,BBNG-0016003,B+,Platelets,1,Expired
+2025-01-20,BBNG-0016009,AB-,Platelets,1,Expired
+2025-01-21,BBNG-0016044,B-,Platelets,1,Expired
+2025-01-22,BBNG-0016072,A+,Platelets,1,Expired
+2025-01-22,BBNG-0016073,A+,Platelets,1,Expired
+2025-01-22,BBNG-0016084,B-,Platelets,1,Expired
+2025-01-23,BBNG-0016122,B+,Platelets,1,Expired
+2025-01-23,BBNG-0016123,B+,Platelets,1,Expired
+2025-01-24,BBNG-0016152,B+,Platelets,1,Expired
+2025-01-25,BBNG-0016195,O+,Platelets,1,Expired
+2025-01-26,BBNG-0016238,O+,Platelets,1,Expired
+2025-01-26,BBNG-0016239,O+,Platelets,1,Expired
+2025-01-26,BBNG-0016241,O-,Platelets,1,Expired
+2025-01-27,BBNG-0016282,O+,Platelets,1,Expired
+2025-01-27,BBNG-0016283,O+,Platelets,1,Expired
+2025-01-28,BBNG-0016298,A+,Platelets,1,Expired
+2025-01-28,BBNG-0016315,B-,Platelets,1,Expired
+2025-01-29,BBNG-0016371,B+,Platelets,1,Expired
+2025-01-29,BBNG-0016372,B-,Platelets,1,Expired
+2025-01-29,BBNG-0016386,O-,Platelets,1,Expired
+2025-01-30,BBNG-0016390,A-,Platelets,1,Expired
+2025-02-02,BBNG-0016652,A+,Red blood cells,1,Storage issue
+2025-02-03,BBNG-0016529,AB+,Platelets,1,Expired
+2025-02-04,BBNG-0016256,B-,Whole blood,1,Temperature excursion
+2025-02-06,BBNG-0016665,AB-,Platelets,1,Expired
+2025-02-08,BBNG-0016740,B-,Platelets,1,Expired
+2025-02-08,BBNG-0016741,B-,Platelets,1,Expired
+2025-02-10,BBNG-0016855,A+,Whole blood,1,Damage
+2025-02-10,BBNG-0016816,A+,Platelets,1,Expired
+2025-02-10,BBNG-0016842,O+,Platelets,1,Expired
+2025-02-11,BBNG-0016860,A-,Platelets,1,Expired
+2025-02-11,BBNG-0016861,A-,Platelets,1,Expired
+2025-02-11,BBNG-0016880,AB-,Platelets,1,Expired
+2025-02-11,BBNG-0016898,O-,Platelets,1,Expired
+2025-02-11,BBNG-0016899,O-,Platelets,1,Expired
+2025-02-12,BBNG-0017033,A+,Plasma,1,Temperature excursion
+2025-02-12,BBNG-0016262,AB-,Red blood cells,1,Damage
+2025-02-13,BBNG-0016952,B+,Platelets,1,Expired
+2025-02-15,BBNG-0017002,AB+,Platelets,1,Expired
+2025-02-15,BBNG-0017004,AB-,Platelets,1,Expired
+2025-02-16,BBNG-0017039,B+,Platelets,1,Expired
+2025-02-16,BBNG-0017045,AB+,Platelets,1,Expired
+2025-02-17,BBNG-0017081,AB-,Platelets,1,Expired
+2025-02-18,BBNG-0017124,A+,Platelets,1,Expired
+2025-02-19,BBNG-0017191,O-,Platelets,1,Expired
+2025-02-19,BBNG-0017192,O-,Platelets,1,Expired
+2025-02-20,BBNG-0017332,A+,Red blood cells,1,Damage
+2025-02-21,BBNG-0017226,AB+,Platelets,1,Expired
+2025-02-21,BBNG-0017411,O+,Whole blood,1,Temperature excursion
+2025-02-23,BBNG-0017278,A-,Platelets,1,Expired
+2025-02-23,BBNG-0017279,A-,Platelets,1,Expired
+2025-02-23,BBNG-0017542,O+,Red blood cells,1,Damage
+2025-02-25,BBNG-0017430,O+,Platelets,1,Expired
+2025-02-26,BBNG-0017491,B-,Platelets,1,Expired
+2025-02-26,BBNG-0017500,AB-,Platelets,1,Expired
+2025-02-26,BBNG-0017501,AB-,Platelets,1,Expired
+2025-02-26,BBNG-0017547,O+,Platelets,1,Expired
+2025-02-26,BBNG-0017548,O+,Platelets,1,Expired
+2025-02-26,BBNG-0017549,O+,Platelets,1,Expired
+2025-02-27,BBNG-0017784,O+,Red blood cells,1,Storage issue
+2025-02-28,BBNG-0017462,A-,Whole blood,1,Other documented reason
+2025-03-01,BBNG-0017660,A+,Platelets,1,Expired
+2025-03-01,BBNG-0017694,O-,Platelets,1,Expired
+2025-03-03,BBNG-0017672,AB+,Red blood cells,1,Temperature excursion
+2025-03-03,BBNG-0017797,O+,Plasma,1,Temperature excursion
+2025-03-04,BBNG-0017817,AB+,Platelets,1,Expired
+2025-03-05,BBNG-0017865,B-,Platelets,1,Expired
+2025-03-05,BBNG-0017868,AB-,Platelets,1,Expired
+2025-03-06,BBNG-0017890,O-,Platelets,1,Expired
+2025-03-07,BBNG-0017987,A+,Red blood cells,1,Temperature excursion
+2025-03-07,BBNG-0018134,O+,Red blood cells,1,Damage
+2025-03-10,BBNG-0018037,AB-,Platelets,1,Expired
+2025-03-10,BBNG-0018038,AB-,Platelets,1,Expired
+2025-03-10,BBNG-0018071,O-,Platelets,1,Expired
+2025-03-11,BBNG-0018336,B+,Platelets,1,Storage issue
+2025-03-11,BBNG-0018256,O+,Whole blood,1,Damage
+2025-03-13,BBNG-0018532,B+,Red blood cells,1,Other documented reason
+2025-03-13,BBNG-0018253,AB+,Platelets,1,Expired
+2025-03-13,BBNG-0018254,AB+,Platelets,1,Expired
+2025-03-14,BBNG-0018429,B+,Red blood cells,1,Storage issue
+2025-03-14,BBNG-0018287,AB+,Platelets,1,Expired
+2025-03-14,BBNG-0018681,O+,Plasma,1,Temperature excursion
+2025-03-15,BBNG-0018609,A-,Red blood cells,1,Other documented reason
+2025-03-15,BBNG-0018350,AB-,Platelets,1,Expired
+2025-03-16,BBNG-0018403,A-,Platelets,1,Expired
+2025-03-17,BBNG-0018780,A+,Red blood cells,1,Storage issue
+2025-03-17,BBNG-0018520,A+,Platelets,1,Expired
+2025-03-18,BBNG-0018722,AB+,Red blood cells,1,Temperature excursion
+2025-03-18,BBNG-0018766,AB+,Plasma,1,Temperature excursion
+2025-03-19,BBNG-0018745,O-,Platelets,1,Expired
+2025-03-23,BBNG-0019151,A-,Whole blood,1,Storage issue
+2025-03-24,BBNG-0019143,A+,Plasma,1,Damage
+2025-03-26,BBNG-0019270,O-,Platelets,1,Expired
+2025-03-28,BBNG-0019564,A+,Whole blood,1,Storage issue
+2025-03-28,BBNG-0019357,A-,Platelets,1,Expired
+2025-03-28,BBNG-0019325,O+,Red blood cells,1,Temperature excursion
+2025-03-29,BBNG-0019414,A+,Platelets,1,Expired
+2025-03-29,BBNG-0019415,A+,Platelets,1,Expired
+2025-03-29,BBNG-0019419,A-,Platelets,1,Expired
+2025-03-29,BBNG-0019420,A-,Platelets,1,Expired
+2025-03-29,BBNG-0019443,AB-,Platelets,1,Expired
+2025-03-29,BBNG-0019444,AB-,Platelets,1,Expired
+2025-03-30,BBNG-0019516,B+,Platelets,1,Expired
+2025-03-30,BBNG-0019517,B+,Platelets,1,Expired
+2025-03-30,BBNG-0019523,B-,Platelets,1,Expired
+2025-03-31,BBNG-0019580,B+,Platelets,1,Expired
+2025-03-31,BBNG-0019581,B+,Platelets,1,Expired
+2025-03-31,BBNG-0019582,B+,Platelets,1,Expired
+2025-03-31,BBNG-0019608,O+,Platelets,1,Expired
+2025-03-31,BBNG-0019609,O+,Platelets,1,Expired
+2025-04-01,BBNG-0019671,A+,Red blood cells,1,Damage
+2025-04-01,BBNG-0019631,B-,Platelets,1,Expired
+2025-04-01,BBNG-0019636,AB+,Platelets,1,Expired
+2025-04-03,BBNG-0019831,O+,Whole blood,1,Storage issue
+2025-04-04,BBNG-0020003,O+,Red blood cells,1,Damage
+2025-04-06,BBNG-0019860,O+,Platelets,1,Expired
+2025-04-06,BBNG-0019861,O+,Platelets,1,Expired
+2025-04-06,BBNG-0019862,O+,Platelets,1,Expired
+2025-04-06,BBNG-0019863,O+,Platelets,1,Expired
+2025-04-06,BBNG-0019870,O-,Platelets,1,Expired
+2025-04-06,BBNG-0019871,O-,Platelets,1,Expired
+2025-04-09,BBNG-0020034,A+,Platelets,1,Expired
+2025-04-09,BBNG-0020044,A-,Platelets,1,Expired
+2025-04-09,BBNG-0020066,AB-,Platelets,1,Expired
+2025-04-10,BBNG-0020342,A+,Red blood cells,1,Storage issue
+2025-04-10,BBNG-0020124,B-,Platelets,1,Expired
+2025-04-13,BBNG-0020610,B-,Red blood cells,1,Damage
+2025-04-13,BBNG-0020645,O+,Platelets,1,Temperature excursion
+2025-04-14,BBNG-0020372,AB+,Platelets,1,Expired
+2025-04-15,BBNG-0020433,A-,Platelets,1,Expired
+2025-04-15,BBNG-0020449,B+,Platelets,1,Expired
+2025-04-15,BBNG-0020450,B+,Platelets,1,Expired
+2025-04-15,BBNG-0020451,B+,Platelets,1,Expired
+2025-04-15,BBNG-0020453,B-,Platelets,1,Expired
+2025-04-16,BBNG-0020720,A+,Red blood cells,1,Storage issue
+2025-04-17,BBNG-0020865,A+,Whole blood,1,Storage issue
+2025-04-23,BBNG-0021109,O-,Platelets,1,Expired
+2025-04-23,BBNG-0021110,O-,Platelets,1,Expired
+2025-04-23,BBNG-0021111,O-,Platelets,1,Expired
+2025-04-23,BBNG-0021112,O-,Platelets,1,Expired
+2025-04-24,BBNG-0021116,A-,Platelets,1,Expired
+2025-04-26,BBNG-0021251,A+,Red blood cells,1,Damage
+2025-04-27,BBNG-0021225,B-,Platelets,1,Expired
+2025-04-27,BBNG-0021231,AB+,Platelets,1,Expired
+2025-04-27,BBNG-0021232,AB+,Platelets,1,Expired
+2025-04-28,BBNG-0021266,AB+,Platelets,1,Expired
+2025-04-29,BBNG-0021347,AB+,Whole blood,1,Temperature excursion
+2025-05-05,BBNG-0021470,A-,Platelets,1,Expired
+2025-05-05,BBNG-0021471,A-,Platelets,1,Expired
+2025-05-05,BBNG-0021472,A-,Platelets,1,Expired
+2025-05-05,BBNG-0021481,B-,Platelets,1,Expired
+2025-05-06,BBNG-0021590,O-,Platelets,1,Expired
+2025-05-08,BBNG-0021671,AB-,Platelets,1,Expired
+2025-05-10,BBNG-0021987,A+,Red blood cells,1,Damage
+2025-05-11,BBNG-0021765,A-,Platelets,1,Expired
+2025-05-11,BBNG-0022069,AB+,Red blood cells,1,Storage issue
+2025-05-11,BBNG-0021821,O-,Platelets,1,Expired
+2025-05-13,BBNG-0022141,A+,Red blood cells,1,Temperature excursion
+2025-05-14,BBNG-0022018,AB+,Platelets,1,Expired
+2025-05-14,BBNG-0022193,O+,Platelets,1,Storage issue
+2025-05-15,BBNG-0022254,A+,Platelets,1,Storage issue
+2025-05-17,BBNG-0022163,AB-,Platelets,1,Expired
+2025-05-17,BBNG-0022164,AB-,Platelets,1,Expired
+2025-05-18,BBNG-0022243,O-,Platelets,1,Expired
+2025-05-20,BBNG-0022571,AB+,Plasma,1,Damage
+2025-05-22,BBNG-0022773,O+,Platelets,1,Damage
+2025-05-24,BBNG-0022931,O+,Whole blood,1,Damage
+2025-05-24,BBNG-0022967,O+,Red blood cells,1,Damage
+2025-05-26,BBNG-0022723,A-,Platelets,1,Expired
+2025-05-26,BBNG-0022724,A-,Platelets,1,Expired
+2025-05-26,BBNG-0022744,B+,Platelets,1,Expired
+2025-05-26,BBNG-0022745,B+,Platelets,1,Expired
+2025-05-26,BBNG-0023053,O+,Whole blood,1,Damage
+2025-05-27,BBNG-0022798,A-,Platelets,1,Expired
+2025-05-27,BBNG-0022812,B+,Platelets,1,Expired
+2025-05-27,BBNG-0022813,B+,Platelets,1,Expired
+2025-05-27,BBNG-0022814,B+,Platelets,1,Expired
+2025-05-27,BBNG-0022821,AB-,Platelets,1,Expired
+2025-05-27,BBNG-0022942,O+,Red blood cells,1,Damage
+2025-05-28,BBNG-0022885,A-,Platelets,1,Expired
+2025-05-28,BBNG-0022983,O+,Platelets,1,Expired
+2025-05-29,BBNG-0023003,B+,Platelets,1,Expired
+2025-05-29,BBNG-0023004,B-,Platelets,1,Expired
+2025-05-29,BBNG-0023008,AB+,Platelets,1,Expired
+2025-05-29,BBNG-0023032,O+,Platelets,1,Expired
+2025-05-29,BBNG-0023033,O+,Platelets,1,Expired
+2025-05-29,BBNG-0023034,O+,Platelets,1,Expired
+2025-05-29,BBNG-0023035,O+,Platelets,1,Expired
+2025-05-30,BBNG-0023046,AB+,Platelets,1,Expired
+2025-05-30,BBNG-0023047,AB+,Platelets,1,Expired
+2025-05-31,BBNG-0023075,B+,Platelets,1,Expired
+2025-05-31,BBNG-0023188,B+,Plasma,1,Damage
+2025-06-01,BBNG-0023099,B+,Platelets,1,Expired
+2025-06-01,BBNG-0023115,O+,Platelets,1,Expired
+2025-06-02,BBNG-0023131,B+,Platelets,1,Expired
+2025-06-02,BBNG-0023134,B-,Platelets,1,Expired
+2025-06-02,BBNG-0023152,O-,Platelets,1,Expired
+2025-06-04,BBNG-0023196,AB-,Platelets,1,Expired
+2025-06-04,BBNG-0023220,O-,Platelets,1,Expired
+2025-06-07,BBNG-0023267,A-,Platelets,1,Expired
+2025-06-07,BBNG-0023591,O+,Red blood cells,1,Temperature excursion
+2025-06-11,BBNG-0023667,B+,Red blood cells,1,Other documented reason
+2025-06-11,BBNG-0023780,AB+,Red blood cells,1,Damage
+2025-06-12,BBNG-0023622,A-,Platelets,1,Expired
+2025-06-12,BBNG-0023623,A-,Platelets,1,Expired
+2025-06-12,BBNG-0023624,A-,Platelets,1,Expired
+2025-06-12,BBNG-0023850,O+,Red blood cells,1,Damage
+2025-06-13,BBNG-0023864,A+,Red blood cells,1,Other documented reason
+2025-06-14,BBNG-0023963,AB+,Whole blood,1,Damage
+2025-06-16,BBNG-0023832,B+,Platelets,1,Expired
+2025-06-16,BBNG-0023833,B-,Platelets,1,Expired
+2025-06-16,BBNG-0023838,AB-,Platelets,1,Expired
+2025-06-16,BBNG-0024009,O+,Platelets,1,Temperature excursion
+2025-06-17,BBNG-0023884,B-,Platelets,1,Expired
+2025-06-17,BBNG-0023922,O+,Platelets,1,Expired
+2025-06-17,BBNG-0023923,O+,Platelets,1,Expired
+2025-06-17,BBNG-0023924,O+,Platelets,1,Expired
+2025-06-17,BBNG-0023930,O-,Platelets,1,Expired
+2025-06-18,BBNG-0024151,B+,Red blood cells,1,Damage
+2025-06-18,BBNG-0023964,AB+,Platelets,1,Expired
+2025-06-18,BBNG-0023965,AB+,Platelets,1,Expired
+2025-06-21,BBNG-0024104,AB+,Platelets,1,Expired
+2025-06-21,BBNG-0024105,AB+,Platelets,1,Expired
+2025-06-23,BBNG-0024455,B-,Red blood cells,1,Damage
+2025-06-23,BBNG-0024216,B-,Platelets,1,Expired
+2025-06-24,BBNG-0024275,B+,Platelets,1,Expired
+2025-06-24,BBNG-0024276,B+,Platelets,1,Expired
+2025-06-24,BBNG-0024277,B+,Platelets,1,Expired
+2025-06-24,BBNG-0024487,B+,Plasma,1,Temperature excursion
+2025-06-25,BBNG-0024397,O-,Platelets,1,Expired
+2025-06-25,BBNG-0024398,O-,Platelets,1,Expired
+2025-06-26,BBNG-0024407,A+,Platelets,1,Expired
+2025-06-26,BBNG-0024361,B+,Red blood cells,1,Damage
+2025-06-26,BBNG-0024440,O+,Platelets,1,Expired
+2025-06-27,BBNG-0024459,AB-,Platelets,1,Expired
+2025-06-28,BBNG-0024479,A+,Platelets,1,Expired
+2025-06-28,BBNG-0024708,O+,Red blood cells,1,Storage issue
+2025-06-29,BBNG-0024547,A+,Platelets,1,Expired
+2025-06-29,BBNG-0024570,B-,Platelets,1,Expired
+2025-06-29,BBNG-0024530,O+,Plasma,1,Other documented reason
+2025-06-30,BBNG-0024714,A+,Red blood cells,1,Temperature excursion
+2025-06-30,BBNG-0024733,B+,Platelets,1,Temperature excursion
+2025-06-30,BBNG-0024639,AB+,Platelets,1,Expired
+2025-06-30,BBNG-0024640,AB+,Platelets,1,Expired
+2025-06-30,BBNG-0024641,AB+,Platelets,1,Expired
+2025-06-30,BBNG-0024642,AB+,Platelets,1,Expired
+2025-06-30,BBNG-0024654,O+,Platelets,1,Expired
+2025-06-30,BBNG-0024655,O+,Platelets,1,Expired
+2025-06-30,BBNG-0024656,O+,Platelets,1,Expired
+2025-07-01,BBNG-0024666,A+,Platelets,1,Expired
+2025-07-05,BBNG-0024675,B+,Plasma,1,Other documented reason
+2025-07-05,BBNG-0024698,B+,Plasma,1,Damage
+2025-07-07,BBNG-0024839,AB+,Platelets,1,Expired
+2025-07-07,BBNG-0024853,O-,Platelets,1,Expired
+2025-07-08,BBNG-0024921,A+,Whole blood,1,Temperature excursion
+2025-07-09,BBNG-0024907,AB+,Platelets,1,Expired
+2025-07-09,BBNG-0024908,AB+,Platelets,1,Expired
+2025-07-11,BBNG-0024950,B-,Platelets,1,Expired
+2025-07-11,BBNG-0024877,O+,Plasma,1,Storage issue
+2025-07-12,BBNG-0024986,B+,Platelets,1,Expired
+2025-07-13,BBNG-0025032,B+,Platelets,1,Expired
+2025-07-13,BBNG-0025033,B+,Platelets,1,Expired
+2025-07-13,BBNG-0025034,B+,Platelets,1,Expired
+2025-07-14,BBNG-0025079,A-,Platelets,1,Expired
+2025-07-14,BBNG-0025080,A-,Platelets,1,Expired
+2025-07-14,BBNG-0025103,AB+,Platelets,1,Expired
+2025-07-14,BBNG-0025124,O-,Platelets,1,Expired
+2025-07-14,BBNG-0025125,O-,Platelets,1,Expired
+2025-07-16,BBNG-0025182,B-,Platelets,1,Expired
+2025-07-17,BBNG-0024624,A-,Plasma,1,Temperature excursion
+2025-07-19,BBNG-0025259,AB-,Platelets,1,Expired
+2025-07-19,BBNG-0025416,O+,Whole blood,1,Other documented reason
+2025-07-23,BBNG-0025565,A+,Red blood cells,1,Temperature excursion
+2025-07-23,BBNG-0025408,B-,Platelets,1,Expired
+2025-07-24,BBNG-0025442,A-,Platelets,1,Expired
+2025-07-24,BBNG-0025461,AB+,Platelets,1,Expired
+2025-07-26,BBNG-0025528,AB-,Platelets,1,Expired
+2025-07-26,BBNG-0025700,O+,Plasma,1,Storage issue
+2025-07-27,BBNG-0025577,A+,Platelets,1,Expired
+2025-07-27,BBNG-0025590,AB-,Platelets,1,Expired
+2025-07-27,BBNG-0025756,O+,Red blood cells,1,Damage
+2025-07-28,BBNG-0025659,O+,Platelets,1,Expired
+2025-07-28,BBNG-0025660,O+,Platelets,1,Expired
+2025-07-28,BBNG-0025661,O+,Platelets,1,Expired
+2025-07-29,BBNG-0025674,A-,Platelets,1,Expired
+2025-07-29,BBNG-0025678,B-,Platelets,1,Expired
+2025-07-29,BBNG-0025679,B-,Platelets,1,Expired
+2025-07-29,BBNG-0025695,O+,Platelets,1,Expired
+2025-07-29,BBNG-0025696,O+,Platelets,1,Expired
+2025-07-29,BBNG-0025697,O+,Platelets,1,Expired
+2025-07-29,BBNG-0025698,O+,Platelets,1,Expired
+2025-08-01,BBNG-0025813,AB-,Platelets,1,Expired
+2025-08-04,BBNG-0025881,A-,Platelets,1,Expired
+2025-08-04,BBNG-0025898,AB+,Platelets,1,Expired
+2025-08-07,BBNG-0025994,AB-,Platelets,1,Expired
+2025-08-11,BBNG-0026333,O+,Red blood cells,1,Damage
+2025-08-12,BBNG-0026409,O+,Whole blood,1,Other documented reason
+2025-08-13,BBNG-0026310,O-,Platelets,1,Expired
+2025-08-13,BBNG-0026311,O-,Platelets,1,Expired
+2025-08-15,BBNG-0026371,O+,Red blood cells,1,Temperature excursion
+2025-08-18,BBNG-0026477,A-,Platelets,1,Expired
+2025-08-20,BBNG-0026559,A+,Platelets,1,Expired
+2025-08-20,BBNG-0026560,A+,Platelets,1,Expired
+2025-08-20,BBNG-0026562,A-,Platelets,1,Expired
+2025-08-20,BBNG-0026576,AB+,Platelets,1,Expired
+2025-08-20,BBNG-0026577,AB+,Platelets,1,Expired
+2025-08-23,BBNG-0026653,AB-,Platelets,1,Expired
+2025-08-23,BBNG-0026654,AB-,Platelets,1,Expired
+2025-08-24,BBNG-0026718,A+,Red blood cells,1,Other documented reason
+2025-08-24,BBNG-0026689,B-,Platelets,1,Expired
+2025-08-24,BBNG-0026705,O-,Platelets,1,Expired
+2025-08-24,BBNG-0026706,O-,Platelets,1,Expired
+2025-08-25,BBNG-0026721,A-,Platelets,1,Expired
+2025-08-30,BBNG-0026884,A-,Platelets,1,Expired
+2025-09-01,BBNG-0027063,A+,Platelets,1,Storage issue
+2025-09-01,BBNG-0026883,A+,Plasma,1,Storage issue
+2025-09-03,BBNG-0027031,B+,Platelets,1,Expired
+2025-09-03,BBNG-0027037,AB+,Platelets,1,Expired
+2025-09-03,BBNG-0027038,AB+,Platelets,1,Expired
+2025-09-05,BBNG-0026870,A-,Whole blood,1,Storage issue
+2025-09-06,BBNG-0027122,AB-,Platelets,1,Expired
+2025-09-07,BBNG-0027154,B-,Platelets,1,Expired
+2025-09-09,BBNG-0027214,A-,Platelets,1,Expired
+2025-09-12,BBNG-0027416,A+,Red blood cells,1,Storage issue
+2025-09-13,BBNG-0027366,O-,Platelets,1,Expired
+2025-09-14,BBNG-0027398,AB-,Platelets,1,Expired
+2025-09-15,BBNG-0027430,AB+,Platelets,1,Expired
+2025-09-16,BBNG-0027471,A+,Platelets,1,Expired
+2025-09-16,BBNG-0027472,A+,Platelets,1,Expired
+2025-09-16,BBNG-0027477,A-,Platelets,1,Expired
+2025-09-16,BBNG-0027478,A-,Platelets,1,Expired
+2025-09-16,BBNG-0027488,B-,Platelets,1,Expired
+2025-09-16,BBNG-0027492,AB-,Platelets,1,Expired
+2025-09-17,BBNG-0027568,A-,Whole blood,1,Other documented reason
+2025-09-17,BBNG-0027534,AB+,Platelets,1,Expired
+2025-09-17,BBNG-0027556,O+,Platelets,1,Expired
+2025-09-17,BBNG-0027557,O+,Platelets,1,Expired
+2025-09-17,BBNG-0027558,O+,Platelets,1,Expired
+2025-09-17,BBNG-0027559,O+,Platelets,1,Expired
+2025-09-20,BBNG-0027662,AB-,Whole blood,1,Damage
+2025-09-21,BBNG-0027634,AB-,Platelets,1,Expired
+2025-09-23,BBNG-0027704,B+,Platelets,1,Expired
+2025-09-23,BBNG-0027705,B+,Platelets,1,Expired
+2025-09-23,BBNG-0027706,B+,Platelets,1,Expired
+2025-09-26,BBNG-0027814,AB-,Platelets,1,Expired
+2025-09-27,BBNG-0027841,AB+,Platelets,1,Expired
+2025-09-27,BBNG-0027842,AB+,Platelets,1,Expired
+2025-09-27,BBNG-0027843,AB+,Platelets,1,Expired
+2025-09-27,BBNG-0027844,AB+,Platelets,1,Expired
+2025-09-28,BBNG-0027874,B-,Platelets,1,Expired
+2025-09-29,BBNG-0027933,O+,Platelets,1,Expired
+2025-09-29,BBNG-0027934,O+,Platelets,1,Expired
+2025-09-30,BBNG-0027974,O+,Platelets,1,Expired
+2025-10-01,BBNG-0027988,A+,Platelets,1,Expired
+2025-10-01,BBNG-0027989,A+,Platelets,1,Expired
+2025-10-01,BBNG-0027990,A+,Platelets,1,Expired
+2025-10-01,BBNG-0027991,A+,Platelets,1,Expired
+2025-10-02,BBNG-0028016,A-,Platelets,1,Expired
+2025-10-02,BBNG-0028021,B-,Platelets,1,Expired
+2025-10-02,BBNG-0028029,O+,Platelets,1,Expired
+2025-10-02,BBNG-0028030,O+,Platelets,1,Expired
+2025-10-02,BBNG-0028031,O-,Platelets,1,Expired
+2025-10-03,BBNG-0028040,AB-,Platelets,1,Expired
+2025-10-04,BBNG-0028203,O+,Red blood cells,1,Storage issue
+2025-10-06,BBNG-0028176,A+,Whole blood,1,Storage issue
+2025-10-06,BBNG-0028127,A-,Platelets,1,Expired
+2025-10-06,BBNG-0028135,AB+,Platelets,1,Expired
+2025-10-07,BBNG-0028152,B+,Platelets,1,Expired
+2025-10-07,BBNG-0028153,B+,Platelets,1,Expired
+2025-10-07,BBNG-0028156,B-,Platelets,1,Expired
+2025-10-08,BBNG-0028216,O-,Platelets,1,Expired
+2025-10-08,BBNG-0028217,O-,Platelets,1,Expired
+2025-10-12,BBNG-0028305,A+,Platelets,1,Expired
+2025-10-12,BBNG-0028306,A+,Platelets,1,Expired
+2025-10-12,BBNG-0028470,O+,Red blood cells,1,Storage issue
+2025-10-13,BBNG-0028407,O-,Platelets,1,Expired
+2025-10-14,BBNG-0028419,A-,Platelets,1,Expired
+2025-10-16,BBNG-0028543,AB+,Platelets,1,Expired
+2025-10-19,BBNG-0028647,O-,Platelets,1,Expired
+2025-10-20,BBNG-0028656,A-,Platelets,1,Expired
+2025-10-21,BBNG-0028702,A-,Platelets,1,Expired
+2025-10-21,BBNG-0028708,AB+,Platelets,1,Expired
+2025-10-21,BBNG-0028709,AB+,Platelets,1,Expired
+2025-10-22,BBNG-0028743,B-,Platelets,1,Expired
+2025-10-23,BBNG-0028894,A+,Red blood cells,1,Damage
+2025-10-24,BBNG-0028776,B-,Platelets,1,Expired
+2025-10-26,BBNG-0028854,A-,Platelets,1,Expired
+2025-10-26,BBNG-0028870,AB-,Platelets,1,Expired
+2025-10-27,BBNG-0028939,O-,Platelets,1,Expired
+2025-10-27,BBNG-0028940,O-,Platelets,1,Expired
+2025-10-27,BBNG-0028532,O-,Plasma,1,Damage
+2025-10-28,BBNG-0029165,A+,Whole blood,1,Damage
+2025-10-28,BBNG-0028974,AB-,Platelets,1,Expired
+2025-10-29,BBNG-0029016,A+,Platelets,1,Expired
+2025-10-31,BBNG-0029138,B+,Platelets,1,Expired
+2025-11-01,BBNG-0029180,B+,Platelets,1,Expired
+2025-11-01,BBNG-0029182,B-,Platelets,1,Expired
+2025-11-02,BBNG-0029206,A-,Platelets,1,Expired
+2025-11-02,BBNG-0029211,B+,Platelets,1,Expired
+2025-11-02,BBNG-0029212,B+,Platelets,1,Expired
+2025-11-02,BBNG-0029213,B+,Platelets,1,Expired
+2025-11-02,BBNG-0029214,B+,Platelets,1,Expired
+2025-11-04,BBNG-0029283,A-,Platelets,1,Expired
+2025-11-04,BBNG-0029284,A-,Platelets,1,Expired
+2025-11-04,BBNG-0029293,O+,Platelets,1,Expired
+2025-11-09,BBNG-0029381,AB-,Platelets,1,Expired
+2025-11-11,BBNG-0029601,A+,Whole blood,1,Temperature excursion
+2025-11-11,BBNG-0029431,A-,Platelets,1,Expired
+2025-11-11,BBNG-0029432,A-,Platelets,1,Expired
+2025-11-12,BBNG-0029507,B-,Platelets,1,Expired
+2025-11-15,BBNG-0029637,B+,Platelets,1,Expired
+2025-11-15,BBNG-0029638,B+,Platelets,1,Expired
+2025-11-15,BBNG-0029641,B+,Plasma,1,Storage issue
+2025-11-16,BBNG-0029618,A+,Plasma,1,Temperature excursion
+2025-11-17,BBNG-0029716,A+,Platelets,1,Expired
+2025-11-17,BBNG-0029717,A+,Platelets,1,Expired
+2025-11-18,BBNG-0029753,A+,Platelets,1,Expired
+2025-11-18,BBNG-0029754,A+,Platelets,1,Expired
+2025-11-18,BBNG-0029755,A+,Platelets,1,Expired
+2025-11-19,BBNG-0029794,AB-,Platelets,1,Expired
+2025-11-20,BBNG-0029811,B+,Platelets,1,Expired
+2025-11-20,BBNG-0029813,AB+,Platelets,1,Expired
+2025-11-20,BBNG-0029820,O+,Platelets,1,Expired
+2025-11-21,BBNG-0029827,AB+,Platelets,1,Expired
+2025-11-21,BBNG-0029942,O+,Red blood cells,1,Damage
+2025-11-21,BBNG-0029836,O-,Platelets,1,Expired
+2025-11-22,BBNG-0029852,O+,Platelets,1,Expired
+2025-11-22,BBNG-0029853,O+,Platelets,1,Expired
+2025-11-22,BBNG-0029854,O+,Platelets,1,Expired
+2025-11-24,BBNG-0029907,O+,Platelets,1,Expired
+2025-11-25,BBNG-0029918,A+,Platelets,1,Expired
+2025-11-25,BBNG-0029926,B-,Platelets,1,Expired
+2025-11-25,BBNG-0029930,AB+,Platelets,1,Expired
+2025-11-26,BBNG-0029959,AB+,Platelets,1,Expired
+2025-11-27,BBNG-0029970,AB-,Platelets,1,Expired
+2025-12-01,BBNG-0030306,O+,Platelets,1,Storage issue
+2025-12-01,BBNG-0030103,O-,Platelets,1,Expired
+2025-12-02,BBNG-0030135,B-,Platelets,1,Expired
+2025-12-02,BBNG-0030161,O-,Platelets,1,Expired
+2025-12-02,BBNG-0030162,O-,Platelets,1,Expired
+2025-12-02,BBNG-0030163,O-,Platelets,1,Expired
+2025-12-05,BBNG-0030451,B-,Plasma,1,Damage
+2025-12-06,BBNG-0030337,B-,Platelets,1,Expired
+2025-12-09,BBNG-0030497,AB+,Platelets,1,Expired
+2025-12-09,BBNG-0030517,O+,Platelets,1,Expired
+2025-12-10,BBNG-0030536,B+,Platelets,1,Expired
+2025-12-10,BBNG-0030537,B+,Platelets,1,Expired
+2025-12-10,BBNG-0030538,B+,Platelets,1,Expired
+2025-12-15,BBNG-0030721,A+,Red blood cells,1,Damage
+2025-12-15,BBNG-0030726,A+,Red blood cells,1,Other documented reason
+2025-12-15,BBNG-0030688,A-,Platelets,1,Expired
+2025-12-16,BBNG-0030734,A-,Platelets,1,Expired
+2025-12-16,BBNG-0030689,B+,Red blood cells,1,Temperature excursion
+2025-12-16,BBNG-0030748,AB-,Platelets,1,Expired
+2025-12-17,BBNG-0030778,B-,Platelets,1,Expired
+2025-12-18,BBNG-0030829,B+,Platelets,1,Temperature excursion
+2025-12-20,BBNG-0030834,AB+,Platelets,1,Expired
+2025-12-21,BBNG-0030859,A-,Platelets,1,Expired
+2025-12-21,BBNG-0030867,AB-,Platelets,1,Expired
+2025-12-21,BBNG-0030868,AB-,Platelets,1,Expired
+2025-12-22,BBNG-0030899,A+,Platelets,1,Expired
+2025-12-22,BBNG-0030900,A+,Platelets,1,Expired
+2025-12-22,BBNG-0030901,A+,Platelets,1,Expired
+2025-12-22,BBNG-0030902,A+,Platelets,1,Expired
+2025-12-22,BBNG-0030958,O-,Platelets,1,Expired
+2025-12-22,BBNG-0030959,O-,Platelets,1,Expired
+2025-12-24,BBNG-0031023,B-,Platelets,1,Expired
+2025-12-25,BBNG-0029932,AB-,Whole blood,1,Expired
+2025-12-27,BBNG-0031226,B+,Whole blood,1,Storage issue
+2025-12-29,BBNG-0031178,A-,Platelets,1,Expired
+2025-12-30,BBNG-0031240,AB-,Platelets,1,Expired
+2026-01-02,BBNG-0031612,A+,Red blood cells,1,Damage
+2026-01-04,BBNG-0031482,A+,Platelets,1,Expired
+2026-01-04,BBNG-0031483,A+,Platelets,1,Expired
+2026-01-04,BBNG-0031484,A+,Platelets,1,Expired
+2026-01-05,BBNG-0031551,A-,Platelets,1,Expired
+2026-01-05,BBNG-0031562,AB+,Platelets,1,Expired
+2026-01-06,BBNG-0031618,A+,Platelets,1,Expired
+2026-01-06,BBNG-0031619,A+,Platelets,1,Expired
+2026-01-06,BBNG-0031620,A+,Platelets,1,Expired
+2026-01-06,BBNG-0031621,A+,Platelets,1,Expired
+2026-01-06,BBNG-0031644,AB+,Platelets,1,Expired
+2026-01-06,BBNG-0031645,AB+,Platelets,1,Expired
+2026-01-06,BBNG-0031671,O+,Platelets,1,Expired
+2026-01-07,BBNG-0031690,A+,Platelets,1,Expired
+2026-01-07,BBNG-0031691,A+,Platelets,1,Expired
+2026-01-07,BBNG-0031714,AB-,Platelets,1,Expired
+2026-01-07,BBNG-0031715,AB-,Platelets,1,Expired
+2026-01-07,BBNG-0031737,O-,Platelets,1,Expired
+2026-01-07,BBNG-0031738,O-,Platelets,1,Expired
+2026-01-10,BBNG-0031747,A+,Red blood cells,1,Storage issue
+2026-01-13,BBNG-0031935,AB+,Platelets,1,Expired
+2026-01-13,BBNG-0031936,AB+,Platelets,1,Expired
+2026-01-14,BBNG-0031953,A+,Platelets,1,Expired
+2026-01-14,BBNG-0031954,A+,Platelets,1,Expired
+2026-01-14,BBNG-0031955,A+,Platelets,1,Expired
+2026-01-15,BBNG-0031987,AB-,Platelets,1,Expired
+2026-01-17,BBNG-0032014,B-,Platelets,1,Expired
+2026-01-18,BBNG-0032216,A+,Red blood cells,1,Storage issue
+2026-01-18,BBNG-0032048,A-,Platelets,1,Expired
+2026-01-18,BBNG-0032049,A-,Platelets,1,Expired
+2026-01-18,BBNG-0032057,B-,Platelets,1,Expired
+2026-01-19,BBNG-0032228,B+,Whole blood,1,Damage
+2026-01-20,BBNG-0032175,AB-,Platelets,1,Expired
+2026-01-20,BBNG-0032195,O+,Platelets,1,Expired
+2026-01-21,BBNG-0032223,A+,Platelets,1,Expired
+2026-01-22,BBNG-0032234,AB+,Red blood cells,1,Storage issue
+2026-01-22,BBNG-0032268,AB+,Platelets,1,Expired
+2026-01-22,BBNG-0032280,O-,Platelets,1,Expired
+2026-01-23,BBNG-0032381,A+,Whole blood,1,Damage
+2026-01-24,BBNG-0032403,O+,Plasma,1,Storage issue
+2026-01-25,BBNG-0032380,A+,Whole blood,1,Storage issue
+2026-01-26,BBNG-0032375,O+,Platelets,1,Expired
+2026-01-27,BBNG-0032392,B-,Platelets,1,Expired
+2026-01-28,BBNG-0032426,B+,Platelets,1,Expired
+2026-01-28,BBNG-0032427,B+,Platelets,1,Expired
+2026-01-28,BBNG-0032429,B-,Platelets,1,Expired
+2026-01-28,BBNG-0032430,B-,Platelets,1,Expired
+2026-01-28,BBNG-0032431,B-,Platelets,1,Expired
+2026-01-29,BBNG-0032524,B+,Red blood cells,1,Temperature excursion
+2026-01-31,BBNG-0032766,O+,Platelets,1,Storage issue
+2026-02-03,BBNG-0032798,A+,Red blood cells,1,Storage issue
+2026-02-03,BBNG-0032647,B-,Platelets,1,Expired
+2026-02-04,BBNG-0032904,A+,Red blood cells,1,Temperature excursion
+2026-02-04,BBNG-0032981,A-,Plasma,1,Storage issue
+2026-02-04,BBNG-0032745,AB+,Platelets,1,Expired
+2026-02-04,BBNG-0032746,AB+,Platelets,1,Expired
+2026-02-04,BBNG-0032747,AB+,Platelets,1,Expired
+2026-02-05,BBNG-0032818,B+,Platelets,1,Expired
+2026-02-05,BBNG-0033094,B+,Platelets,1,Temperature excursion
+2026-02-06,BBNG-0033170,A+,Red blood cells,1,Damage
+2026-02-07,BBNG-0033217,O+,Red blood cells,1,Damage
+2026-02-08,BBNG-0033001,AB-,Platelets,1,Expired
+2026-02-09,BBNG-0033247,B+,Red blood cells,1,Damage
+2026-02-09,BBNG-0033106,AB+,Platelets,1,Expired
+2026-02-09,BBNG-0033107,AB+,Platelets,1,Expired
+2026-02-09,BBNG-0033108,AB+,Platelets,1,Expired
+2026-02-09,BBNG-0033115,AB-,Platelets,1,Expired
+2026-02-10,BBNG-0033180,A-,Platelets,1,Expired
+2026-02-10,BBNG-0033181,A-,Platelets,1,Expired
+2026-02-10,BBNG-0033199,B-,Platelets,1,Expired
+2026-02-10,BBNG-0033200,B-,Platelets,1,Expired
+2026-02-11,BBNG-0033294,O-,Platelets,1,Expired
+2026-02-11,BBNG-0033295,O-,Platelets,1,Expired
+2026-02-12,BBNG-0033476,AB+,Red blood cells,1,Damage
+2026-02-13,BBNG-0033534,A+,Red blood cells,1,Storage issue
+2026-02-13,BBNG-0033742,O+,Red blood cells,1,Storage issue
+2026-02-14,BBNG-0033402,A+,Platelets,1,Expired
+2026-02-14,BBNG-0033403,A+,Platelets,1,Expired
+2026-02-14,BBNG-0033404,A+,Platelets,1,Expired
+2026-02-14,BBNG-0033836,O+,Platelets,1,Temperature excursion
+2026-02-15,BBNG-0033430,A+,Platelets,1,Expired
+2026-02-15,BBNG-0033431,A+,Platelets,1,Expired
+2026-02-15,BBNG-0033432,A+,Platelets,1,Expired
+2026-02-15,BBNG-0033693,B+,Red blood cells,1,Damage
+2026-02-15,BBNG-0033469,B-,Platelets,1,Expired
+2026-02-16,BBNG-0033545,A+,Platelets,1,Expired
+2026-02-16,BBNG-0033546,A+,Platelets,1,Expired
+2026-02-16,BBNG-0033547,A+,Platelets,1,Expired
+2026-02-16,BBNG-0033548,A+,Platelets,1,Expired
+2026-02-16,BBNG-0033886,O+,Red blood cells,1,Storage issue
+2026-02-16,BBNG-0033612,O+,Platelets,1,Expired
+2026-02-16,BBNG-0033613,O+,Platelets,1,Expired
+2026-02-17,BBNG-0033876,O+,Whole blood,1,Damage
+2026-02-17,BBNG-0033748,O+,Platelets,1,Expired
+2026-02-17,BBNG-0033753,O-,Platelets,1,Expired
+2026-02-18,BBNG-0033787,B+,Platelets,1,Expired
+2026-02-18,BBNG-0033788,B+,Platelets,1,Expired
+2026-02-18,BBNG-0033789,B+,Platelets,1,Expired
+2026-02-18,BBNG-0033790,B+,Platelets,1,Expired
+2026-02-18,BBNG-0033807,AB-,Platelets,1,Expired
+2026-02-18,BBNG-0033839,O-,Platelets,1,Expired
+2026-02-19,BBNG-0033850,A-,Platelets,1,Expired
+2026-02-19,BBNG-0033866,B-,Platelets,1,Expired
+2026-02-19,BBNG-0033871,AB+,Platelets,1,Expired
+2026-02-19,BBNG-0033872,AB+,Platelets,1,Expired
+2026-02-19,BBNG-0033873,AB+,Platelets,1,Expired
+2026-02-19,BBNG-0033874,AB+,Platelets,1,Expired
+2026-02-19,BBNG-0033481,AB+,Plasma,1,Storage issue
+2026-02-19,BBNG-0033875,AB-,Platelets,1,Expired
+2026-02-20,BBNG-0033981,A-,Whole blood,1,Storage issue
+2026-02-20,BBNG-0034091,O+,Red blood cells,1,Damage
+2026-02-22,BBNG-0033990,B-,Platelets,1,Expired
+2026-02-22,BBNG-0033991,B-,Platelets,1,Expired
+2026-02-22,BBNG-0034025,O-,Platelets,1,Expired
+2026-02-22,BBNG-0034026,O-,Platelets,1,Expired
+2026-02-23,BBNG-0034062,B+,Platelets,1,Expired
+2026-02-24,BBNG-0034124,B+,Platelets,1,Expired
+2026-02-24,BBNG-0034130,AB+,Platelets,1,Expired
+2026-02-24,BBNG-0034131,AB+,Platelets,1,Expired
+2026-02-25,BBNG-0034180,AB+,Platelets,1,Expired
+2026-02-25,BBNG-0034181,AB+,Platelets,1,Expired
+2026-02-25,BBNG-0034182,AB+,Platelets,1,Expired
+2026-02-27,BBNG-0034460,AB+,Red blood cells,1,Damage
+2026-02-27,BBNG-0034292,AB-,Platelets,1,Expired
+2026-02-28,BBNG-0034641,O+,Whole blood,1,Damage
+2026-02-28,BBNG-0034579,O+,Red blood cells,1,Temperature excursion
+2026-03-01,BBNG-0034365,A-,Platelets,1,Expired
+2026-03-01,BBNG-0034428,O+,Platelets,1,Expired
+2026-03-03,BBNG-0034644,O+,Whole blood,1,Storage issue
+2026-03-04,BBNG-0034638,AB+,Platelets,1,Expired
+2026-03-04,BBNG-0034547,AB-,Red blood cells,1,Storage issue
+2026-03-04,BBNG-0034670,O+,Platelets,1,Expired
+2026-03-04,BBNG-0034671,O+,Platelets,1,Expired
+2026-03-04,BBNG-0034672,O+,Platelets,1,Expired
+2026-03-05,BBNG-0034712,O-,Platelets,1,Expired
+2026-03-06,BBNG-0034912,A+,Whole blood,1,Damage
+2026-03-06,BBNG-0034738,O-,Platelets,1,Expired
+2026-03-07,BBNG-0034751,A-,Platelets,1,Expired
+2026-03-08,BBNG-0034806,AB+,Platelets,1,Expired
+2026-03-08,BBNG-0035105,O+,Red blood cells,1,Temperature excursion
+2026-03-09,BBNG-0034881,AB-,Platelets,1,Expired
+2026-03-09,BBNG-0034882,AB-,Platelets,1,Expired
+2026-03-09,BBNG-0035157,O+,Red blood cells,1,Damage
+2026-03-11,BBNG-0035000,A+,Platelets,1,Expired
+2026-03-11,BBNG-0035209,B+,Red blood cells,1,Storage issue
+2026-03-12,BBNG-0035067,A+,Platelets,1,Expired
+2026-03-12,BBNG-0035068,A+,Platelets,1,Expired
+2026-03-12,BBNG-0035069,A+,Platelets,1,Expired
+2026-03-12,BBNG-0035070,A+,Platelets,1,Expired
+2026-03-13,BBNG-0035469,B-,Whole blood,1,Storage issue
+2026-03-13,BBNG-0034940,B-,Plasma,1,Temperature excursion
+2026-03-14,BBNG-0035407,O+,Red blood cells,1,Temperature excursion
+2026-03-15,BBNG-0035310,B+,Platelets,1,Expired
+2026-03-15,BBNG-0035311,B+,Platelets,1,Expired
+2026-03-16,BBNG-0035359,A-,Platelets,1,Expired
+2026-03-16,BBNG-0035370,B+,Platelets,1,Expired
+2026-03-16,BBNG-0035371,B-,Platelets,1,Expired
+2026-03-16,BBNG-0035381,AB-,Platelets,1,Expired
+2026-03-17,BBNG-0035467,B+,Platelets,1,Expired
+2026-03-17,BBNG-0035468,B+,Platelets,1,Expired
+2026-03-17,BBNG-0035486,O-,Platelets,1,Expired
+2026-03-18,BBNG-0035488,A+,Platelets,1,Expired
+2026-03-18,BBNG-0035489,A+,Platelets,1,Expired
+2026-03-18,BBNG-0035490,A+,Platelets,1,Expired
+2026-03-18,BBNG-0035491,A+,Platelets,1,Expired
+2026-03-18,BBNG-0035492,A+,Platelets,1,Expired
+2026-03-19,BBNG-0035443,A+,Red blood cells,1,Storage issue
+2026-03-19,BBNG-0035537,AB+,Platelets,1,Expired
+2026-03-21,BBNG-0035560,A-,Platelets,1,Expired
+2026-03-21,BBNG-0035561,A-,Platelets,1,Expired
+2026-03-21,BBNG-0035562,A-,Platelets,1,Expired
+2026-03-22,BBNG-0035577,AB+,Platelets,1,Expired
+2026-03-22,BBNG-0035578,AB+,Platelets,1,Expired
+2026-03-24,BBNG-0035639,B+,Platelets,1,Expired
+2026-03-26,BBNG-0035716,AB-,Platelets,1,Expired
+2026-03-27,BBNG-0035738,AB-,Platelets,1,Expired
+2026-03-30,BBNG-0036138,O+,Red blood cells,1,Damage
+2026-04-01,BBNG-0036211,A+,Red blood cells,1,Damage
+2026-04-01,BBNG-0036024,A-,Platelets,1,Expired
+2026-04-01,BBNG-0036036,B-,Platelets,1,Expired
+2026-04-01,BBNG-0036037,B-,Platelets,1,Expired
+2026-04-08,BBNG-0036409,A-,Platelets,1,Expired
+2026-04-11,BBNG-0036610,B+,Platelets,1,Expired
+2026-04-12,BBNG-0036681,B+,Platelets,1,Expired
+2026-04-12,BBNG-0036682,B+,Platelets,1,Expired
+2026-04-12,BBNG-0036683,B+,Platelets,1,Expired
+2026-04-12,BBNG-0036684,B+,Platelets,1,Expired
+2026-04-12,BBNG-0036685,B+,Platelets,1,Expired
+2026-04-12,BBNG-0036686,B+,Platelets,1,Expired
+2026-04-12,BBNG-0036702,AB-,Platelets,1,Expired
+2026-04-13,BBNG-0036834,O+,Platelets,1,Expired
+2026-04-15,BBNG-0037040,B+,Red blood cells,1,Storage issue
+2026-04-16,BBNG-0037122,A+,Red blood cells,1,Damage
+2026-04-19,BBNG-0037129,A-,Platelets,1,Expired
+2026-04-19,BBNG-0037140,B-,Platelets,1,Expired
+2026-04-20,BBNG-0037193,A-,Platelets,1,Expired
+2026-04-22,BBNG-0037567,B+,Red blood cells,1,Storage issue
+2026-04-22,BBNG-0037342,B+,Platelets,1,Expired
+2026-04-22,BBNG-0037343,B+,Platelets,1,Expired
+2026-04-22,BBNG-0037356,AB-,Platelets,1,Expired
+2026-04-23,BBNG-0037411,A+,Platelets,1,Expired
+2026-04-24,BBNG-0037493,O+,Red blood cells,1,Storage issue
+2026-04-25,BBNG-0037679,B+,Whole blood,1,Temperature excursion
+2026-04-27,BBNG-0037639,B-,Platelets,1,Expired
+2026-04-28,BBNG-0037884,A+,Plasma,1,Damage
+2026-04-28,BBNG-0037698,AB+,Platelets,1,Expired
+2026-04-29,BBNG-0037755,AB+,Platelets,1,Expired
+2026-04-29,BBNG-0037756,AB+,Platelets,1,Expired
+2026-04-29,BBNG-0037757,AB+,Platelets,1,Expired
+2026-04-30,BBNG-0038039,O+,Whole blood,1,Damage
+2026-05-03,BBNG-0037990,O-,Platelets,1,Expired
+2026-05-04,BBNG-0038057,O+,Platelets,1,Expired
+2026-05-04,BBNG-0038058,O+,Platelets,1,Expired
+2026-05-04,BBNG-0038059,O+,Platelets,1,Expired
+2026-05-04,BBNG-0038060,O+,Platelets,1,Expired
+2026-05-04,BBNG-0038061,O+,Platelets,1,Expired
+2026-05-04,BBNG-0038068,O-,Platelets,1,Expired
+2026-05-05,BBNG-0038088,A-,Platelets,1,Expired
+2026-05-05,BBNG-0038113,AB-,Platelets,1,Expired
+2026-05-05,BBNG-0038114,AB-,Platelets,1,Expired
+2026-05-05,BBNG-0038155,O+,Platelets,1,Expired
+2026-05-05,BBNG-0038156,O+,Platelets,1,Expired
+2026-05-06,BBNG-0038190,AB+,Platelets,1,Expired
+2026-05-07,BBNG-0038317,O+,Whole blood,1,Damage
+2026-05-07,BBNG-0038363,O+,Red blood cells,1,Temperature excursion
+2026-05-08,BBNG-0038335,A+,Red blood cells,1,Storage issue
+2026-05-08,BBNG-0038274,AB+,Platelets,1,Expired
+2026-05-09,BBNG-0038298,A+,Platelets,1,Expired
+2026-05-09,BBNG-0038299,A+,Platelets,1,Expired
+2026-05-09,BBNG-0038313,AB+,Platelets,1,Expired
+2026-05-09,BBNG-0038314,AB+,Platelets,1,Expired
+2026-05-10,BBNG-0038337,A+,Platelets,1,Expired
+2026-05-10,BBNG-0038338,A+,Platelets,1,Expired
+2026-05-10,BBNG-0037747,B+,Plasma,1,Storage issue
+2026-05-11,BBNG-0038391,B-,Platelets,1,Expired
+2026-05-11,BBNG-0038394,AB+,Platelets,1,Expired
+2026-05-12,BBNG-0038415,A-,Platelets,1,Expired
+2026-05-12,BBNG-0038426,B-,Platelets,1,Expired
+2026-05-16,BBNG-0038536,AB+,Platelets,1,Expired
+2026-05-17,BBNG-0038596,AB+,Platelets,1,Expired
+2026-05-18,BBNG-0038643,AB-,Platelets,1,Expired
+2026-05-21,BBNG-0038757,A+,Platelets,1,Expired
+2026-05-21,BBNG-0038758,A+,Platelets,1,Expired
+2026-05-22,BBNG-0038790,A+,Platelets,1,Expired
+2026-05-22,BBNG-0038791,A+,Platelets,1,Expired
+2026-05-23,BBNG-0038862,AB-,Platelets,1,Expired
+2026-05-26,BBNG-0039010,B-,Platelets,1,Expired
+2026-05-27,BBNG-0038830,O-,Plasma,1,Storage issue
+2026-05-28,BBNG-0039084,B-,Platelets,1,Expired
+2026-05-29,BBNG-0039358,A+,Red blood cells,1,Storage issue
+2026-06-04,BBNG-0039545,AB-,Platelets,1,Expired
+2026-06-06,BBNG-0039663,AB+,Platelets,1,Expired
+2026-06-06,BBNG-0039664,AB+,Platelets,1,Expired
+2026-06-06,BBNG-0039665,AB+,Platelets,1,Expired
+2026-06-08,BBNG-0039890,O+,Platelets,1,Expired
+2026-06-08,BBNG-0039891,O+,Platelets,1,Expired
+2026-06-08,BBNG-0039892,O+,Platelets,1,Expired
+2026-06-09,BBNG-0039949,B-,Platelets,1,Expired
+2026-06-09,BBNG-0039950,B-,Platelets,1,Expired
+2026-06-09,BBNG-0039952,AB+,Platelets,1,Expired
+2026-06-09,BBNG-0039984,O+,Platelets,1,Expired
+2026-06-09,BBNG-0039985,O+,Platelets,1,Expired
+2026-06-10,BBNG-0040010,AB-,Platelets,1,Expired
+2026-06-11,BBNG-0040048,O-,Platelets,1,Expired
+2026-06-14,BBNG-0040087,B-,Platelets,1,Expired
+2026-06-14,BBNG-0040303,O+,Red blood cells,1,Temperature excursion
+2026-06-15,BBNG-0040123,AB-,Platelets,1,Expired
+2026-06-16,BBNG-0040154,A+,Platelets,1,Expired
+2026-06-16,BBNG-0040284,A+,Platelets,1,Storage issue
+2026-06-16,BBNG-0040192,O+,Platelets,1,Expired
+2026-06-16,BBNG-0040193,O+,Platelets,1,Expired
+2026-06-16,BBNG-0040194,O+,Platelets,1,Expired
+2026-06-17,BBNG-0040311,A+,Red blood cells,1,Storage issue
+2026-06-18,BBNG-0040296,B-,Platelets,1,Expired
+2026-06-19,BBNG-0040557,AB+,Platelets,1,Damage
+2026-06-20,BBNG-0040379,B-,Platelets,1,Expired
+2026-06-22,BBNG-0040526,A-,Platelets,1,Expired
+2026-06-22,BBNG-0040527,A-,Platelets,1,Expired
+2026-06-22,BBNG-0040528,A-,Platelets,1,Expired
+2026-06-22,BBNG-0040529,A-,Platelets,1,Expired
+2026-06-22,BBNG-0040530,A-,Platelets,1,Expired
+2026-06-22,BBNG-0040531,A-,Platelets,1,Expired
+2026-06-22,BBNG-0040548,B+,Platelets,1,Expired
+2026-06-22,BBNG-0040549,B+,Platelets,1,Expired
+2026-06-22,BBNG-0040677,O+,Whole blood,1,Other documented reason
+2026-06-24,BBNG-0040673,AB+,Platelets,1,Expired
+2026-06-25,BBNG-0040729,AB+,Platelets,1,Expired
+2026-06-25,BBNG-0040730,AB+,Platelets,1,Expired
+2026-06-27,BBNG-0040803,B-,Platelets,1,Expired
+2026-06-27,BBNG-0040811,AB+,Platelets,1,Expired
+2026-06-28,BBNG-0040853,B-,Platelets,1,Expired
+2026-06-28,BBNG-0040857,AB-,Platelets,1,Expired
+2026-06-28,BBNG-0040858,AB-,Platelets,1,Expired
+2026-06-28,BBNG-0040878,O-,Platelets,1,Expired
+2026-06-29,BBNG-0040899,B+,Platelets,1,Expired
+2026-06-30,BBNG-0040971,O-,Platelets,1,Expired
+2026-07-01,BBNG-0040996,AB+,Platelets,1,Expired
+2026-07-04,BBNG-0041038,A-,Platelets,1,Expired
+2026-07-04,BBNG-0041039,A-,Platelets,1,Expired
+2026-07-05,BBNG-0040945,AB-,Plasma,1,Damage
+2026-07-05,BBNG-0041090,O-,Platelets,1,Expired
+2026-07-07,BBNG-0041349,O+,Red blood cells,1,Temperature excursion
+2026-07-08,BBNG-0041214,AB+,Platelets,1,Expired
+2026-07-09,BBNG-0041251,AB-,Platelets,1,Expired
+2026-07-09,BBNG-0041252,AB-,Platelets,1,Expired
+2026-07-11,BBNG-0041340,B-,Platelets,1,Expired
+2026-07-13,BBNG-0041531,O+,Platelets,1,Expired
+2026-07-13,BBNG-0041532,O+,Platelets,1,Expired
+2026-07-13,BBNG-0041533,O+,Platelets,1,Expired
+2026-07-13,BBNG-0041534,O+,Platelets,1,Expired
+2026-07-13,BBNG-0041535,O+,Platelets,1,Expired
+2026-07-13,BBNG-0041536,O+,Platelets,1,Expired
+2026-07-13,BBNG-0041537,O+,Platelets,1,Expired
+2026-07-15,BBNG-0041679,O-,Platelets,1,Expired
+2026-07-15,BBNG-0041680,O-,Platelets,1,Expired
+2026-07-17,BBNG-0041719,B+,Platelets,1,Expired
+2026-07-18,BBNG-0041747,B+,Platelets,1,Expired
+2026-07-19,BBNG-0041970,AB+,Whole blood,1,Other documented reason
+2026-07-21,BBNG-0041907,B-,Platelets,1,Expired
+2026-07-21,BBNG-0041928,O+,Plasma,1,Damage
+2026-07-22,BBNG-0041950,A-,Platelets,1,Expired
+2026-07-22,BBNG-0041951,A-,Platelets,1,Expired
+2026-07-22,BBNG-0041972,AB+,Platelets,1,Expired
+2026-07-24,BBNG-0042062,A+,Plasma,1,Damage
+2026-07-26,BBNG-0042115,AB-,Platelets,1,Expired
+2026-07-28,BBNG-0042215,A+,Platelets,1,Expired
+2026-07-28,BBNG-0042216,A+,Platelets,1,Expired
+2026-07-29,BBNG-0042328,O-,Platelets,1,Expired
+2026-08-02,BBNG-0042455,AB+,Platelets,1,Expired
+2026-08-10,BBNG-0042762,O-,Platelets,1,Expired
+2026-08-12,BBNG-0042817,AB-,Platelets,1,Expired
+2026-08-15,BBNG-0042882,B-,Platelets,1,Expired
+2026-08-15,BBNG-0042883,B-,Platelets,1,Expired
+2026-08-16,BBNG-0043134,O-,Red blood cells,1,Storage issue
+2026-08-18,BBNG-0043028,AB-,Platelets,1,Expired
+2026-08-21,BBNG-0043142,B-,Platelets,1,Expired
+2026-08-22,BBNG-0043160,A+,Platelets,1,Expired
+2026-08-22,BBNG-0043161,A+,Platelets,1,Expired
+2026-08-22,BBNG-0043163,A-,Platelets,1,Expired
+2026-08-22,BBNG-0043175,B+,Platelets,1,Expired
+2026-08-23,BBNG-0043244,AB+,Platelets,1,Expired
+2026-08-24,BBNG-0043222,A+,Red blood cells,1,Other documented reason
+2026-08-24,BBNG-0043280,A+,Platelets,1,Expired
+2026-08-24,BBNG-0043290,B+,Platelets,1,Expired
+2026-08-24,BBNG-0043294,AB+,Platelets,1,Expired
+2026-08-24,BBNG-0042074,AB-,Whole blood,1,Expired
+2026-08-25,BBNG-0043350,AB-,Platelets,1,Expired
+2026-08-25,BBNG-0043382,O-,Platelets,1,Expired
+2026-08-26,BBNG-0043393,A-,Platelets,1,Expired
+2026-08-28,BBNG-0043585,O+,Platelets,1,Temperature excursion
+2026-08-30,BBNG-0043481,B-,Platelets,1,Expired
+2026-08-31,BBNG-0043511,A-,Platelets,1,Expired
+2026-08-31,BBNG-0043540,O-,Platelets,1,Expired
+2026-09-02,BBNG-0043779,A+,Red blood cells,1,Temperature excursion
+2026-09-02,BBNG-0043630,AB-,Platelets,1,Expired
+2026-09-04,BBNG-0043912,O+,Red blood cells,1,Damage
+2026-09-06,BBNG-0043792,AB+,Platelets,1,Expired
+2026-09-08,BBNG-0043832,AB+,Whole blood,1,Other documented reason
+2026-09-08,BBNG-0043906,AB+,Platelets,1,Expired
+2026-09-08,BBNG-0043907,AB+,Platelets,1,Expired
+2026-09-09,BBNG-0043948,A+,Platelets,1,Expired
+2026-09-09,BBNG-0043949,A+,Platelets,1,Expired
+2026-09-09,BBNG-0043950,A+,Platelets,1,Expired
+2026-09-09,BBNG-0043953,A-,Platelets,1,Expired
+2026-09-09,BBNG-0044097,O+,Red blood cells,1,Damage
+2026-09-09,BBNG-0044118,O+,Red blood cells,1,Storage issue
+2026-09-12,BBNG-0044248,A+,Red blood cells,1,Storage issue
+2026-09-12,BBNG-0044040,B-,Platelets,1,Expired
+2026-09-12,BBNG-0044041,B-,Platelets,1,Expired
+2026-09-12,BBNG-0044042,B-,Platelets,1,Expired
+2026-09-12,BBNG-0044046,AB-,Platelets,1,Expired
+2026-09-13,BBNG-0044272,B+,Platelets,1,Other documented reason
+2026-09-14,BBNG-0043877,A+,Plasma,1,Storage issue
+2026-09-14,BBNG-0044143,A-,Platelets,1,Expired
+2026-09-16,BBNG-0044256,A+,Platelets,1,Expired
+2026-09-16,BBNG-0044257,A+,Platelets,1,Expired
+2026-09-16,BBNG-0044258,A+,Platelets,1,Expired
+2026-09-16,BBNG-0044259,A+,Platelets,1,Expired
+2026-09-16,BBNG-0044398,O+,Whole blood,1,Temperature excursion
+2026-09-16,BBNG-0044308,O-,Platelets,1,Expired
+2026-09-17,BBNG-0044460,A+,Red blood cells,1,Temperature excursion
+2026-09-17,BBNG-0044326,B+,Platelets,1,Expired
+2026-09-17,BBNG-0044338,AB+,Platelets,1,Expired
+2026-09-19,BBNG-0044535,B+,Red blood cells,1,Other documented reason
+2026-09-20,BBNG-0044439,AB-,Platelets,1,Expired
+2026-09-20,BBNG-0044440,AB-,Platelets,1,Expired
+2026-09-20,BBNG-0044447,O+,Platelets,1,Expired
+2026-09-21,BBNG-0044473,B-,Platelets,1,Expired
+2026-09-21,BBNG-0044487,O+,Platelets,1,Expired
+2026-09-21,BBNG-0044488,O+,Platelets,1,Expired
+2026-09-21,BBNG-0044489,O+,Platelets,1,Expired
+2026-09-22,BBNG-0044509,B+,Platelets,1,Expired
+2026-09-24,BBNG-0044549,A-,Platelets,1,Expired
+2026-09-24,BBNG-0044550,A-,Platelets,1,Expired
+2026-09-26,BBNG-0044569,AB+,Platelets,1,Expired
+2026-09-26,BBNG-0044570,AB+,Platelets,1,Expired
+2026-09-28,BBNG-0044595,B-,Platelets,1,Expired
+2026-09-28,BBNG-0044597,AB+,Platelets,1,Expired
+2026-09-30,BBNG-0044673,O-,Platelets,1,Expired
+2026-09-30,BBNG-0044674,O-,Platelets,1,Expired
+2026-10-06,BBNG-0044831,A-,Platelets,1,Expired
+2026-10-06,BBNG-0044832,A-,Platelets,1,Expired
+2026-10-08,BBNG-0044934,B+,Plasma,1,Other documented reason
+2026-10-08,BBNG-0044935,B-,Platelets,1,Expired
+2026-10-08,BBNG-0044939,AB+,Platelets,1,Expired
+2026-10-09,BBNG-0044965,AB-,Platelets,1,Expired
+2026-10-10,BBNG-0045254,O+,Platelets,1,Damage
+2026-10-14,BBNG-0045240,AB-,Platelets,1,Expired
+2026-10-16,BBNG-0045311,O-,Platelets,1,Expired
+2026-10-16,BBNG-0045312,O-,Platelets,1,Expired
+2026-10-17,BBNG-0045353,O-,Platelets,1,Expired
+2026-10-18,BBNG-0045382,B+,Platelets,1,Expired
+2026-10-19,BBNG-0045405,A+,Platelets,1,Expired
+2026-10-19,BBNG-0045426,B+,Platelets,1,Expired
+2026-10-19,BBNG-0045427,B+,Platelets,1,Expired
+2026-10-20,BBNG-0045477,B+,Platelets,1,Expired
+2026-10-20,BBNG-0044435,AB-,Whole blood,1,Expired
+2026-10-20,BBNG-0044436,AB-,Whole blood,1,Expired
+2026-10-20,BBNG-0044437,AB-,Whole blood,1,Expired
+2026-10-22,BBNG-0045551,AB-,Platelets,1,Expired
+2026-10-22,BBNG-0045552,AB-,Platelets,1,Expired
+2026-10-23,BBNG-0045549,AB+,Red blood cells,1,Damage
+2026-10-26,BBNG-0045674,A+,Platelets,1,Expired
+2026-10-26,BBNG-0045678,A-,Platelets,1,Expired
+2026-10-26,BBNG-0045700,O+,Platelets,1,Expired
+2026-10-27,BBNG-0045713,A+,Platelets,1,Expired
+2026-10-27,BBNG-0045714,A+,Platelets,1,Expired
+2026-10-27,BBNG-0045715,A+,Platelets,1,Expired
+2026-10-27,BBNG-0045716,A+,Platelets,1,Expired
+2026-10-27,BBNG-0045726,B+,Platelets,1,Expired
+2026-10-27,BBNG-0045727,B+,Platelets,1,Expired
+2026-10-27,BBNG-0045731,AB-,Platelets,1,Expired
+2026-10-27,BBNG-0045732,AB-,Platelets,1,Expired
+2026-10-27,BBNG-0045792,O+,Plasma,1,Damage
+2026-10-27,BBNG-0045740,O-,Platelets,1,Expired
+2026-10-28,BBNG-0045771,AB+,Platelets,1,Expired
+2026-10-28,BBNG-0045772,AB+,Platelets,1,Expired
+2026-10-28,BBNG-0045773,AB+,Platelets,1,Expired
+2026-10-28,BBNG-0045774,AB+,Platelets,1,Expired
+2026-10-30,BBNG-0045829,B-,Platelets,1,Expired
+2026-10-30,BBNG-0045830,B-,Platelets,1,Expired

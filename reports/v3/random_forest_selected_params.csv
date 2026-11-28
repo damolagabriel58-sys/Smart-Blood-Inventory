@@ -1,0 +1,2 @@
+Method,Configuration,n_estimators,max_depth,min_samples_leaf,max_features,random_state
+Random_Forest,RF_Shallow,80,6,10,1.0,42
