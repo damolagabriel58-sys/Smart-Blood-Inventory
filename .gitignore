@@ -1,0 +1,35 @@
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large data & trained model binaries
+data/raw/*.csv
+data/raw/*.zip
+data/processed/
+ml/artifacts/*.joblib
+ml/artifacts/*.pkl
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
