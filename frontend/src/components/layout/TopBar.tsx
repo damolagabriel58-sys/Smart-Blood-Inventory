@@ -16,6 +16,7 @@ import {
   Volume2,
   VolumeX,
 } from "lucide-react";
+import { ProgressButton } from "../ui/ProgressButton";
 
 export type DateRangeKey = "full" | "90d" | "30d" | "ytd";
 
@@ -193,17 +194,17 @@ export function TopBar({
 
         {/* Full Dashboard Sync + Auto-Refresh */}
         <div className="db-popover-anchor" style={{ display: "flex", alignItems: "center", gap: 4 }}>
-          <button
-            type="button"
+          <ProgressButton
             className="db-sync-pill"
+            loading={isSyncing}
+            loadingLabel="Syncing"
             onClick={onSyncAll}
-            disabled={isSyncing}
             title={`Refresh all dashboard data now (Last synced: ${lastSyncStr})`}
             aria-label="Sync full dashboard"
           >
             <RefreshCw size={13} className={isSyncing ? "db-spin" : ""} aria-hidden="true" />
-            <span>{isSyncing ? "Syncing..." : "Update All"}</span>
-          </button>
+            <span>Update All</span>
+          </ProgressButton>
 
           <button
             type="button"
@@ -291,16 +292,16 @@ export function TopBar({
               <div className="db-popover-head">
                 <span>Notifications ({unreadCount} unread)</span>
                 <div style={{ display: "flex", gap: 6 }}>
-                  <button
-                    type="button"
+                  <ProgressButton
                     className="db-btn-sm"
+                    loading={isSyncing}
+                    loadingLabel="Syncing"
                     onClick={onSyncAll}
-                    disabled={isSyncing}
                     title="Refresh alerts and forecasts"
                   >
                     <RefreshCw size={11} className={isSyncing ? "db-spin" : ""} />
                     Sync
-                  </button>
+                  </ProgressButton>
                   {unreadCount > 0 && (
                     <button
                       type="button"

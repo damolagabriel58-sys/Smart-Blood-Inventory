@@ -1968,3 +1968,46 @@ body::before {
   opacity: 0.65;
   cursor: wait;
 }
+
+/* ── Asymptotic 0-95-100% button progress bar ────────────────────── */
+.db-progress-btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.db-progress-btn-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.14) 0%,
+    rgba(250, 204, 21, 0.34) 75%,
+    rgba(255, 255, 255, 0.42) 100%
+  );
+  border-bottom: 2.5px solid var(--accent);
+  pointer-events: none;
+  z-index: 0;
+  transition: width 90ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+}
+
+.db-progress-btn-content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.db-progress-btn-pct {
+  font-size: 10.5px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.28);
+  color: inherit;
+  letter-spacing: -0.01em;
+}

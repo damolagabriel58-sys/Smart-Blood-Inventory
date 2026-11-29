@@ -47,6 +47,7 @@ import { ExpiryTable } from "../components/dashboard/ExpiryTable";
 import { ReplenishmentPanel } from "../components/dashboard/ReplenishmentPanel";
 import { EmptyState } from "../components/ui/EmptyState";
 import { InfoTooltip } from "../components/ui/InfoTooltip";
+import { ProgressButton } from "../components/ui/ProgressButton";
 import type {
   AlertsResponse,
   AutomationConfigUpdate,
@@ -214,15 +215,16 @@ export function ForecastView({
               Active Model: {forecast?.model_version ?? "Loading..."} · Total 7-day demand: {forecast?.total_next_7_days?.toFixed(1) ?? "0.0"} units
             </div>
           </div>
-          <button
+          <ProgressButton
             className="db-btn-sm"
+            loading={isRefreshing}
+            loadingLabel="Running"
             onClick={onRefreshForecast}
-            disabled={isRefreshing}
             title="Persist a fresh 32-category forecast run into Supabase"
           >
             <RefreshCw size={13} className={isRefreshing ? "db-spin" : ""} aria-hidden="true" />
-            {isRefreshing ? "Running..." : "Re-run & Save Forecast"}
-          </button>
+            Re-run & Save Forecast
+          </ProgressButton>
         </div>
 
         <div className="db-panel-body" style={{ padding: 0, overflow: "auto" }}>
@@ -446,9 +448,14 @@ export function InventoryView({ summaries, isLoadingSummaries, isErrorSummaries,
                 <select className="db-select" value={source} onChange={(e) => setSource(e.target.value as SupplySource)} aria-label="Supply Source">
                   {SUPPLY_SOURCES.map((s) => <option key={s} value={s}>{s}</option>)}
                 </select>
-                <button className="db-btn-sm" onClick={() => receiveMutation.mutate()} disabled={receiveMutation.isPending}>
-                  {receiveMutation.isPending ? "Saving..." : "Confirm Receipt"}
-                </button>
+                <ProgressButton
+                  className="db-btn-sm"
+                  loading={receiveMutation.isPending}
+                  loadingLabel="Saving"
+                  onClick={() => receiveMutation.mutate()}
+                >
+                  Confirm Receipt
+                </ProgressButton>
               </div>
             </div>
           </div>
@@ -469,13 +476,14 @@ export function InventoryView({ summaries, isLoadingSummaries, isErrorSummaries,
                 >
                   {DISPOSAL_REASONS.map((r) => <option key={r} value={r}>{r}</option>)}
                 </select>
-                <button
+                <ProgressButton
                   className="db-btn-sm db-btn-danger"
+                  loading={disposeMutation.isPending}
+                  loadingLabel="Disposing"
                   onClick={() => pendingDisposeId && disposeMutation.mutate({ id: pendingDisposeId, reason: disposalReason })}
-                  disabled={disposeMutation.isPending}
                 >
-                  {disposeMutation.isPending ? "Disposing..." : "Confirm Disposal"}
-                </button>
+                  Confirm Disposal
+                </ProgressButton>
                 <button className="db-btn-sm" onClick={() => setPendingDisposeId(null)} disabled={disposeMutation.isPending}>
                   Cancel
                 </button>
@@ -518,14 +526,16 @@ export function InventoryView({ summaries, isLoadingSummaries, isErrorSummaries,
                       <td>{u.expiry_at}</td>
                       <td style={{ textAlign: "right" }}>
                         <div style={{ display: "inline-flex", gap: 6 }}>
-                          <button
+                          <ProgressButton
                             className="db-btn-sm"
+                            loading={issueMutation.isPending && issueMutation.variables === u.unit_id}
+                            loadingLabel="Issuing"
                             onClick={() => issueMutation.mutate(u.unit_id)}
                             disabled={issueMutation.isPending}
                             title={`Issue unit ${u.unit_id} to fulfill demand`}
                           >
                             Issue
-                          </button>
+                          </ProgressButton>
                           <button
                             className="db-btn-sm db-btn-danger"
                             onClick={() => {
@@ -1149,15 +1159,16 @@ export function DataManagementView() {
             Backend Mode: {isSupabaseConfigured ? "Supabase Live Connected" : "Local Fallback"}
           </div>
         </div>
-        <button
+        <ProgressButton
           className="db-btn-sm"
+          loading={auditQuery.isFetching}
+          loadingLabel="Refreshing"
           onClick={() => void auditQuery.refetch()}
-          disabled={auditQuery.isFetching}
           title="Reload latest operational and automation audit events"
         >
           <RefreshCw size={13} className={auditQuery.isFetching ? "db-spin" : ""} aria-hidden="true" />
           Refresh Log
-        </button>
+        </ProgressButton>
       </div>
       <div className="db-panel-body" style={{ padding: 0, overflow: "auto" }}>
         {auditQuery.isLoading ? (
@@ -1306,15 +1317,17 @@ export function SettingsView() {
             </div>
           </div>
 
-          <button
+          <ProgressButton
             className="db-btn-primary"
+            loading={runMutation.isPending}
+            loadingLabel="Running Sweep"
             onClick={() => runMutation.mutate()}
-            disabled={runMutation.isPending || autoQuery.isError}
+            disabled={autoQuery.isError}
             title="Execute a full forecast, alert scan, and audit sweep immediately"
           >
             <Play size={14} aria-hidden="true" />
-            {runMutation.isPending ? "Running Sweep..." : "Run Automation Now"}
-          </button>
+            Run Automation Now
+          </ProgressButton>
         </div>
 
         <div className="db-panel-body" style={{ display: "flex", flexDirection: "column", gap: 12 }}>

@@ -12,6 +12,7 @@ import {
 import type { RecommendationsResponse } from "../../types/bloodBank";
 import { EmptyState } from "../ui/EmptyState";
 import { InfoTooltip } from "../ui/InfoTooltip";
+import { ProgressButton } from "../ui/ProgressButton";
 
 const MODELS = [
   { value: "gradient_boosting", label: "Gradient Boosting (Best)" },
@@ -236,15 +237,16 @@ export function ReplenishmentPanel({
           )}
 
           <div style={{ padding: "12px 15px 15px", display: "flex", flexWrap: "wrap", gap: 8, justifyContent: "flex-start" }}>
-            <button
+            <ProgressButton
               className="db-btn-primary"
+              loading={isPlanPending}
+              loadingLabel="Generating"
               onClick={onGeneratePlan}
-              disabled={isPlanPending}
               title="Run a fresh 32-category forecast, persist it to Supabase, and view the full plan"
             >
               <Truck size={15} aria-hidden="true" />
-              {isPlanPending ? "Generating..." : showAll ? "Regenerate & Save Plan" : "Generate Full Replenishment Plan"}
-            </button>
+              {showAll ? "Regenerate & Save Plan" : "Generate Full Replenishment Plan"}
+            </ProgressButton>
             {showAll && onExportCsv && (
               <button
                 className="db-btn-ghost"
