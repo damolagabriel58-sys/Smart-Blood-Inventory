@@ -31,10 +31,10 @@ def load_category_map(conn: psycopg.Connection) -> dict[tuple[str, str], int]:
 
 
 def import_v2(data_dir: Path, database_url: str) -> None:
-    df_demand = pd.read_csv(data_dir / "01_Demand_and_Utilisation.csv")
+    df_demand = pd.read_csv(data_dir / "01_Historical_Blood_Demand_and_Utilisation.csv")
     df_units = pd.read_csv(data_dir / "02_Blood_Unit_Inventory.csv")
-    df_receipts = pd.read_csv(data_dir / "03_Collection_and_Replenishment.csv")
-    df_waste = pd.read_csv(data_dir / "04_Expiry_and_Wastage.csv")
+    df_receipts = pd.read_csv(data_dir / "03_Blood_Collection_and_Replenishment.csv")
+    df_waste = pd.read_csv(data_dir / "04_Blood_Expiry_and_Wastage.csv")
 
     with psycopg.connect(database_url) as conn:
         cat_map = load_category_map(conn)

@@ -1,18 +1,13 @@
-import { Calendar } from "lucide-react";
+import { AlertTriangle, Calendar } from "lucide-react";
 import type { AlertsResponse } from "../../types/bloodBank";
 import { EmptyState } from "../ui/EmptyState";
-
-const DEMO_UNITS = [
-  { unit_id: "BBNG-001", blood_group: "O+",  component: "Platelets",       days_left:  1, severity: "urgent" as const },
-  { unit_id: "BBNG-002", blood_group: "A+",  component: "Red Blood Cells", days_left:  3, severity: "warning" as const },
-  { unit_id: "BBNG-003", blood_group: "O+",  component: "Plasma",          days_left:  7, severity: "warning" as const },
-  { unit_id: "BBNG-004", blood_group: "AB+", component: "Whole Blood",     days_left: 20, severity: "normal" as const },
-  { unit_id: "BBNG-005", blood_group: "O-",  component: "Red Blood Cells", days_left: -2, severity: "expired" as const },
-];
+import { InfoTooltip } from "../ui/InfoTooltip";
 
 interface ExpiryTableProps {
   alerts?: AlertsResponse;
   isLoading?: boolean;
+  isError?: boolean;
+  onRetry?: () => void;
 }
 
 function severityBadge(sev: string, daysLeft: number) {
@@ -22,17 +17,16 @@ function severityBadge(sev: string, daysLeft: number) {
   return                                          <span className="db-badge db-badge-normal">Normal</span>;
 }
 
-export function ExpiryTable({ alerts, isLoading }: ExpiryTableProps) {
-  const liveRows = alerts?.expiry_alerts ?? [];
-  const rows = liveRows.length > 0
-    ? liveRows.map((a) => ({
+export function ExpiryTable({ alerts, isLoading, isError, onRetry }: ExpiryTableProps) {
+  const rows = alerts
+    ? alerts.expiry_alerts.map((a) => ({
         unit_id:    a.unit_id,
         blood_group: a.blood_group,
         component:  a.blood_component,
         days_left:  a.days_remaining,
         severity:   a.severity,
       }))
-    : DEMO_UNITS;
+    : [];
 
   return (
     <div className="db-panel" style={{ viewTransitionName: "panel-expiry" }}>
@@ -40,6 +34,10 @@ export function ExpiryTable({ alerts, isLoading }: ExpiryTableProps) {
         <div className="db-panel-title-row">
           <Calendar size={15} style={{ color: "#D97706", flexShrink: 0 }} aria-hidden="true" />
           <span className="db-panel-title">Expiry Monitoring</span>
+          <InfoTooltip
+            label="Expiry severity levels"
+            text="Available units nearing expiration: Urgent = 3 days or less; Near Expiry = 4 to 7 days; Expired = past expiry date and needs disposal."
+          />
         </div>
         <div className="db-panel-subtitle">Blood units approaching expiry</div>
       </div>
@@ -51,6 +49,14 @@ export function ExpiryTable({ alerts, isLoading }: ExpiryTableProps) {
               <div key={i} className="db-skeleton" style={{ height: 26, borderRadius: 4 }} />
             ))}
           </div>
+        ) : isError ? (
+          <EmptyState
+            icon={<AlertTriangle size={22} />}
+            title="Unable to load expiry alerts"
+            description="Could not reach the forecasting service for expiry checks."
+            variant="error"
+            action={onRetry ? { label: "Retry", onClick: onRetry } : undefined}
+          />
         ) : rows.length === 0 ? (
           <EmptyState
             icon={<Calendar size={22} />}

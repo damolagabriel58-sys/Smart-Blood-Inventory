@@ -5,6 +5,7 @@ import {
   ChevronDown,
   Database,
   FileText,
+  GitCompareArrows,
   LayoutDashboard,
   Settings,
   ShieldAlert,
@@ -14,7 +15,7 @@ import {
 } from "lucide-react";
 
 type NavSection = "dashboard" | "forecast" | "inventory" | "shortage" | "wastage"
-  | "expiry" | "replenishment" | "reports" | "data" | "users" | "settings";
+  | "expiry" | "replenishment" | "simulation" | "reports" | "data" | "users" | "settings";
 
 interface SidebarProps {
   active: NavSection;
@@ -22,21 +23,22 @@ interface SidebarProps {
   isOpen?: boolean;
 }
 
-const PRIMARY_NAV: Array<{ id: NavSection; label: string; icon: React.ReactNode }> = [
-  { id: "dashboard",     label: "Dashboard",            icon: <LayoutDashboard size={16} /> },
-  { id: "forecast",      label: "Demand Forecasting",   icon: <TrendingUp size={16} /> },
-  { id: "inventory",     label: "Inventory Management", icon: <Box size={16} /> },
-  { id: "shortage",      label: "Shortage Assessment",  icon: <ShieldAlert size={16} /> },
-  { id: "wastage",       label: "Wastage Analysis",     icon: <BarChart3 size={16} /> },
-  { id: "expiry",        label: "Expiry Monitoring",    icon: <Calendar size={16} /> },
-  { id: "replenishment", label: "Replenishment",        icon: <Truck size={16} /> },
-  { id: "reports",       label: "Reports",              icon: <FileText size={16} /> },
+const PRIMARY_NAV: Array<{ id: NavSection; label: string; tip: string; icon: React.ReactNode }> = [
+  { id: "dashboard",     label: "Dashboard",            tip: "Live operational KPIs, demand forecast, expiry, and replenishment summary", icon: <LayoutDashboard size={16} /> },
+  { id: "forecast",      label: "Demand Forecasting",   tip: "7-day forecasts & 3-model comparison (Gradient Boosting, SARIMAX, Random Forest)", icon: <TrendingUp size={16} /> },
+  { id: "inventory",     label: "Inventory Management", tip: "Inspect FEFO stock queue, receive batches, issue or dispose blood units", icon: <Box size={16} /> },
+  { id: "shortage",      label: "Shortage Assessment",  tip: "Low-stock threshold breaches and projected 7-day demand deficits", icon: <ShieldAlert size={16} /> },
+  { id: "wastage",       label: "Wastage Analysis",     tip: "Wastage breakdown by component and disposal reason", icon: <BarChart3 size={16} /> },
+  { id: "expiry",        label: "Expiry Monitoring",    tip: "Units expiring within the warning window or already expired", icon: <Calendar size={16} /> },
+  { id: "replenishment", label: "Replenishment",        tip: "32-category order plan with coverage charts and CSV/JSON export", icon: <Truck size={16} /> },
+  { id: "simulation",    label: "Policy Simulation",    tip: "Compare Baseline vs. AI-assisted policy replay on fulfilment and wastage", icon: <GitCompareArrows size={16} /> },
+  { id: "reports",       label: "Reports",              tip: "Reconciliation metrics and operational JSON report export", icon: <FileText size={16} /> },
 ];
 
-const SECONDARY_NAV: Array<{ id: NavSection; label: string; icon: React.ReactNode; chevron?: boolean }> = [
-  { id: "data",     label: "Data Management", icon: <Database size={16} />, chevron: true },
-  { id: "users",    label: "Users & Access",  icon: <Users size={16} /> },
-  { id: "settings", label: "Settings",        icon: <Settings size={16} /> },
+const SECONDARY_NAV: Array<{ id: NavSection; label: string; tip: string; icon: React.ReactNode; chevron?: boolean }> = [
+  { id: "data",     label: "Data Management", tip: "Supabase ledger connection status and operational audit log", icon: <Database size={16} />, chevron: true },
+  { id: "users",    label: "Users & Access",  tip: "Operator profiles and service permissions", icon: <Users size={16} /> },
+  { id: "settings", label: "Settings",        tip: "Automation scheduler, expiry rules, and API endpoint configuration", icon: <Settings size={16} /> },
 ];
 
 export function Sidebar({ active, onNavigate, isOpen }: SidebarProps) {
@@ -64,6 +66,7 @@ export function Sidebar({ active, onNavigate, isOpen }: SidebarProps) {
             className={`db-nav-item${active === item.id ? " active" : ""}`}
             onClick={() => onNavigate(item.id)}
             aria-current={active === item.id ? "page" : undefined}
+            title={item.tip}
           >
             {item.icon}
             {item.label}
@@ -78,6 +81,7 @@ export function Sidebar({ active, onNavigate, isOpen }: SidebarProps) {
             className={`db-nav-item${active === item.id ? " active" : ""}`}
             onClick={() => onNavigate(item.id)}
             aria-current={active === item.id ? "page" : undefined}
+            title={item.tip}
           >
             {item.icon}
             {item.label}

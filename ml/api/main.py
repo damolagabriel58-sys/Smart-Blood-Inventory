@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import asyncio
+import json
 import os
 import sys
+from contextlib import asynccontextmanager
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -14,38 +17,254 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 if str(ROOT_DIR) not in sys.path:
     sys.path.append(str(ROOT_DIR))
 
-from src.inventory_rules import project_shortage, recommend_replenishment  # noqa: E402
-from src.predict import seasonal_naive_7d  # noqa: E402
+from src.inventory_rules import project_shortage, recommend_replenishment, simulate_policy_comparison  # noqa: E402
+from src.predict import MODEL_FILES, forecast_7d, get_model_provenance  # noqa: E402
 from schemas import (  # noqa: E402
     AlertsResponse,
+    AutomationConfigUpdate,
+    AutomationRunSummary,
+    AutomationStatusResponse,
     DailyPrediction,
     ExpiryAlert,
+    ForecastComparisonResponse,
     ForecastResponse,
     ForecastRunRequest,
     ForecastRunResponse,
+    HistoricalDemandPoint,
+    KpiSummaryResponse,
     LowStockAlert,
+    ModelSeries,
+    PolicyMetrics,
+    PolicySimulationResponse,
     ProjectedShortageAlert,
     RecommendationsResponse,
     ReplenishmentRecommendation,
+    SimulationTimelinePoint,
 )
 
 load_dotenv()
 
-MODEL_VERSION = os.environ.get("MODEL_VERSION", "seasonal-naive-v1")
+MODEL_VERSION = os.environ.get("MODEL_VERSION", "gradient-boosting-v3")
 DATABASE_URL = os.environ.get("DATABASE_URL", "")
 ALLOWED_ORIGINS = [
     origin.strip()
     for origin in os.environ.get("ALLOWED_ORIGINS", "http://localhost:5173").split(",")
     if origin.strip()
 ]
+DEFAULT_ORIGIN_DATE = date(2026, 10, 31)
 
-app = FastAPI(title="Smart Blood Bank AI & Intelligence API", version="0.1.0")
+_automation_cfg: dict[str, object] = {
+    "enabled": True,
+    "interval_minutes": 60,
+    "auto_dispose_expired": False,
+    "default_model": "gradient_boosting",
+    "as_of": DEFAULT_ORIGIN_DATE,
+    "next_run_at": None,
+}
+_automation_history: list[AutomationRunSummary] = []
+
+
+def _execute_automation_sweep(trigger: str) -> AutomationRunSummary:
+    as_of = _automation_cfg["as_of"]
+    assert isinstance(as_of, date)
+    model_key = str(_automation_cfg["default_model"])
+    auto_dispose = bool(_automation_cfg["auto_dispose_expired"])
+    _, model_version_label = MODEL_FILES[model_key]
+
+    with get_conn() as conn:
+        rows = conn.execute(
+            """
+            SELECT bc.id, bc.blood_group, bc.blood_component,
+                   COUNT(bu.unit_id) FILTER (WHERE bu.status = 'available' AND bu.expiry_at > %s)::INT AS available_units,
+                   COUNT(bu.unit_id) FILTER (
+                       WHERE bu.status = 'available' AND bu.expiry_at > %s AND bu.expiry_at <= %s + 7
+                   )::INT AS expiring_7d,
+                   sp.minimum_stock, sp.safety_stock
+            FROM blood_categories bc
+            JOIN stock_policies sp ON sp.category_id = bc.id
+            LEFT JOIN blood_units bu ON bu.category_id = bc.id
+            GROUP BY bc.id, bc.blood_group, bc.blood_component, sp.minimum_stock, sp.safety_stock
+            ORDER BY bc.id
+            """,
+            (as_of, as_of, as_of),
+        ).fetchall()
+
+        all_history = conn.execute(
+            """
+            SELECT category_id, request_date, units_requested
+            FROM daily_requests
+            WHERE request_date <= %s AND request_date > %s
+            ORDER BY category_id, request_date ASC
+            """,
+            (as_of, as_of - timedelta(days=30)),
+        ).fetchall()
+        history_by_cat: dict[int, list[tuple[date, int]]] = {}
+        for h_cat_id, req_date, units_req in all_history:
+            history_by_cat.setdefault(h_cat_id, []).append((req_date, units_req))
+
+        expired_disposed = 0
+        low_stock_count = 0
+        recommended_total = 0
+
+        with conn.transaction():
+            if auto_dispose:
+                exp_rows = conn.execute(
+                    """
+                    SELECT unit_id
+                    FROM blood_units
+                    WHERE status = 'available' AND expiry_at <= %s
+                    FOR UPDATE
+                    """,
+                    (as_of,),
+                ).fetchall()
+                for (uid,) in exp_rows:
+                    conn.execute(
+                        "UPDATE blood_units SET status = 'expired' WHERE unit_id = %s",
+                        (uid,),
+                    )
+                    conn.execute(
+                        """
+                        INSERT INTO disposal_events (unit_id, disposed_at, reason)
+                        VALUES (%s, %s, 'Expired')
+                        ON CONFLICT (unit_id) DO NOTHING
+                        """,
+                        (uid, as_of),
+                    )
+                expired_disposed = len(exp_rows)
+
+            run_id = conn.execute(
+                """
+                INSERT INTO forecast_runs (origin_date, model_version, data_source)
+                VALUES (%s, %s, 'automation_scheduler')
+                RETURNING run_id::TEXT
+                """,
+                (as_of, model_version_label),
+            ).fetchone()[0]
+
+            for cat_id, bg, comp, avail, expiring_7d, min_stock, safety_stock in rows:
+                if avail < min_stock:
+                    low_stock_count += 1
+                history_rows = history_by_cat.get(cat_id, [])
+                preds = forecast_7d(history_rows, as_of, bg, comp, model_name=model_key)
+                demand_7d = round(sum(float(p["predicted_units"]) for p in preds), 2)
+                rec_units = recommend_replenishment(
+                    forecast_demand_7d=demand_7d,
+                    current_eligible_stock=avail,
+                    expected_incoming_supply=0,
+                    expected_losses=expiring_7d,
+                    safety_stock=safety_stock,
+                )
+                recommended_total += rec_units
+                with conn.cursor() as cur:
+                    cur.executemany(
+                        """
+                        INSERT INTO forecast_values (run_id, category_id, target_date, horizon, predicted_units)
+                        VALUES (%s, %s, %s, %s, %s)
+                        """,
+                        [
+                            (run_id, cat_id, p["date"], p["horizon"], p["predicted_units"])
+                            for p in preds
+                        ],
+                    )
+
+            urgent_expiry_count = conn.execute(
+                """
+                SELECT COUNT(*)::INT
+                FROM blood_units
+                WHERE status = 'available' AND expiry_at <= %s + 3
+                """,
+                (as_of,),
+            ).fetchone()[0]
+
+            details_json = json.dumps(
+                {
+                    "trigger": trigger,
+                    "model_version": model_version_label,
+                    "low_stock_count": low_stock_count,
+                    "urgent_expiry_count": urgent_expiry_count,
+                    "recommended_units_total": recommended_total,
+                    "expired_units_disposed": expired_disposed,
+                }
+            )
+            conn.execute(
+                """
+                INSERT INTO audit_events (actor, action, entity_type, entity_id, details)
+                VALUES ('automation_scheduler', 'AUTOMATION_SWEEP', 'forecast_runs', %s, %s::jsonb)
+                """,
+                (run_id, details_json),
+            )
+
+    summary = AutomationRunSummary(
+        ran_at=datetime.now(timezone.utc),
+        trigger=trigger,
+        as_of=as_of,
+        model_version=model_version_label,
+        forecast_run_id=run_id,
+        categories_forecasted=len(rows),
+        expired_units_disposed=expired_disposed,
+        low_stock_count=low_stock_count,
+        urgent_expiry_count=urgent_expiry_count,
+        recommended_units_total=recommended_total,
+        status="completed",
+        message=(
+            f"Forecasted {len(rows)} categories via {model_version_label}; "
+            f"{low_stock_count} low-stock alerts, {recommended_total} units recommended"
+        ),
+    )
+    _automation_history.insert(0, summary)
+    del _automation_history[20:]
+    return summary
+
+
+async def _automation_loop() -> None:
+    while True:
+        interval = int(_automation_cfg["interval_minutes"])
+        _automation_cfg["next_run_at"] = datetime.now(timezone.utc) + timedelta(minutes=interval)
+        await asyncio.sleep(interval * 60)
+        if not bool(_automation_cfg["enabled"]):
+            continue
+        try:
+            await asyncio.to_thread(_execute_automation_sweep, "scheduled")
+        except Exception as exc:  # noqa: BLE001
+            _automation_history.insert(
+                0,
+                AutomationRunSummary(
+                    ran_at=datetime.now(timezone.utc),
+                    trigger="scheduled",
+                    as_of=_automation_cfg["as_of"],  # type: ignore[arg-type]
+                    model_version=MODEL_VERSION,
+                    forecast_run_id=None,
+                    categories_forecasted=0,
+                    expired_units_disposed=0,
+                    low_stock_count=0,
+                    urgent_expiry_count=0,
+                    recommended_units_total=0,
+                    status="failed",
+                    message=str(exc),
+                ),
+            )
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    task = asyncio.create_task(_automation_loop())
+    try:
+        yield
+    finally:
+        task.cancel()
+        try:
+            await task
+        except asyncio.CancelledError:
+            pass
+
+
+app = FastAPI(title="Smart Blood Bank AI & Intelligence API", version="0.2.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS,
     allow_credentials=False,
-    allow_methods=["GET", "POST"],
+    allow_methods=["GET", "POST", "PATCH"],
     allow_headers=["Content-Type"],
 )
 
@@ -66,7 +285,13 @@ def get_forecasts(
     origin: date = Query(...),
     blood_group: str = Query(...),
     blood_component: str = Query(...),
+    model: str = Query(default="gradient_boosting"),
 ) -> ForecastResponse:
+    if model not in MODEL_FILES:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Unknown model '{model}'. Valid options: {list(MODEL_FILES.keys())}",
+        )
     with get_conn() as conn:
         cat_row = conn.execute(
             "SELECT id FROM blood_categories WHERE blood_group = %s AND blood_component = %s",
@@ -86,18 +311,24 @@ def get_forecasts(
             (category_id, origin, origin - timedelta(days=30)),
         ).fetchall()
 
-    preds = seasonal_naive_7d(history_rows, origin)
+    preds = forecast_7d(history_rows, origin, blood_group, blood_component, model_name=model)
     daily_predictions = [DailyPrediction(**p) for p in preds]
+    recent_history = [
+        HistoricalDemandPoint(date=req_date, actual_units=int(units_req))
+        for req_date, units_req in history_rows[-10:]
+    ]
     total_7d = round(sum(p.predicted_units for p in daily_predictions), 2)
+    _, model_version_label = MODEL_FILES[model]
 
     return ForecastResponse(
         origin=origin,
         blood_group=blood_group,
         blood_component=blood_component,
-        model_version=MODEL_VERSION,
+        model_version=model_version_label,
         generated_at=datetime.now(timezone.utc),
         stale=len(history_rows) == 0,
-        data_source="synthetic_demo",
+        data_source="supabase_v3",
+        recent_history=recent_history,
         daily_predictions=daily_predictions,
         total_next_7_days=total_7d,
     )
@@ -105,29 +336,42 @@ def get_forecasts(
 
 @app.post("/forecast-runs", response_model=ForecastRunResponse, status_code=201)
 def run_forecasts(payload: ForecastRunRequest) -> ForecastRunResponse:
+    if payload.model not in MODEL_FILES:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Unknown model '{payload.model}'. Valid options: {list(MODEL_FILES.keys())}",
+        )
+    _, model_version_label = MODEL_FILES[payload.model]
     with get_conn() as conn:
-        categories = conn.execute("SELECT id FROM blood_categories ORDER BY id").fetchall()
+        categories = conn.execute(
+            "SELECT id, blood_group, blood_component FROM blood_categories ORDER BY id"
+        ).fetchall()
+        all_history = conn.execute(
+            """
+            SELECT category_id, request_date, units_requested
+            FROM daily_requests
+            WHERE request_date <= %s AND request_date > %s
+            ORDER BY category_id, request_date ASC
+            """,
+            (payload.origin, payload.origin - timedelta(days=30)),
+        ).fetchall()
+        history_by_cat: dict[int, list[tuple[date, int]]] = {}
+        for h_cat_id, req_date, units_req in all_history:
+            history_by_cat.setdefault(h_cat_id, []).append((req_date, units_req))
+
         with conn.transaction():
             run_id = conn.execute(
                 """
                 INSERT INTO forecast_runs (origin_date, model_version, data_source)
-                VALUES (%s, %s, 'synthetic_demo')
+                VALUES (%s, %s, 'supabase_v3')
                 RETURNING run_id::TEXT
                 """,
-                (payload.origin, MODEL_VERSION),
+                (payload.origin, model_version_label),
             ).fetchone()[0]
 
-            for (category_id,) in categories:
-                history_rows = conn.execute(
-                    """
-                    SELECT request_date, units_requested
-                    FROM daily_requests
-                    WHERE category_id = %s AND request_date <= %s AND request_date > %s
-                    ORDER BY request_date ASC
-                    """,
-                    (category_id, payload.origin, payload.origin - timedelta(days=30)),
-                ).fetchall()
-                preds = seasonal_naive_7d(history_rows, payload.origin)
+            for category_id, bg, comp in categories:
+                history_rows = history_by_cat.get(category_id, [])
+                preds = forecast_7d(history_rows, payload.origin, bg, comp, model_name=payload.model)
                 with conn.cursor() as cur:
                     cur.executemany(
                         """
@@ -143,7 +387,7 @@ def run_forecasts(payload: ForecastRunRequest) -> ForecastRunResponse:
     return ForecastRunResponse(
         run_id=run_id,
         origin=payload.origin,
-        model_version=MODEL_VERSION,
+        model_version=model_version_label,
         categories_processed=len(categories),
     )
 
@@ -175,6 +419,19 @@ def get_alerts(
             (as_of, blood_group, blood_group, blood_component, blood_component),
         ).fetchall()
 
+        all_history = conn.execute(
+            """
+            SELECT category_id, request_date, units_requested
+            FROM daily_requests
+            WHERE request_date <= %s AND request_date > %s
+            ORDER BY category_id, request_date ASC
+            """,
+            (as_of, as_of - timedelta(days=30)),
+        ).fetchall()
+        history_by_cat: dict[int, list[tuple[date, int]]] = {}
+        for h_cat_id, req_date, units_req in all_history:
+            history_by_cat.setdefault(h_cat_id, []).append((req_date, units_req))
+
         for cat_id, bg, comp, avail, min_thresh, near_days in summary_rows:
             if avail < min_thresh:
                 low_stock.append(
@@ -187,16 +444,8 @@ def get_alerts(
                     )
                 )
 
-            history_rows = conn.execute(
-                """
-                SELECT request_date, units_requested
-                FROM daily_requests
-                WHERE category_id = %s AND request_date <= %s AND request_date > %s
-                ORDER BY request_date ASC
-                """,
-                (cat_id, as_of, as_of - timedelta(days=30)),
-            ).fetchall()
-            preds = seasonal_naive_7d(history_rows, as_of)
+            history_rows = history_by_cat.get(cat_id, [])
+            preds = forecast_7d(history_rows, as_of, bg, comp)
             projections = project_shortage(
                 opening_stock=avail,
                 daily_forecasts=[(str(p["date"]), float(p["predicted_units"])) for p in preds],
@@ -256,7 +505,14 @@ def get_recommendations(
     as_of: date = Query(default_factory=date.today),
     blood_group: str | None = Query(default=None),
     blood_component: str | None = Query(default=None),
+    model: str = Query(default="gradient_boosting"),
 ) -> RecommendationsResponse:
+    if model not in MODEL_FILES:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Unknown model '{model}'. Valid options: {list(MODEL_FILES.keys())}",
+        )
+    _, model_version_label = MODEL_FILES[model]
     recs: list[ReplenishmentRecommendation] = []
     with get_conn() as conn:
         rows = conn.execute(
@@ -278,17 +534,22 @@ def get_recommendations(
             (as_of, as_of, as_of, blood_group, blood_group, blood_component, blood_component),
         ).fetchall()
 
+        all_history = conn.execute(
+            """
+            SELECT category_id, request_date, units_requested
+            FROM daily_requests
+            WHERE request_date <= %s AND request_date > %s
+            ORDER BY category_id, request_date ASC
+            """,
+            (as_of, as_of - timedelta(days=30)),
+        ).fetchall()
+        history_by_cat: dict[int, list[tuple[date, int]]] = {}
+        for h_cat_id, req_date, units_req in all_history:
+            history_by_cat.setdefault(h_cat_id, []).append((req_date, units_req))
+
         for cat_id, bg, comp, avail, expiring_7d, safety_stock, lead_time in rows:
-            history_rows = conn.execute(
-                """
-                SELECT request_date, units_requested
-                FROM daily_requests
-                WHERE category_id = %s AND request_date <= %s AND request_date > %s
-                ORDER BY request_date ASC
-                """,
-                (cat_id, as_of, as_of - timedelta(days=30)),
-            ).fetchall()
-            preds = seasonal_naive_7d(history_rows, as_of)
+            history_rows = history_by_cat.get(cat_id, [])
+            preds = forecast_7d(history_rows, as_of, bg, comp, model_name=model)
             demand_7d = round(sum(float(p["predicted_units"]) for p in preds), 2)
             rec_units = recommend_replenishment(
                 forecast_demand_7d=demand_7d,
@@ -312,4 +573,279 @@ def get_recommendations(
                 )
             )
 
-    return RecommendationsResponse(as_of=as_of, model_version=MODEL_VERSION, recommendations=recs)
+    return RecommendationsResponse(as_of=as_of, model_version=model_version_label, recommendations=recs)
+
+
+def _pct_change(current: int, previous: int) -> float | None:
+    if previous <= 0:
+        return None
+    return round(((current - previous) / previous) * 100, 1)
+
+
+@app.get("/kpis", response_model=KpiSummaryResponse)
+def get_kpis(
+    as_of: date = Query(default_factory=date.today),
+    start_date: date = Query(default=date(2024, 1, 1)),
+) -> KpiSummaryResponse:
+    cur_start = as_of - timedelta(days=29)
+    prev_end = cur_start - timedelta(days=1)
+    prev_start = prev_end - timedelta(days=29)
+
+    with get_conn() as conn:
+        req_row = conn.execute(
+            """
+            SELECT COALESCE(SUM(units_requested), 0)::BIGINT,
+                   COALESCE(SUM(units_issued), 0)::BIGINT
+            FROM daily_requests
+            WHERE request_date BETWEEN %s AND %s
+            """,
+            (start_date, as_of),
+        ).fetchone()
+        total_requested = int(req_row[0])
+        total_issued = int(req_row[1])
+        fulfillment_rate = round((total_issued / total_requested) * 100, 2) if total_requested > 0 else 0.0
+
+        rec_cur, rec_prev = conn.execute(
+            """
+            SELECT
+              COUNT(*) FILTER (WHERE receipt_at BETWEEN %s AND %s)::INT,
+              COUNT(*) FILTER (WHERE receipt_at BETWEEN %s AND %s)::INT
+            FROM blood_units
+            """,
+            (cur_start, as_of, prev_start, prev_end),
+        ).fetchone()
+
+        iss_cur, iss_prev = conn.execute(
+            """
+            SELECT
+              COUNT(*) FILTER (WHERE issued_at BETWEEN %s AND %s)::INT,
+              COUNT(*) FILTER (WHERE issued_at BETWEEN %s AND %s)::INT
+            FROM issue_events
+            """,
+            (cur_start, as_of, prev_start, prev_end),
+        ).fetchone()
+
+        wst_cur, wst_prev = conn.execute(
+            """
+            SELECT
+              COUNT(*) FILTER (WHERE disposed_at BETWEEN %s AND %s)::INT,
+              COUNT(*) FILTER (WHERE disposed_at BETWEEN %s AND %s)::INT
+            FROM disposal_events
+            """,
+            (cur_start, as_of, prev_start, prev_end),
+        ).fetchone()
+
+    return KpiSummaryResponse(
+        as_of=as_of,
+        fulfillment_rate=fulfillment_rate,
+        total_requested=total_requested,
+        total_issued=total_issued,
+        received_trend_pct=_pct_change(rec_cur, rec_prev),
+        issued_trend_pct=_pct_change(iss_cur, iss_prev),
+        wasted_trend_pct=_pct_change(wst_cur, wst_prev),
+    )
+
+
+@app.get("/forecasts/compare", response_model=ForecastComparisonResponse)
+def compare_forecasts(
+    origin: date = Query(...),
+    blood_group: str = Query(...),
+    blood_component: str = Query(...),
+) -> ForecastComparisonResponse:
+    with get_conn() as conn:
+        cat_row = conn.execute(
+            "SELECT id FROM blood_categories WHERE blood_group = %s AND blood_component = %s",
+            (blood_group, blood_component),
+        ).fetchone()
+        if not cat_row:
+            raise HTTPException(status_code=404, detail="Unknown blood_group/blood_component")
+        category_id = cat_row[0]
+
+        history_rows = conn.execute(
+            """
+            SELECT request_date, units_requested
+            FROM daily_requests
+            WHERE category_id = %s AND request_date <= %s AND request_date > %s
+            ORDER BY request_date ASC
+            """,
+            (category_id, origin, origin - timedelta(days=30)),
+        ).fetchall()
+
+    recent_history = [
+        HistoricalDemandPoint(date=req_date, actual_units=int(units_req))
+        for req_date, units_req in history_rows[-10:]
+    ]
+
+    series: list[ModelSeries] = []
+    for model_key in ("gradient_boosting", "sarimax", "random_forest"):
+        prov = get_model_provenance(model_key)
+        preds = forecast_7d(history_rows, origin, blood_group, blood_component, model_name=model_key)
+        daily = [DailyPrediction(**p) for p in preds]
+        total_7d = round(sum(p.predicted_units for p in daily), 2)
+        series.append(
+            ModelSeries(
+                model_key=str(prov["model_key"]),
+                label=str(prov["label"]),
+                model_version=str(prov["model_version"]),
+                artifact_file=str(prov["artifact_file"]),
+                dataset=str(prov["dataset"]),
+                cutoff=str(prov["cutoff"]),
+                mae=prov["mae"],  # type: ignore[arg-type]
+                rmse=prov["rmse"],  # type: ignore[arg-type]
+                wape_pct=prov["wape_pct"],  # type: ignore[arg-type]
+                r2=prov["r2"],  # type: ignore[arg-type]
+                daily_predictions=daily,
+                total_next_7_days=total_7d,
+            )
+        )
+
+    return ForecastComparisonResponse(
+        origin=origin,
+        blood_group=blood_group,
+        blood_component=blood_component,
+        recent_history=recent_history,
+        models=series,
+    )
+
+
+def _current_automation_status() -> AutomationStatusResponse:
+    return AutomationStatusResponse(
+        enabled=bool(_automation_cfg["enabled"]),
+        interval_minutes=int(_automation_cfg["interval_minutes"]),
+        auto_dispose_expired=bool(_automation_cfg["auto_dispose_expired"]),
+        default_model=str(_automation_cfg["default_model"]),
+        as_of=_automation_cfg["as_of"],  # type: ignore[arg-type]
+        next_run_at=_automation_cfg["next_run_at"],  # type: ignore[arg-type]
+        last_run=_automation_history[0] if _automation_history else None,
+        history=_automation_history[:10],
+    )
+
+
+@app.get("/automation/status", response_model=AutomationStatusResponse)
+def get_automation_status() -> AutomationStatusResponse:
+    return _current_automation_status()
+
+
+@app.patch("/automation/config", response_model=AutomationStatusResponse)
+def update_automation_config(payload: AutomationConfigUpdate) -> AutomationStatusResponse:
+    if payload.default_model is not None:
+        if payload.default_model not in MODEL_FILES:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Unknown model '{payload.default_model}'. Valid options: {list(MODEL_FILES.keys())}",
+            )
+        _automation_cfg["default_model"] = payload.default_model
+    if payload.enabled is not None:
+        _automation_cfg["enabled"] = payload.enabled
+    if payload.interval_minutes is not None:
+        _automation_cfg["interval_minutes"] = payload.interval_minutes
+        _automation_cfg["next_run_at"] = datetime.now(timezone.utc) + timedelta(minutes=payload.interval_minutes)
+    if payload.auto_dispose_expired is not None:
+        _automation_cfg["auto_dispose_expired"] = payload.auto_dispose_expired
+    if payload.as_of is not None:
+        _automation_cfg["as_of"] = payload.as_of
+    return _current_automation_status()
+
+
+@app.post("/automation/run", response_model=AutomationRunSummary, status_code=201)
+def trigger_automation_now() -> AutomationRunSummary:
+    return _execute_automation_sweep("manual")
+
+
+@app.get("/simulation/policy-comparison", response_model=PolicySimulationResponse)
+def simulate_policies(
+    as_of: date = Query(default=DEFAULT_ORIGIN_DATE),
+    blood_group: str = Query(default="O+"),
+    blood_component: str = Query(default="Red blood cells"),
+    model: str = Query(default="gradient_boosting"),
+    days: int = Query(default=60, ge=14, le=180),
+    lead_time_days: int | None = Query(default=None, ge=1, le=7),
+    safety_stock: int | None = Query(default=None, ge=0, le=100),
+) -> PolicySimulationResponse:
+    if model not in MODEL_FILES:
+        raise HTTPException(
+            status_code=400,
+            detail=f"Unknown model '{model}'. Valid options: {list(MODEL_FILES.keys())}",
+        )
+    _, model_version_label = MODEL_FILES[model]
+    start_window = as_of - timedelta(days=days - 1)
+    history_fetch_start = start_window - timedelta(days=35)
+
+    with get_conn() as conn:
+        cat_row = conn.execute(
+            """
+            SELECT bc.id, sp.minimum_stock, sp.safety_stock, sp.lead_time_days,
+                   COUNT(bu.unit_id) FILTER (WHERE bu.status = 'available' AND bu.expiry_at > %s)::INT
+            FROM blood_categories bc
+            JOIN stock_policies sp ON sp.category_id = bc.id
+            LEFT JOIN blood_units bu ON bu.category_id = bc.id
+            WHERE bc.blood_group = %s AND bc.blood_component = %s
+            GROUP BY bc.id, sp.minimum_stock, sp.safety_stock, sp.lead_time_days
+            """,
+            (as_of, blood_group, blood_component),
+        ).fetchone()
+        if not cat_row:
+            raise HTTPException(status_code=404, detail="Unknown blood_group/blood_component")
+        cat_id, min_stock, pol_safety, pol_lead, current_avail = cat_row
+
+        rows = conn.execute(
+            """
+            SELECT request_date, units_requested
+            FROM daily_requests
+            WHERE category_id = %s AND request_date BETWEEN %s AND %s
+            ORDER BY request_date ASC
+            """,
+            (cat_id, history_fetch_start, as_of),
+        ).fetchall()
+
+    eff_lead = lead_time_days if lead_time_days is not None else int(pol_lead)
+    eff_safety = safety_stock if safety_stock is not None else int(pol_safety)
+
+    sim_rows = [(d, int(u)) for d, u in rows if d >= start_window]
+    if not sim_rows:
+        raise HTTPException(status_code=404, detail="No historical demand rows found for simulation window")
+
+    # Opening stock at start of replay: average 4-day demand + safety buffer (non-zero realistic starting point)
+    avg_daily = sum(u for _, u in sim_rows) / max(1, len(sim_rows))
+    opening_stock = max(int(current_avail), round(avg_daily * 4) + eff_safety)
+
+    # Generate non-leaking rolling 7-day forecast sums from history prior to each day
+    ai_7d_series: list[float] = []
+    cached_7d = round(avg_daily * 7.0, 2)
+    for idx, (cur_date, _) in enumerate(sim_rows):
+        if idx % 7 == 0:
+            hist_slice = [(d, int(u)) for d, u in rows if cur_date - timedelta(days=30) < d <= cur_date]
+            if model == "sarimax":
+                # SARIMAX fitted once at cutoff; compute 7-day sum from forecast_7d scaled by trailing level
+                preds = forecast_7d(hist_slice, cur_date, blood_group, blood_component, model_name="sarimax")
+            else:
+                preds = forecast_7d(hist_slice, cur_date, blood_group, blood_component, model_name=model)
+            cached_7d = round(sum(float(p["predicted_units"]) for p in preds), 2)
+        ai_7d_series.append(cached_7d)
+
+    daily_demand = [(d.isoformat(), u) for d, u in sim_rows]
+    sim_out = simulate_policy_comparison(
+        daily_demand=daily_demand,
+        ai_forecast_7d_series=ai_7d_series,
+        opening_stock=opening_stock,
+        blood_component=blood_component,
+        lead_time_days=eff_lead,
+        safety_stock=eff_safety,
+        minimum_stock=int(min_stock),
+    )
+
+    return PolicySimulationResponse(
+        as_of=as_of,
+        blood_group=blood_group,
+        blood_component=blood_component,
+        model_version=model_version_label,
+        days_simulated=int(sim_out["days_simulated"]),  # type: ignore[arg-type]
+        shelf_life_days=int(sim_out["shelf_life_days"]),  # type: ignore[arg-type]
+        opening_stock=opening_stock,
+        lead_time_days=eff_lead,
+        safety_stock=eff_safety,
+        minimum_stock=int(min_stock),
+        baseline=PolicyMetrics(**sim_out["baseline"]),  # type: ignore[arg-type]
+        ai_assisted=PolicyMetrics(**sim_out["ai_assisted"]),  # type: ignore[arg-type]
+        timeline=[SimulationTimelinePoint(**pt) for pt in sim_out["timeline"]],  # type: ignore[arg-type]
+    )

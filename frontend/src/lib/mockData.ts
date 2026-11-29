@@ -152,7 +152,7 @@ export function getDemoForecast(
     origin,
     blood_group: bloodGroup,
     blood_component: bloodComponent,
-    model_version: "seasonal-naive-v1 (demo)",
+    model_version: "weekday-mean-v3 (demo)",
     generated_at: new Date().toISOString(),
     stale: false,
     data_source: "synthetic_demo",
@@ -186,14 +186,14 @@ export function getDemoAlerts(asOf: string): AlertsResponse {
         blood_group: "O+",
         blood_component: "Red blood cells",
         expected_deficit: 3,
-        assumption: "Zero scheduled receipts; seasonal-naive-v1 demand forecast",
+        assumption: "Zero scheduled receipts; weekday-mean-v3 demand forecast",
       },
       {
         date: "2026-11-05",
         blood_group: "O+",
         blood_component: "Platelets",
         expected_deficit: 4,
-        assumption: "Zero scheduled receipts; seasonal-naive-v1 demand forecast",
+        assumption: "Zero scheduled receipts; weekday-mean-v3 demand forecast",
       },
     ],
     expiry_alerts: [
@@ -255,7 +255,7 @@ export const DEMO_WASTAGE: WastageReport = {
 export function getDemoRecommendations(asOf: string): RecommendationsResponse {
   return {
     as_of: asOf,
-    model_version: "seasonal-naive-v1 (demo)",
+    model_version: "weekday-mean-v3 (demo)",
     recommendations: [
       {
         category_id: 1,

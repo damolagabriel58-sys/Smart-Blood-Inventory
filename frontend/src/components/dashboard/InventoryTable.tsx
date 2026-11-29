@@ -1,32 +1,53 @@
-import { Layers } from "lucide-react";
+import { AlertTriangle, Layers } from "lucide-react";
 import type { BloodGroup, StockSummary } from "../../types/bloodBank";
+import { EmptyState } from "../ui/EmptyState";
+import { InfoTooltip } from "../ui/InfoTooltip";
 
-function statusBadge(s: StockSummary) {
-  if (s.available_units <= 0)                                return <span className="db-badge db-badge-low">Out of Stock</span>;
-  if (s.is_low_stock)                                        return <span className="db-badge db-badge-low">Low Stock</span>;
-  if (s.available_units < s.minimum_threshold * 1.3)        return <span className="db-badge db-badge-near">Near Low</span>;
-  return                                                            <span className="db-badge db-badge-suf">Sufficient</span>;
+const GROUP_ORDER: BloodGroup[] = ["O+", "O-", "A+", "A-", "B+", "B-", "AB+", "AB-"];
+
+interface GroupedStockRow {
+  blood_group: BloodGroup;
+  available_units: number;
+  minimum_threshold: number;
+  low_components: number;
 }
 
-// Demo fallback rows when Supabase isn't connected yet
-const DEMO_ROWS: Array<{ blood_group: BloodGroup; available: number; minimum: number }> = [
-  { blood_group: "O+",  available: 42, minimum: 60 },
-  { blood_group: "A+",  available: 35, minimum: 30 },
-  { blood_group: "B+",  available: 18, minimum: 30 },
-  { blood_group: "AB+", available: 12, minimum: 10 },
-  { blood_group: "O-",  available:  8, minimum: 15 },
-  { blood_group: "A-",  available: 14, minimum: 15 },
-  { blood_group: "B-",  available: 10, minimum: 15 },
-  { blood_group: "AB-", available:  9, minimum: 10 },
-];
+function statusBadge(row: GroupedStockRow) {
+  if (row.available_units <= 0)                          return <span className="db-badge db-badge-low">Out of Stock</span>;
+  if (row.available_units < row.minimum_threshold || row.low_components > 0)
+                                                         return <span className="db-badge db-badge-low">Low Stock</span>;
+  if (row.available_units < row.minimum_threshold * 1.3) return <span className="db-badge db-badge-near">Near Low</span>;
+  return                                                        <span className="db-badge db-badge-suf">Sufficient</span>;
+}
 
 interface InventoryTableProps {
   summaries?: StockSummary[];
   isLoading?: boolean;
+  isError?: boolean;
+  onRetry?: () => void;
 }
 
-export function InventoryTable({ summaries, isLoading }: InventoryTableProps) {
-  const useLive = summaries && summaries.length > 0;
+export function InventoryTable({ summaries, isLoading, isError, onRetry }: InventoryTableProps) {
+  const byGroup = new Map<BloodGroup, GroupedStockRow>();
+  for (const s of summaries ?? []) {
+    const existing = byGroup.get(s.blood_group);
+    if (existing) {
+      existing.available_units += s.available_units;
+      existing.minimum_threshold += s.minimum_threshold;
+      if (s.is_low_stock) existing.low_components += 1;
+    } else {
+      byGroup.set(s.blood_group, {
+        blood_group: s.blood_group,
+        available_units: s.available_units,
+        minimum_threshold: s.minimum_threshold,
+        low_components: s.is_low_stock ? 1 : 0,
+      });
+    }
+  }
+
+  const rows: GroupedStockRow[] = GROUP_ORDER
+    .map((g) => byGroup.get(g))
+    .filter((r): r is GroupedStockRow => Boolean(r));
 
   return (
     <div className="db-panel" style={{ viewTransitionName: "panel-inventory" }}>
@@ -34,6 +55,10 @@ export function InventoryTable({ summaries, isLoading }: InventoryTableProps) {
         <div className="db-panel-title-row">
           <Layers size={15} style={{ color: "#7C3AED", flexShrink: 0 }} aria-hidden="true" />
           <span className="db-panel-title">Current Inventory by Blood Group</span>
+          <InfoTooltip
+            label="Inventory status calculation"
+            text="Aggregates non-expired available units across all 4 components for each blood group compared against combined minimum thresholds. Low Stock = below minimum or a component is low."
+          />
         </div>
         <div className="db-panel-subtitle">(All Components)</div>
       </div>
@@ -45,6 +70,20 @@ export function InventoryTable({ summaries, isLoading }: InventoryTableProps) {
               <div key={i} className="db-skeleton" style={{ height: 28, borderRadius: 4 }} />
             ))}
           </div>
+        ) : isError ? (
+          <EmptyState
+            icon={<AlertTriangle size={22} />}
+            title="Unable to load inventory"
+            description="Could not fetch current stock summary from the database."
+            variant="error"
+            action={onRetry ? { label: "Retry", onClick: onRetry } : undefined}
+          />
+        ) : rows.length === 0 ? (
+          <EmptyState
+            icon={<Layers size={22} />}
+            title="No inventory categories found"
+            description="Blood group inventory levels will appear here once stock is recorded."
+          />
         ) : (
           <table className="db-table">
             <thead>
@@ -56,54 +95,28 @@ export function InventoryTable({ summaries, isLoading }: InventoryTableProps) {
               </tr>
             </thead>
             <tbody>
-              {useLive
-                ? summaries.map((s) => {
-                    const pct = Math.min(100, Math.round((s.available_units / Math.max(1, s.minimum_threshold * 1.4)) * 100));
-                    const barColor = s.available_units <= 0 || s.is_low_stock
-                      ? "var(--kpi-rose-accent)"
-                      : s.available_units < s.minimum_threshold * 1.3
-                        ? "var(--kpi-amber-accent)"
-                        : "var(--kpi-green-accent)";
-                    return (
-                      <tr key={s.category_id}>
-                        <td>
-                          <strong>{s.blood_group}</strong>
-                          <div className="db-mini-bar" aria-hidden="true">
-                            <div className="db-mini-bar-fill" style={{ width: `${pct}%`, background: barColor }} />
-                          </div>
-                        </td>
-                        <td style={{ textAlign: "right", fontWeight: 600 }}>{s.available_units}</td>
-                        <td style={{ textAlign: "right", color: "var(--text-muted)" }}>{s.minimum_threshold}</td>
-                        <td>{statusBadge(s)}</td>
-                      </tr>
-                    );
-                  })
-                : DEMO_ROWS.map((r) => {
-                    const isLow  = r.available < r.minimum;
-                    const isNear = !isLow && r.available < r.minimum * 1.3;
-                    const pct = Math.min(100, Math.round((r.available / Math.max(1, r.minimum * 1.4)) * 100));
-                    const barColor = isLow ? "var(--kpi-rose-accent)" : isNear ? "var(--kpi-amber-accent)" : "var(--kpi-green-accent)";
-                    return (
-                      <tr key={r.blood_group}>
-                        <td>
-                          <strong>{r.blood_group}</strong>
-                          <div className="db-mini-bar" aria-hidden="true">
-                            <div className="db-mini-bar-fill" style={{ width: `${pct}%`, background: barColor }} />
-                          </div>
-                        </td>
-                        <td style={{ textAlign: "right", fontWeight: 600 }}>{r.available}</td>
-                        <td style={{ textAlign: "right", color: "var(--text-muted)" }}>{r.minimum}</td>
-                        <td>
-                          {isLow
-                            ? <span className="db-badge db-badge-low">Low Stock</span>
-                            : isNear
-                              ? <span className="db-badge db-badge-near">Near Low</span>
-                              : <span className="db-badge db-badge-suf">Sufficient</span>}
-                        </td>
-                      </tr>
-                    );
-                  })
-              }
+              {rows.map((r) => {
+                const pct = Math.min(100, Math.round((r.available_units / Math.max(1, r.minimum_threshold * 1.4)) * 100));
+                const isLow = r.available_units <= 0 || r.available_units < r.minimum_threshold || r.low_components > 0;
+                const barColor = isLow
+                  ? "var(--kpi-rose-accent)"
+                  : r.available_units < r.minimum_threshold * 1.3
+                    ? "var(--kpi-amber-accent)"
+                    : "var(--kpi-green-accent)";
+                return (
+                  <tr key={r.blood_group}>
+                    <td>
+                      <strong>{r.blood_group}</strong>
+                      <div className="db-mini-bar" aria-hidden="true">
+                        <div className="db-mini-bar-fill" style={{ width: `${pct}%`, background: barColor }} />
+                      </div>
+                    </td>
+                    <td style={{ textAlign: "right", fontWeight: 600 }}>{r.available_units}</td>
+                    <td style={{ textAlign: "right", color: "var(--text-muted)" }}>{r.minimum_threshold}</td>
+                    <td>{statusBadge(r)}</td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         )}

@@ -11,11 +11,17 @@ import {
 import type {
   AlertsResponse,
   AuditEvent,
+  AutomationConfigUpdate,
+  AutomationRunSummary,
+  AutomationStatusResponse,
   BloodComponent,
   BloodGroup,
   BloodUnit,
   DisposalReason,
+  ForecastComparisonResponse,
   ForecastResponse,
+  KpiSummaryResponse,
+  PolicySimulationResponse,
   ReceiveBatchPayload,
   RecommendationsResponse,
   StockSummary,
@@ -223,13 +229,15 @@ export async function fetchAuditEvents(): Promise<AuditEvent[]> {
 export async function fetchForecast(
   origin: string,
   bloodGroup: BloodGroup,
-  bloodComponent: BloodComponent
+  bloodComponent: BloodComponent,
+  model = "gradient_boosting"
 ): Promise<ForecastResponse> {
   try {
     const params = new URLSearchParams({
       origin,
       blood_group: bloodGroup,
       blood_component: bloodComponent,
+      model,
     });
     return await fetchJson<ForecastResponse>(`${AI_API_BASE}/forecasts?${params.toString()}`);
   } catch (err) {
@@ -240,11 +248,55 @@ export async function fetchForecast(
   }
 }
 
-export async function triggerForecastRun(origin: string): Promise<void> {
+export async function triggerForecastRun(
+  origin: string,
+  model = "gradient_boosting"
+): Promise<void> {
   await fetchJson(`${AI_API_BASE}/forecast-runs`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ origin }),
+    body: JSON.stringify({ origin, model }),
+  });
+}
+
+export async function fetchKpis(
+  asOf: string,
+  startDate = "2024-01-01"
+): Promise<KpiSummaryResponse> {
+  const params = new URLSearchParams({ as_of: asOf, start_date: startDate });
+  return await fetchJson<KpiSummaryResponse>(`${AI_API_BASE}/kpis?${params.toString()}`);
+}
+
+export async function fetchForecastComparison(
+  origin: string,
+  bloodGroup: BloodGroup,
+  bloodComponent: BloodComponent
+): Promise<ForecastComparisonResponse> {
+  const params = new URLSearchParams({
+    origin,
+    blood_group: bloodGroup,
+    blood_component: bloodComponent,
+  });
+  return await fetchJson<ForecastComparisonResponse>(`${AI_API_BASE}/forecasts/compare?${params.toString()}`);
+}
+
+export async function fetchAutomationStatus(): Promise<AutomationStatusResponse> {
+  return await fetchJson<AutomationStatusResponse>(`${AI_API_BASE}/automation/status`);
+}
+
+export async function updateAutomationConfig(
+  payload: AutomationConfigUpdate
+): Promise<AutomationStatusResponse> {
+  return await fetchJson<AutomationStatusResponse>(`${AI_API_BASE}/automation/config`, {
+    method: "PATCH",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function triggerAutomationRun(): Promise<AutomationRunSummary> {
+  return await fetchJson<AutomationRunSummary>(`${AI_API_BASE}/automation/run`, {
+    method: "POST",
   });
 }
 
@@ -269,10 +321,11 @@ export async function fetchAlerts(
 export async function fetchRecommendations(
   asOf: string,
   bloodGroup?: BloodGroup,
-  bloodComponent?: BloodComponent
+  bloodComponent?: BloodComponent,
+  model = "gradient_boosting"
 ): Promise<RecommendationsResponse> {
   try {
-    const params = new URLSearchParams({ as_of: asOf });
+    const params = new URLSearchParams({ as_of: asOf, model });
     if (bloodGroup) params.set("blood_group", bloodGroup);
     if (bloodComponent) params.set("blood_component", bloodComponent);
     return await fetchJson<RecommendationsResponse>(
@@ -284,4 +337,27 @@ export async function fetchRecommendations(
     }
     throw err;
   }
+}
+
+export async function fetchPolicySimulation(paramsObj: {
+  asOf: string;
+  bloodGroup: BloodGroup;
+  bloodComponent: BloodComponent;
+  model: string;
+  days: number;
+  leadTimeDays: number;
+  safetyStock: number;
+}): Promise<PolicySimulationResponse> {
+  const params = new URLSearchParams({
+    as_of: paramsObj.asOf,
+    blood_group: paramsObj.bloodGroup,
+    blood_component: paramsObj.bloodComponent,
+    model: paramsObj.model,
+    days: String(paramsObj.days),
+    lead_time_days: String(paramsObj.leadTimeDays),
+    safety_stock: String(paramsObj.safetyStock),
+  });
+  return await fetchJson<PolicySimulationResponse>(
+    `${AI_API_BASE}/simulation/policy-comparison?${params.toString()}`
+  );
 }

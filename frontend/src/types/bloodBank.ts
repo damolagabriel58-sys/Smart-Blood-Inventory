@@ -54,6 +54,11 @@ export interface DailyPrediction {
   predicted_units: number;
 }
 
+export interface HistoricalDemandPoint {
+  date: string;
+  actual_units: number;
+}
+
 export interface ForecastResponse {
   origin: string;
   blood_group: BloodGroup;
@@ -62,8 +67,114 @@ export interface ForecastResponse {
   generated_at: string;
   stale: boolean;
   data_source: string;
+  recent_history?: HistoricalDemandPoint[];
   daily_predictions: DailyPrediction[];
   total_next_7_days: number;
+}
+
+export interface KpiSummaryResponse {
+  as_of: string;
+  fulfillment_rate: number;
+  total_requested: number;
+  total_issued: number;
+  received_trend_pct: number | null;
+  issued_trend_pct: number | null;
+  wasted_trend_pct: number | null;
+}
+
+export interface ModelSeries {
+  model_key: string;
+  label: string;
+  model_version: string;
+  artifact_file: string;
+  dataset: string;
+  cutoff: string;
+  mae: number | null;
+  rmse: number | null;
+  wape_pct: number | null;
+  r2: number | null;
+  daily_predictions: DailyPrediction[];
+  total_next_7_days: number;
+}
+
+export interface ForecastComparisonResponse {
+  origin: string;
+  blood_group: BloodGroup;
+  blood_component: BloodComponent;
+  recent_history: HistoricalDemandPoint[];
+  models: ModelSeries[];
+}
+
+export interface AutomationRunSummary {
+  ran_at: string;
+  trigger: string;
+  as_of: string;
+  model_version: string;
+  forecast_run_id: string | null;
+  categories_forecasted: number;
+  expired_units_disposed: number;
+  low_stock_count: number;
+  urgent_expiry_count: number;
+  recommended_units_total: number;
+  status: string;
+  message: string;
+}
+
+export interface AutomationStatusResponse {
+  enabled: boolean;
+  interval_minutes: number;
+  auto_dispose_expired: boolean;
+  default_model: string;
+  as_of: string;
+  next_run_at: string | null;
+  last_run: AutomationRunSummary | null;
+  history: AutomationRunSummary[];
+}
+
+export interface AutomationConfigUpdate {
+  enabled?: boolean;
+  interval_minutes?: number;
+  auto_dispose_expired?: boolean;
+  default_model?: string;
+}
+
+export interface PolicyMetrics {
+  fulfillment_pct: number;
+  total_requested: number;
+  total_issued: number;
+  unmet_units: number;
+  stockout_days: number;
+  wasted_units: number;
+  wastage_rate_pct: number;
+  mean_closing_stock: number;
+  total_ordered_units: number;
+}
+
+export interface SimulationTimelinePoint {
+  date: string;
+  demand: number;
+  baseline_stock: number;
+  ai_stock: number;
+  baseline_unmet: number;
+  ai_unmet: number;
+  baseline_wasted: number;
+  ai_wasted: number;
+}
+
+export interface PolicySimulationResponse {
+  as_of: string;
+  blood_group: BloodGroup;
+  blood_component: BloodComponent;
+  model_version: string;
+  days_simulated: number;
+  shelf_life_days: number;
+  opening_stock: number;
+  lead_time_days: number;
+  safety_stock: number;
+  minimum_stock: number;
+  baseline: PolicyMetrics;
+  ai_assisted: PolicyMetrics;
+  timeline: SimulationTimelinePoint[];
 }
 
 export interface AlertsResponse {

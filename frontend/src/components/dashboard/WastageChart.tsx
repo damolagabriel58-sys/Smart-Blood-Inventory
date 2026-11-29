@@ -1,4 +1,4 @@
-import { BarChart3 } from "lucide-react";
+import { AlertTriangle, BarChart3 } from "lucide-react";
 import {
   Bar,
   BarChart,
@@ -11,17 +11,13 @@ import {
 } from "recharts";
 import type { WastageReport } from "../../types/bloodBank";
 import { EmptyState } from "../ui/EmptyState";
-
-const DEMO_DATA = [
-  { label: "Platelets",   count: 1307 },
-  { label: "Red\nBlood\nCells", count: 129 },
-  { label: "Whole\nBlood", count: 74 },
-  { label: "Plasma",      count: 55 },
-];
+import { InfoTooltip } from "../ui/InfoTooltip";
 
 interface WastageChartProps {
   report?: WastageReport;
   isLoading?: boolean;
+  isError?: boolean;
+  onRetry?: () => void;
 }
 
 function CustomTooltip({ active, payload, label }: { active?: boolean; payload?: Array<{ value: number }>; label?: string }) {
@@ -42,13 +38,13 @@ function CustomTooltip({ active, payload, label }: { active?: boolean; payload?:
   );
 }
 
-export function WastageChart({ report, isLoading }: WastageChartProps) {
+export function WastageChart({ report, isLoading, isError, onRetry }: WastageChartProps) {
   const chartData = report
     ? report.by_component.map((c) => ({
         label: c.blood_component.replace("Red blood cells", "Red\nBlood\nCells").replace("Whole blood", "Whole\nBlood"),
         count: c.count,
       }))
-    : DEMO_DATA;
+    : [];
 
   const total = chartData.reduce((s, d) => s + d.count, 0);
   const topItem = chartData[0];
@@ -61,6 +57,10 @@ export function WastageChart({ report, isLoading }: WastageChartProps) {
           <div className="db-panel-title-row">
             <BarChart3 size={15} style={{ color: "#F87171", flexShrink: 0 }} aria-hidden="true" />
             <span className="db-panel-title">Wastage Analysis</span>
+            <InfoTooltip
+              label="Wastage analysis details"
+              text="Disposed units grouped by blood component (expired, damaged, or storage issues). Hover bars for exact unit counts."
+            />
           </div>
           <div className="db-panel-subtitle">Wastage by Blood Component</div>
         </div>
@@ -74,6 +74,14 @@ export function WastageChart({ report, isLoading }: WastageChartProps) {
       <div className="db-panel-body" style={{ padding: "12px 8px 4px" }}>
         {isLoading ? (
           <div className="db-skeleton" style={{ width: "100%", height: 180, borderRadius: 8 }} />
+        ) : isError ? (
+          <EmptyState
+            icon={<AlertTriangle size={22} />}
+            title="Unable to load wastage data"
+            description="Could not fetch wastage breakdown from the database."
+            variant="error"
+            action={onRetry ? { label: "Retry", onClick: onRetry } : undefined}
+          />
         ) : chartData.length === 0 ? (
           <EmptyState
             icon={<BarChart3 size={22} />}
