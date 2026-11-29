@@ -18,7 +18,13 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.append(str(ROOT_DIR))
 
 from src.inventory_rules import project_shortage, recommend_replenishment, simulate_policy_comparison  # noqa: E402
-from src.predict import MODEL_FILES, forecast_7d, get_model_provenance  # noqa: E402
+from src.predict import (  # noqa: E402
+    MODEL_FILES,
+    forecast_7d,
+    forecast_7d_batch,
+    forecast_7d_multi_origins,
+    get_model_provenance,
+)
 from schemas import (  # noqa: E402
     AlertsResponse,
     AutomationConfigUpdate,
@@ -142,11 +148,16 @@ def _execute_automation_sweep(trigger: str) -> AutomationRunSummary:
                 (as_of, model_version_label),
             ).fetchone()[0]
 
+            batch_items = [
+                (cat_id, bg, comp, history_by_cat.get(cat_id, []))
+                for cat_id, bg, comp, _avail, _exp7d, _min_s, _safe_s in rows
+            ]
+            preds_by_cat = forecast_7d_batch(batch_items, as_of, model_name=model_key)
+
             for cat_id, bg, comp, avail, expiring_7d, min_stock, safety_stock in rows:
                 if avail < min_stock:
                     low_stock_count += 1
-                history_rows = history_by_cat.get(cat_id, [])
-                preds = forecast_7d(history_rows, as_of, bg, comp, model_name=model_key)
+                preds = preds_by_cat.get(cat_id, [])
                 demand_7d = round(sum(float(p["predicted_units"]) for p in preds), 2)
                 rec_units = recommend_replenishment(
                     forecast_demand_7d=demand_7d,
@@ -371,9 +382,14 @@ def run_forecasts(payload: ForecastRunRequest) -> ForecastRunResponse:
                 (payload.origin, model_version_label),
             ).fetchone()[0]
 
+            batch_items = [
+                (category_id, bg, comp, history_by_cat.get(category_id, []))
+                for category_id, bg, comp in categories
+            ]
+            preds_by_cat = forecast_7d_batch(batch_items, payload.origin, model_name=payload.model)
+
             for category_id, bg, comp in categories:
-                history_rows = history_by_cat.get(category_id, [])
-                preds = forecast_7d(history_rows, payload.origin, bg, comp, model_name=payload.model)
+                preds = preds_by_cat.get(category_id, [])
                 with conn.cursor() as cur:
                     cur.executemany(
                         """
@@ -434,6 +450,12 @@ def get_alerts(
         for h_cat_id, req_date, units_req in all_history:
             history_by_cat.setdefault(h_cat_id, []).append((req_date, units_req))
 
+        batch_items = [
+            (cat_id, bg, comp, history_by_cat.get(cat_id, []))
+            for cat_id, bg, comp, _avail, _min_thresh, _near_days in summary_rows
+        ]
+        preds_by_cat = forecast_7d_batch(batch_items, as_of)
+
         for cat_id, bg, comp, avail, min_thresh, near_days in summary_rows:
             if avail < min_thresh:
                 low_stock.append(
@@ -446,8 +468,7 @@ def get_alerts(
                     )
                 )
 
-            history_rows = history_by_cat.get(cat_id, [])
-            preds = forecast_7d(history_rows, as_of, bg, comp)
+            preds = preds_by_cat.get(cat_id, [])
             projections = project_shortage(
                 opening_stock=avail,
                 daily_forecasts=[(str(p["date"]), float(p["predicted_units"])) for p in preds],
@@ -549,9 +570,14 @@ def get_recommendations(
         for h_cat_id, req_date, units_req in all_history:
             history_by_cat.setdefault(h_cat_id, []).append((req_date, units_req))
 
+        batch_items = [
+            (cat_id, bg, comp, history_by_cat.get(cat_id, []))
+            for cat_id, bg, comp, _avail, _exp7d, _safe, _lead in rows
+        ]
+        preds_by_cat = forecast_7d_batch(batch_items, as_of, model_name=model)
+
         for cat_id, bg, comp, avail, expiring_7d, safety_stock, lead_time in rows:
-            history_rows = history_by_cat.get(cat_id, [])
-            preds = forecast_7d(history_rows, as_of, bg, comp, model_name=model)
+            preds = preds_by_cat.get(cat_id, [])
             demand_7d = round(sum(float(p["predicted_units"]) for p in preds), 2)
             rec_units = recommend_replenishment(
                 forecast_demand_7d=demand_7d,
@@ -811,19 +837,18 @@ def simulate_policies(
     avg_daily = sum(u for _, u in sim_rows) / max(1, len(sim_rows))
     opening_stock = max(int(current_avail), round(avg_daily * 4) + eff_safety)
 
-    # Generate non-leaking rolling 7-day forecast sums from history prior to each day
-    ai_7d_series: list[float] = []
-    cached_7d = round(avg_daily * 7.0, 2)
-    for idx, (cur_date, _) in enumerate(sim_rows):
-        if idx % 7 == 0:
-            hist_slice = [(d, int(u)) for d, u in rows if cur_date - timedelta(days=30) < d <= cur_date]
-            if model == "sarimax":
-                # SARIMAX fitted once at cutoff; compute 7-day sum from forecast_7d scaled by trailing level
-                preds = forecast_7d(hist_slice, cur_date, blood_group, blood_component, model_name="sarimax")
-            else:
-                preds = forecast_7d(hist_slice, cur_date, blood_group, blood_component, model_name=model)
-            cached_7d = round(sum(float(p["predicted_units"]) for p in preds), 2)
-        ai_7d_series.append(cached_7d)
+    # Generate non-leaking rolling 7-day forecast sums at weekly origins in one batched pass
+    weekly_indices = [idx for idx in range(0, len(sim_rows), 7)]
+    weekly_origins = [sim_rows[idx][0] for idx in weekly_indices]
+    history_clean = [(d, int(u)) for d, u in rows]
+    weekly_sums = forecast_7d_multi_origins(
+        all_history_rows=history_clean,
+        origins=weekly_origins,
+        blood_group=blood_group,
+        blood_component=blood_component,
+        model_name=model,
+    )
+    ai_7d_series: list[float] = [weekly_sums[idx // 7] for idx in range(len(sim_rows))]
 
     daily_demand = [(d.isoformat(), u) for d, u in sim_rows]
     sim_out = simulate_policy_comparison(

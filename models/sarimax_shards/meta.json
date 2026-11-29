@@ -1,0 +1,7 @@
+{
+  "dataset": "V3",
+  "cutoff": "2026-10-31",
+  "horizon": 7,
+  "method": "SARIMAX",
+  "categories": 32
+}
