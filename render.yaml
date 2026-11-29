@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: smart-blood-bank-ai-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r ml/api/requirements.txt
+    startCommand: cd ml/api && uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: MODEL_VERSION
+        value: gradient-boosting-v3
+      - key: DATABASE_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false

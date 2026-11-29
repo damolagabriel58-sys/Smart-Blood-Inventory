@@ -28,8 +28,9 @@ import type {
   WastageReport,
 } from "../types/bloodBank";
 
-const AI_API_BASE =
-  (import.meta.env.VITE_AI_API_BASE_URL as string | undefined) ?? "http://localhost:8000";
+const AI_API_BASE = (
+  (import.meta.env.VITE_AI_API_BASE_URL as string | undefined) ?? "http://localhost:8000"
+).replace(/\/+$/, "");
 
 let demoUnitsStore: BloodUnit[] = [...DEMO_UNITS];
 let demoAuditStore: AuditEvent[] = [...DEMO_AUDIT_EVENTS];

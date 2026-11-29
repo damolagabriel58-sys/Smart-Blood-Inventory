@@ -47,10 +47,11 @@ load_dotenv()
 MODEL_VERSION = os.environ.get("MODEL_VERSION", "gradient-boosting-v3")
 DATABASE_URL = os.environ.get("DATABASE_URL", "")
 ALLOWED_ORIGINS = [
-    origin.strip()
+    origin.strip().rstrip("/")
     for origin in os.environ.get("ALLOWED_ORIGINS", "http://localhost:5173").split(",")
     if origin.strip()
 ]
+ALLOWED_ORIGIN_REGEX = os.environ.get("ALLOWED_ORIGIN_REGEX") or None
 DEFAULT_ORIGIN_DATE = date(2026, 10, 31)
 
 _automation_cfg: dict[str, object] = {
@@ -263,6 +264,7 @@ app = FastAPI(title="Smart Blood Bank AI & Intelligence API", version="0.2.0", l
 app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS,
+    allow_origin_regex=ALLOWED_ORIGIN_REGEX,
     allow_credentials=False,
     allow_methods=["GET", "POST", "PATCH"],
     allow_headers=["Content-Type"],
