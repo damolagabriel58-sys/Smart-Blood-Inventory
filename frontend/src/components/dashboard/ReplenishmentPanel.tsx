@@ -15,8 +15,8 @@ import { InfoTooltip } from "../ui/InfoTooltip";
 import { ProgressButton } from "../ui/ProgressButton";
 
 const MODELS = [
-  { value: "gradient_boosting", label: "Gradient Boosting (Best)" },
-  { value: "sarimax", label: "SARIMAX" },
+  { value: "gradient_boosting", label: "Gradient Boosting" },
+  { value: "sarimax", label: "SARIMAX (Best)" },
   { value: "random_forest", label: "Random Forest" },
 ] as const;
 

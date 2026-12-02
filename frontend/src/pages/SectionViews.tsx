@@ -929,8 +929,8 @@ export function SimulationView({
 
             <span className="db-select-label">AI Model</span>
             <select className="db-select" value={selectedModel} onChange={(e) => onModelChange(e.target.value)} aria-label="Simulation AI model">
-              <option value="gradient_boosting">Gradient Boosting (Best)</option>
-              <option value="sarimax">SARIMAX</option>
+              <option value="gradient_boosting">Gradient Boosting</option>
+              <option value="sarimax">SARIMAX (Best)</option>
               <option value="random_forest">Random Forest</option>
             </select>
 
@@ -1394,8 +1394,8 @@ export function SettingsView() {
                     aria-label="Automation model"
                     title="Model used by automated forecast sweeps"
                   >
-                    <option value="gradient_boosting">Gradient Boosting (Best)</option>
-                    <option value="sarimax">SARIMAX</option>
+                    <option value="gradient_boosting">Gradient Boosting</option>
+                    <option value="sarimax">SARIMAX (Best)</option>
                     <option value="random_forest">Random Forest</option>
                   </select>
                 </div>

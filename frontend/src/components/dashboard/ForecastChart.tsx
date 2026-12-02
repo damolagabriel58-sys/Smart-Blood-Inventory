@@ -22,8 +22,8 @@ import { InfoTooltip } from "../ui/InfoTooltip";
 const BLOOD_GROUPS: BloodGroup[] = ["O+", "O-", "A+", "A-", "B+", "B-", "AB+", "AB-"];
 const BLOOD_COMPONENTS: BloodComponent[] = ["Whole blood", "Red blood cells", "Platelets", "Plasma"];
 const MODELS = [
-  { value: "gradient_boosting", label: "Gradient Boosting (Best)" },
-  { value: "sarimax", label: "SARIMAX" },
+  { value: "gradient_boosting", label: "Gradient Boosting" },
+  { value: "sarimax", label: "SARIMAX (Best)" },
   { value: "random_forest", label: "Random Forest" },
 ] as const;
 
