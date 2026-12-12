@@ -18,10 +18,10 @@ from dotenv import load_dotenv
 
 
 EXPECTED_V3_TOTALS = {
-    "receipt_units": 46_032,
-    "issued_units": 44_432,
-    "wasted_units": 1_492,
-    "available_units": 108,
+    "receipt_units": 46_592,
+    "issued_units": 44_942,
+    "wasted_units": 1_541,
+    "available_units": 109,
     "daily_requests_rows": 33_120,
 }
 

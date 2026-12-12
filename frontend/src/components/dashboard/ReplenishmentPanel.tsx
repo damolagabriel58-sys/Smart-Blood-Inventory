@@ -15,8 +15,8 @@ import { InfoTooltip } from "../ui/InfoTooltip";
 import { ProgressButton } from "../ui/ProgressButton";
 
 const MODELS = [
-  { value: "gradient_boosting", label: "Gradient Boosting" },
-  { value: "sarimax", label: "SARIMAX (Best)" },
+  { value: "gradient_boosting", label: "Gradient Boosting (Best)" },
+  { value: "sarimax", label: "SARIMAX" },
   { value: "random_forest", label: "Random Forest" },
 ] as const;
 
@@ -49,19 +49,19 @@ export function ReplenishmentPanel({
 }: ReplenishmentPanelProps) {
   const rows = recommendations
     ? (showAll ? recommendations.recommendations : recommendations.recommendations.slice(0, 5)).map((r) => {
-        const avgDaily = r.forecast_demand_7d / 7;
-        const daysCover = avgDaily > 0 ? Math.round((r.current_eligible_stock / avgDaily) * 10) / 10 : 7;
-        return {
-          blood_group:      r.blood_group,
-          component:        r.blood_component,
-          predicted_demand: r.forecast_demand_7d,
-          usable_supply:    r.current_eligible_stock,
-          expiring_7d:      r.expected_losses,
-          safety_stock:     r.safety_stock,
-          days_cover:       daysCover,
-          recommended:      r.recommended_units,
-        };
-      })
+      const avgDaily = r.forecast_demand_7d / 7;
+      const daysCover = avgDaily > 0 ? Math.round((r.current_eligible_stock / avgDaily) * 10) / 10 : 7;
+      return {
+        blood_group: r.blood_group,
+        component: r.blood_component,
+        predicted_demand: r.forecast_demand_7d,
+        usable_supply: r.current_eligible_stock,
+        expiring_7d: r.expected_losses,
+        safety_stock: r.safety_stock,
+        days_cover: daysCover,
+        recommended: r.recommended_units,
+      };
+    })
     : [];
 
   const allRecs = recommendations?.recommendations ?? [];
@@ -71,14 +71,14 @@ export function ReplenishmentPanel({
 
   const coverageChartData = showAll
     ? [...allRecs]
-        .sort((a, b) => b.recommended_units - a.recommended_units)
-        .slice(0, 10)
-        .map((r) => ({
-          name: `${r.blood_group} ${r.blood_component.replace("Red blood cells", "RBC").replace("Whole blood", "WB").replace("Platelets", "PLT").replace("Plasma", "PLS")}`,
-          Usable: r.current_eligible_stock,
-          Demand7d: Math.round(r.forecast_demand_7d),
-          Order: r.recommended_units,
-        }))
+      .sort((a, b) => b.recommended_units - a.recommended_units)
+      .slice(0, 10)
+      .map((r) => ({
+        name: `${r.blood_group} ${r.blood_component.replace("Red blood cells", "RBC").replace("Whole blood", "WB").replace("Platelets", "PLT").replace("Plasma", "PLS")}`,
+        Usable: r.current_eligible_stock,
+        Demand7d: Math.round(r.forecast_demand_7d),
+        Order: r.recommended_units,
+      }))
     : [];
 
   return (

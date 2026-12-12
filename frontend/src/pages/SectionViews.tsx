@@ -166,10 +166,11 @@ export function ForecastView({
               <thead>
                 <tr>
                   <th>Model</th>
+                  <th>Dataset</th>
                   <th>Artifact Bundle</th>
                   <th>Cutoff</th>
-                  <th style={{ textAlign: "right" }} title="Mean Absolute Error on V3 validation split (lower is better)">MAE</th>
-                  <th style={{ textAlign: "right" }} title="Root Mean Squared Error on V3 validation split (lower is better)">RMSE</th>
+                  <th style={{ textAlign: "right" }} title="Mean Absolute Error on validation split (lower is better)">MAE</th>
+                  <th style={{ textAlign: "right" }} title="Root Mean Squared Error on validation split (lower is better)">RMSE</th>
                   <th style={{ textAlign: "right" }} title="Weighted Absolute Percentage Error (lower is better)">WAPE</th>
                   <th style={{ textAlign: "right" }} title="Coefficient of determination R-squared (higher is better)">R²</th>
                   <th style={{ textAlign: "right" }} title="Sum of predicted demand over days +1 to +7">7d Forecast</th>
@@ -184,6 +185,7 @@ export function ForecastView({
                         <span className="db-badge db-badge-suf" style={{ marginLeft: 6 }}>Selected</span>
                       )}
                     </td>
+                    <td><span className="db-badge db-badge-normal">{m.dataset}</span></td>
                     <td style={{ fontFamily: "monospace", fontSize: 11 }}>{m.artifact_file}</td>
                     <td>{m.cutoff}</td>
                     <td style={{ textAlign: "right" }}>{m.mae !== null ? m.mae.toFixed(3) : "—"}</td>
@@ -929,8 +931,8 @@ export function SimulationView({
 
             <span className="db-select-label">AI Model</span>
             <select className="db-select" value={selectedModel} onChange={(e) => onModelChange(e.target.value)} aria-label="Simulation AI model">
-              <option value="gradient_boosting">Gradient Boosting</option>
-              <option value="sarimax">SARIMAX (Best)</option>
+              <option value="gradient_boosting">Gradient Boosting (Best)</option>
+              <option value="sarimax">SARIMAX</option>
               <option value="random_forest">Random Forest</option>
             </select>
 
@@ -1394,8 +1396,8 @@ export function SettingsView() {
                     aria-label="Automation model"
                     title="Model used by automated forecast sweeps"
                   >
-                    <option value="gradient_boosting">Gradient Boosting</option>
-                    <option value="sarimax">SARIMAX (Best)</option>
+                    <option value="gradient_boosting">Gradient Boosting (Best)</option>
+                    <option value="sarimax">SARIMAX</option>
                     <option value="random_forest">Random Forest</option>
                   </select>
                 </div>

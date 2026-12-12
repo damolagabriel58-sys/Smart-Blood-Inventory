@@ -24,6 +24,7 @@ frontend/.vite/
 # Large data & trained model binaries
 data/raw/*.csv
 data/raw/*.zip
+data/raw/v3_backup/
 data/processed/
 ml/artifacts/*.joblib
 ml/artifacts/*.pkl
