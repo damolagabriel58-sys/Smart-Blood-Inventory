@@ -151,7 +151,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-05,AB-,Red blood cells,0,0,0,0
 2024-01-05,AB-,Platelets,0,0,0,0
 2024-01-05,AB-,Plasma,0,0,0,0
-2024-01-05,O+,Whole blood,5,5,0,0
+2024-01-05,O+,Whole blood,6,6,0,0
 2024-01-05,O+,Red blood cells,4,4,0,0
 2024-01-05,O+,Platelets,2,2,0,0
 2024-01-05,O+,Plasma,4,4,0,0
@@ -235,7 +235,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-08,B+,Red blood cells,6,6,0,0
 2024-01-08,B+,Platelets,1,1,0,0
 2024-01-08,B+,Plasma,1,1,0,0
-2024-01-08,B-,Whole blood,2,1,1,1
+2024-01-08,B-,Whole blood,3,2,1,1
 2024-01-08,B-,Red blood cells,0,0,0,0
 2024-01-08,B-,Platelets,1,1,0,0
 2024-01-08,B-,Plasma,1,1,0,0
@@ -415,7 +415,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-13,O-,Red blood cells,1,1,0,0
 2024-01-13,O-,Platelets,0,0,0,0
 2024-01-13,O-,Plasma,0,0,0,0
-2024-01-14,A+,Whole blood,5,4,1,1
+2024-01-14,A+,Whole blood,6,5,1,1
 2024-01-14,A+,Red blood cells,1,1,0,0
 2024-01-14,A+,Platelets,0,0,0,0
 2024-01-14,A+,Plasma,0,0,0,0
@@ -439,7 +439,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-14,AB-,Red blood cells,0,0,0,0
 2024-01-14,AB-,Platelets,0,0,0,0
 2024-01-14,AB-,Plasma,0,0,0,0
-2024-01-14,O+,Whole blood,1,1,0,0
+2024-01-14,O+,Whole blood,2,2,0,0
 2024-01-14,O+,Red blood cells,6,6,0,0
 2024-01-14,O+,Platelets,1,1,0,0
 2024-01-14,O+,Plasma,0,0,0,0
@@ -503,7 +503,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-16,AB-,Red blood cells,0,0,0,0
 2024-01-16,AB-,Platelets,0,0,0,0
 2024-01-16,AB-,Plasma,0,0,0,0
-2024-01-16,O+,Whole blood,7,7,0,0
+2024-01-16,O+,Whole blood,8,8,0,0
 2024-01-16,O+,Red blood cells,11,11,0,0
 2024-01-16,O+,Platelets,4,4,0,0
 2024-01-16,O+,Plasma,1,1,0,0
@@ -703,7 +703,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-22,O-,Red blood cells,2,2,0,0
 2024-01-22,O-,Platelets,1,1,0,0
 2024-01-22,O-,Plasma,0,0,0,0
-2024-01-23,A+,Whole blood,4,4,0,0
+2024-01-23,A+,Whole blood,5,5,0,0
 2024-01-23,A+,Red blood cells,4,4,0,0
 2024-01-23,A+,Platelets,1,1,0,0
 2024-01-23,A+,Plasma,3,3,0,0
@@ -727,8 +727,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-23,AB-,Red blood cells,1,1,0,0
 2024-01-23,AB-,Platelets,0,0,0,0
 2024-01-23,AB-,Plasma,0,0,0,0
-2024-01-23,O+,Whole blood,5,5,0,0
-2024-01-23,O+,Red blood cells,4,4,0,0
+2024-01-23,O+,Whole blood,6,6,0,0
+2024-01-23,O+,Red blood cells,5,5,0,0
 2024-01-23,O+,Platelets,7,7,0,0
 2024-01-23,O+,Plasma,2,2,0,0
 2024-01-23,O-,Whole blood,0,0,0,0
@@ -780,7 +780,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-25,B+,Platelets,2,2,0,0
 2024-01-25,B+,Plasma,1,1,0,0
 2024-01-25,B-,Whole blood,1,1,0,0
-2024-01-25,B-,Red blood cells,1,1,0,0
+2024-01-25,B-,Red blood cells,2,2,0,0
 2024-01-25,B-,Platelets,1,0,1,1
 2024-01-25,B-,Plasma,0,0,0,0
 2024-01-25,AB+,Whole blood,1,1,0,0
@@ -863,8 +863,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-27,O-,Red blood cells,2,2,0,0
 2024-01-27,O-,Platelets,0,0,0,0
 2024-01-27,O-,Plasma,0,0,0,0
-2024-01-28,A+,Whole blood,0,0,0,0
-2024-01-28,A+,Red blood cells,4,4,0,0
+2024-01-28,A+,Whole blood,1,1,0,0
+2024-01-28,A+,Red blood cells,5,5,0,0
 2024-01-28,A+,Platelets,0,0,0,0
 2024-01-28,A+,Plasma,1,1,0,0
 2024-01-28,A-,Whole blood,0,0,0,0
@@ -919,7 +919,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-29,AB-,Red blood cells,0,0,0,0
 2024-01-29,AB-,Platelets,1,1,0,0
 2024-01-29,AB-,Plasma,0,0,0,0
-2024-01-29,O+,Whole blood,13,13,0,0
+2024-01-29,O+,Whole blood,14,14,0,0
 2024-01-29,O+,Red blood cells,13,13,0,0
 2024-01-29,O+,Platelets,4,4,0,0
 2024-01-29,O+,Plasma,2,2,0,0
@@ -952,7 +952,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-01-30,AB-,Platelets,0,0,0,0
 2024-01-30,AB-,Plasma,0,0,0,0
 2024-01-30,O+,Whole blood,13,11,2,1
-2024-01-30,O+,Red blood cells,9,9,0,0
+2024-01-30,O+,Red blood cells,10,10,0,0
 2024-01-30,O+,Platelets,8,6,2,1
 2024-01-30,O+,Plasma,2,2,0,0
 2024-01-30,O-,Whole blood,0,0,0,0
@@ -1016,7 +1016,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-01,AB-,Platelets,1,1,0,0
 2024-02-01,AB-,Plasma,0,0,0,0
 2024-02-01,O+,Whole blood,3,3,0,0
-2024-02-01,O+,Red blood cells,19,19,0,0
+2024-02-01,O+,Red blood cells,20,20,0,0
 2024-02-01,O+,Platelets,0,0,0,0
 2024-02-01,O+,Plasma,2,2,0,0
 2024-02-01,O-,Whole blood,1,1,0,0
@@ -1080,7 +1080,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-03,AB-,Platelets,0,0,0,0
 2024-02-03,AB-,Plasma,0,0,0,0
 2024-02-03,O+,Whole blood,2,2,0,0
-2024-02-03,O+,Red blood cells,4,4,0,0
+2024-02-03,O+,Red blood cells,5,5,0,0
 2024-02-03,O+,Platelets,3,3,0,0
 2024-02-03,O+,Plasma,0,0,0,0
 2024-02-03,O-,Whole blood,1,1,0,0
@@ -1156,7 +1156,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-06,A+,Platelets,2,2,0,0
 2024-02-06,A+,Plasma,1,1,0,0
 2024-02-06,A-,Whole blood,1,1,0,0
-2024-02-06,A-,Red blood cells,0,0,0,0
+2024-02-06,A-,Red blood cells,1,1,0,0
 2024-02-06,A-,Platelets,2,2,0,0
 2024-02-06,A-,Plasma,1,1,0,0
 2024-02-06,B+,Whole blood,2,2,0,0
@@ -1175,7 +1175,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-06,AB-,Red blood cells,4,2,2,1
 2024-02-06,AB-,Platelets,0,0,0,0
 2024-02-06,AB-,Plasma,0,0,0,0
-2024-02-06,O+,Whole blood,4,4,0,0
+2024-02-06,O+,Whole blood,5,5,0,0
 2024-02-06,O+,Red blood cells,14,14,0,0
 2024-02-06,O+,Platelets,5,5,0,0
 2024-02-06,O+,Plasma,4,4,0,0
@@ -1271,7 +1271,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-09,AB-,Red blood cells,0,0,0,0
 2024-02-09,AB-,Platelets,0,0,0,0
 2024-02-09,AB-,Plasma,0,0,0,0
-2024-02-09,O+,Whole blood,1,1,0,0
+2024-02-09,O+,Whole blood,2,2,0,0
 2024-02-09,O+,Red blood cells,6,6,0,0
 2024-02-09,O+,Platelets,2,2,0,0
 2024-02-09,O+,Plasma,2,2,0,0
@@ -1304,7 +1304,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-10,AB-,Platelets,0,0,0,0
 2024-02-10,AB-,Plasma,0,0,0,0
 2024-02-10,O+,Whole blood,6,6,0,0
-2024-02-10,O+,Red blood cells,16,16,0,0
+2024-02-10,O+,Red blood cells,17,17,0,0
 2024-02-10,O+,Platelets,3,3,0,0
 2024-02-10,O+,Plasma,2,2,0,0
 2024-02-10,O-,Whole blood,0,0,0,0
@@ -1439,7 +1439,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-14,O-,Red blood cells,0,0,0,0
 2024-02-14,O-,Platelets,0,0,0,0
 2024-02-14,O-,Plasma,0,0,0,0
-2024-02-15,A+,Whole blood,1,1,0,0
+2024-02-15,A+,Whole blood,2,2,0,0
 2024-02-15,A+,Red blood cells,1,1,0,0
 2024-02-15,A+,Platelets,1,1,0,0
 2024-02-15,A+,Plasma,1,1,0,0
@@ -1499,12 +1499,12 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-16,O+,Red blood cells,3,3,0,0
 2024-02-16,O+,Platelets,3,3,0,0
 2024-02-16,O+,Plasma,0,0,0,0
-2024-02-16,O-,Whole blood,2,2,0,0
+2024-02-16,O-,Whole blood,3,3,0,0
 2024-02-16,O-,Red blood cells,1,1,0,0
 2024-02-16,O-,Platelets,0,0,0,0
 2024-02-16,O-,Plasma,0,0,0,0
 2024-02-17,A+,Whole blood,1,1,0,0
-2024-02-17,A+,Red blood cells,3,3,0,0
+2024-02-17,A+,Red blood cells,4,4,0,0
 2024-02-17,A+,Platelets,2,2,0,0
 2024-02-17,A+,Plasma,0,0,0,0
 2024-02-17,A-,Whole blood,0,0,0,0
@@ -1559,7 +1559,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-18,AB-,Red blood cells,0,0,0,0
 2024-02-18,AB-,Platelets,0,0,0,0
 2024-02-18,AB-,Plasma,0,0,0,0
-2024-02-18,O+,Whole blood,3,3,0,0
+2024-02-18,O+,Whole blood,4,4,0,0
 2024-02-18,O+,Red blood cells,5,5,0,0
 2024-02-18,O+,Platelets,1,1,0,0
 2024-02-18,O+,Plasma,0,0,0,0
@@ -1719,7 +1719,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-23,AB-,Red blood cells,0,0,0,0
 2024-02-23,AB-,Platelets,0,0,0,0
 2024-02-23,AB-,Plasma,0,0,0,0
-2024-02-23,O+,Whole blood,2,2,0,0
+2024-02-23,O+,Whole blood,3,3,0,0
 2024-02-23,O+,Red blood cells,2,2,0,0
 2024-02-23,O+,Platelets,5,5,0,0
 2024-02-23,O+,Plasma,1,1,0,0
@@ -1815,7 +1815,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-02-26,AB-,Red blood cells,1,1,0,0
 2024-02-26,AB-,Platelets,0,0,0,0
 2024-02-26,AB-,Plasma,0,0,0,0
-2024-02-26,O+,Whole blood,4,4,0,0
+2024-02-26,O+,Whole blood,5,5,0,0
 2024-02-26,O+,Red blood cells,11,11,0,0
 2024-02-26,O+,Platelets,4,4,0,0
 2024-02-26,O+,Plasma,1,1,0,0
@@ -2167,7 +2167,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-08,AB-,Red blood cells,1,1,0,0
 2024-03-08,AB-,Platelets,0,0,0,0
 2024-03-08,AB-,Plasma,0,0,0,0
-2024-03-08,O+,Whole blood,5,5,0,0
+2024-03-08,O+,Whole blood,6,6,0,0
 2024-03-08,O+,Red blood cells,15,15,0,0
 2024-03-08,O+,Platelets,2,2,0,0
 2024-03-08,O+,Plasma,1,1,0,0
@@ -2199,7 +2199,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-09,AB-,Red blood cells,0,0,0,0
 2024-03-09,AB-,Platelets,1,1,0,0
 2024-03-09,AB-,Plasma,0,0,0,0
-2024-03-09,O+,Whole blood,1,1,0,0
+2024-03-09,O+,Whole blood,2,2,0,0
 2024-03-09,O+,Red blood cells,3,3,0,0
 2024-03-09,O+,Platelets,2,2,0,0
 2024-03-09,O+,Plasma,2,2,0,0
@@ -2231,7 +2231,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-10,AB-,Red blood cells,0,0,0,0
 2024-03-10,AB-,Platelets,0,0,0,0
 2024-03-10,AB-,Plasma,0,0,0,0
-2024-03-10,O+,Whole blood,0,0,0,0
+2024-03-10,O+,Whole blood,1,1,0,0
 2024-03-10,O+,Red blood cells,6,6,0,0
 2024-03-10,O+,Platelets,1,1,0,0
 2024-03-10,O+,Plasma,2,2,0,0
@@ -2264,7 +2264,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-11,AB-,Platelets,0,0,0,0
 2024-03-11,AB-,Plasma,0,0,0,0
 2024-03-11,O+,Whole blood,4,4,0,0
-2024-03-11,O+,Red blood cells,9,9,0,0
+2024-03-11,O+,Red blood cells,10,10,0,0
 2024-03-11,O+,Platelets,3,3,0,0
 2024-03-11,O+,Plasma,4,4,0,0
 2024-03-11,O-,Whole blood,0,0,0,0
@@ -2295,7 +2295,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-12,AB-,Red blood cells,0,0,0,0
 2024-03-12,AB-,Platelets,0,0,0,0
 2024-03-12,AB-,Plasma,0,0,0,0
-2024-03-12,O+,Whole blood,5,5,0,0
+2024-03-12,O+,Whole blood,6,6,0,0
 2024-03-12,O+,Red blood cells,8,8,0,0
 2024-03-12,O+,Platelets,3,3,0,0
 2024-03-12,O+,Plasma,4,4,0,0
@@ -2316,7 +2316,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-13,B+,Platelets,2,2,0,0
 2024-03-13,B+,Plasma,2,2,0,0
 2024-03-13,B-,Whole blood,2,2,0,0
-2024-03-13,B-,Red blood cells,1,1,0,0
+2024-03-13,B-,Red blood cells,2,2,0,0
 2024-03-13,B-,Platelets,0,0,0,0
 2024-03-13,B-,Plasma,0,0,0,0
 2024-03-13,AB+,Whole blood,1,1,0,0
@@ -2328,7 +2328,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-13,AB-,Platelets,0,0,0,0
 2024-03-13,AB-,Plasma,0,0,0,0
 2024-03-13,O+,Whole blood,6,6,0,0
-2024-03-13,O+,Red blood cells,6,6,0,0
+2024-03-13,O+,Red blood cells,7,7,0,0
 2024-03-13,O+,Platelets,5,5,0,0
 2024-03-13,O+,Plasma,1,1,0,0
 2024-03-13,O-,Whole blood,2,2,0,0
@@ -2359,7 +2359,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-14,AB-,Red blood cells,0,0,0,0
 2024-03-14,AB-,Platelets,0,0,0,0
 2024-03-14,AB-,Plasma,0,0,0,0
-2024-03-14,O+,Whole blood,7,7,0,0
+2024-03-14,O+,Whole blood,8,8,0,0
 2024-03-14,O+,Red blood cells,4,4,0,0
 2024-03-14,O+,Platelets,5,3,2,1
 2024-03-14,O+,Plasma,4,4,0,0
@@ -2435,7 +2435,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-17,A+,Red blood cells,8,8,0,0
 2024-03-17,A+,Platelets,0,0,0,0
 2024-03-17,A+,Plasma,0,0,0,0
-2024-03-17,A-,Whole blood,0,0,0,0
+2024-03-17,A-,Whole blood,1,1,0,0
 2024-03-17,A-,Red blood cells,2,2,0,0
 2024-03-17,A-,Platelets,0,0,0,0
 2024-03-17,A-,Plasma,0,0,0,0
@@ -2459,7 +2459,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-17,O+,Red blood cells,6,6,0,0
 2024-03-17,O+,Platelets,2,1,1,1
 2024-03-17,O+,Plasma,6,6,0,0
-2024-03-17,O-,Whole blood,0,0,0,0
+2024-03-17,O-,Whole blood,1,1,0,0
 2024-03-17,O-,Red blood cells,2,2,0,0
 2024-03-17,O-,Platelets,0,0,0,0
 2024-03-17,O-,Plasma,0,0,0,0
@@ -2711,7 +2711,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-25,AB-,Red blood cells,0,0,0,0
 2024-03-25,AB-,Platelets,0,0,0,0
 2024-03-25,AB-,Plasma,0,0,0,0
-2024-03-25,O+,Whole blood,3,3,0,0
+2024-03-25,O+,Whole blood,4,4,0,0
 2024-03-25,O+,Red blood cells,15,15,0,0
 2024-03-25,O+,Platelets,12,8,4,1
 2024-03-25,O+,Plasma,3,3,0,0
@@ -2839,9 +2839,9 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-29,AB-,Red blood cells,0,0,0,0
 2024-03-29,AB-,Platelets,0,0,0,0
 2024-03-29,AB-,Plasma,0,0,0,0
-2024-03-29,O+,Whole blood,3,3,0,0
+2024-03-29,O+,Whole blood,4,4,0,0
 2024-03-29,O+,Red blood cells,7,7,0,0
-2024-03-29,O+,Platelets,3,3,0,0
+2024-03-29,O+,Platelets,4,4,0,0
 2024-03-29,O+,Plasma,0,0,0,0
 2024-03-29,O-,Whole blood,1,1,0,0
 2024-03-29,O-,Red blood cells,4,4,0,0
@@ -2884,7 +2884,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-03-31,A+,Platelets,0,0,0,0
 2024-03-31,A+,Plasma,0,0,0,0
 2024-03-31,A-,Whole blood,1,1,0,0
-2024-03-31,A-,Red blood cells,0,0,0,0
+2024-03-31,A-,Red blood cells,1,1,0,0
 2024-03-31,A-,Platelets,0,0,0,0
 2024-03-31,A-,Plasma,1,1,0,0
 2024-03-31,B+,Whole blood,2,2,0,0
@@ -2920,7 +2920,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-01,A-,Platelets,0,0,0,0
 2024-04-01,A-,Plasma,0,0,0,0
 2024-04-01,B+,Whole blood,3,3,0,0
-2024-04-01,B+,Red blood cells,10,10,0,0
+2024-04-01,B+,Red blood cells,11,11,0,0
 2024-04-01,B+,Platelets,2,2,0,0
 2024-04-01,B+,Plasma,2,2,0,0
 2024-04-01,B-,Whole blood,0,0,0,0
@@ -2937,7 +2937,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-01,AB-,Plasma,0,0,0,0
 2024-04-01,O+,Whole blood,4,4,0,0
 2024-04-01,O+,Red blood cells,10,10,0,0
-2024-04-01,O+,Platelets,2,2,0,0
+2024-04-01,O+,Platelets,3,3,0,0
 2024-04-01,O+,Plasma,2,2,0,0
 2024-04-01,O-,Whole blood,0,0,0,0
 2024-04-01,O-,Red blood cells,0,0,0,0
@@ -2968,14 +2968,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-02,AB-,Platelets,0,0,0,0
 2024-04-02,AB-,Plasma,0,0,0,0
 2024-04-02,O+,Whole blood,9,9,0,0
-2024-04-02,O+,Red blood cells,4,4,0,0
+2024-04-02,O+,Red blood cells,5,5,0,0
 2024-04-02,O+,Platelets,3,3,0,0
 2024-04-02,O+,Plasma,0,0,0,0
 2024-04-02,O-,Whole blood,0,0,0,0
 2024-04-02,O-,Red blood cells,0,0,0,0
 2024-04-02,O-,Platelets,0,0,0,0
 2024-04-02,O-,Plasma,0,0,0,0
-2024-04-03,A+,Whole blood,2,2,0,0
+2024-04-03,A+,Whole blood,3,3,0,0
 2024-04-03,A+,Red blood cells,4,4,0,0
 2024-04-03,A+,Platelets,3,3,0,0
 2024-04-03,A+,Plasma,2,2,0,0
@@ -2983,12 +2983,12 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-03,A-,Red blood cells,3,3,0,0
 2024-04-03,A-,Platelets,0,0,0,0
 2024-04-03,A-,Plasma,0,0,0,0
-2024-04-03,B+,Whole blood,6,6,0,0
+2024-04-03,B+,Whole blood,7,7,0,0
 2024-04-03,B+,Red blood cells,1,1,0,0
 2024-04-03,B+,Platelets,1,1,0,0
 2024-04-03,B+,Plasma,0,0,0,0
 2024-04-03,B-,Whole blood,0,0,0,0
-2024-04-03,B-,Red blood cells,0,0,0,0
+2024-04-03,B-,Red blood cells,1,1,0,0
 2024-04-03,B-,Platelets,0,0,0,0
 2024-04-03,B-,Plasma,1,1,0,0
 2024-04-03,AB+,Whole blood,2,2,0,0
@@ -3013,7 +3013,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-04,A+,Plasma,0,0,0,0
 2024-04-04,A-,Whole blood,1,1,0,0
 2024-04-04,A-,Red blood cells,1,1,0,0
-2024-04-04,A-,Platelets,3,0,3,1
+2024-04-04,A-,Platelets,4,1,3,1
 2024-04-04,A-,Plasma,0,0,0,0
 2024-04-04,B+,Whole blood,1,1,0,0
 2024-04-04,B+,Red blood cells,3,3,0,0
@@ -3050,7 +3050,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-05,B+,Whole blood,4,4,0,0
 2024-04-05,B+,Red blood cells,5,5,0,0
 2024-04-05,B+,Platelets,0,0,0,0
-2024-04-05,B+,Plasma,0,0,0,0
+2024-04-05,B+,Plasma,1,1,0,0
 2024-04-05,B-,Whole blood,0,0,0,0
 2024-04-05,B-,Red blood cells,0,0,0,0
 2024-04-05,B-,Platelets,1,1,0,0
@@ -3235,10 +3235,10 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-11,A+,Red blood cells,5,5,0,0
 2024-04-11,A+,Platelets,5,4,1,1
 2024-04-11,A+,Plasma,2,2,0,0
-2024-04-11,A-,Whole blood,0,0,0,0
+2024-04-11,A-,Whole blood,1,1,0,0
 2024-04-11,A-,Red blood cells,1,1,0,0
 2024-04-11,A-,Platelets,0,0,0,0
-2024-04-11,A-,Plasma,0,0,0,0
+2024-04-11,A-,Plasma,1,1,0,0
 2024-04-11,B+,Whole blood,6,6,0,0
 2024-04-11,B+,Red blood cells,6,6,0,0
 2024-04-11,B+,Platelets,1,1,0,0
@@ -3255,7 +3255,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-11,AB-,Red blood cells,0,0,0,0
 2024-04-11,AB-,Platelets,1,1,0,0
 2024-04-11,AB-,Plasma,0,0,0,0
-2024-04-11,O+,Whole blood,7,7,0,0
+2024-04-11,O+,Whole blood,8,8,0,0
 2024-04-11,O+,Red blood cells,16,16,0,0
 2024-04-11,O+,Platelets,0,0,0,0
 2024-04-11,O+,Plasma,0,0,0,0
@@ -3271,7 +3271,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-12,A-,Red blood cells,0,0,0,0
 2024-04-12,A-,Platelets,2,2,0,0
 2024-04-12,A-,Plasma,0,0,0,0
-2024-04-12,B+,Whole blood,3,3,0,0
+2024-04-12,B+,Whole blood,4,4,0,0
 2024-04-12,B+,Red blood cells,22,19,3,1
 2024-04-12,B+,Platelets,6,6,0,0
 2024-04-12,B+,Plasma,4,2,2,1
@@ -3288,7 +3288,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-12,AB-,Platelets,0,0,0,0
 2024-04-12,AB-,Plasma,0,0,0,0
 2024-04-12,O+,Whole blood,9,9,0,0
-2024-04-12,O+,Red blood cells,21,21,0,0
+2024-04-12,O+,Red blood cells,22,22,0,0
 2024-04-12,O+,Platelets,8,8,0,0
 2024-04-12,O+,Plasma,7,7,0,0
 2024-04-12,O-,Whole blood,1,1,0,0
@@ -3340,7 +3340,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-14,B+,Platelets,1,1,0,0
 2024-04-14,B+,Plasma,2,2,0,0
 2024-04-14,B-,Whole blood,0,0,0,0
-2024-04-14,B-,Red blood cells,0,0,0,0
+2024-04-14,B-,Red blood cells,1,1,0,0
 2024-04-14,B-,Platelets,0,0,0,0
 2024-04-14,B-,Plasma,0,0,0,0
 2024-04-14,AB+,Whole blood,1,1,0,0
@@ -3607,7 +3607,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-22,AB-,Red blood cells,2,2,0,0
 2024-04-22,AB-,Platelets,0,0,0,0
 2024-04-22,AB-,Plasma,0,0,0,0
-2024-04-22,O+,Whole blood,3,3,0,0
+2024-04-22,O+,Whole blood,4,4,0,0
 2024-04-22,O+,Red blood cells,11,11,0,0
 2024-04-22,O+,Platelets,0,0,0,0
 2024-04-22,O+,Plasma,0,0,0,0
@@ -3640,7 +3640,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-23,AB-,Platelets,1,1,0,0
 2024-04-23,AB-,Plasma,0,0,0,0
 2024-04-23,O+,Whole blood,5,5,0,0
-2024-04-23,O+,Red blood cells,5,5,0,0
+2024-04-23,O+,Red blood cells,6,6,0,0
 2024-04-23,O+,Platelets,1,1,0,0
 2024-04-23,O+,Plasma,2,2,0,0
 2024-04-23,O-,Whole blood,1,1,0,0
@@ -3659,7 +3659,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-24,B+,Red blood cells,4,4,0,0
 2024-04-24,B+,Platelets,3,3,0,0
 2024-04-24,B+,Plasma,4,4,0,0
-2024-04-24,B-,Whole blood,1,1,0,0
+2024-04-24,B-,Whole blood,2,2,0,0
 2024-04-24,B-,Red blood cells,0,0,0,0
 2024-04-24,B-,Platelets,1,1,0,0
 2024-04-24,B-,Plasma,1,1,0,0
@@ -3671,7 +3671,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-24,AB-,Red blood cells,1,1,0,0
 2024-04-24,AB-,Platelets,0,0,0,0
 2024-04-24,AB-,Plasma,0,0,0,0
-2024-04-24,O+,Whole blood,6,6,0,0
+2024-04-24,O+,Whole blood,7,7,0,0
 2024-04-24,O+,Red blood cells,6,6,0,0
 2024-04-24,O+,Platelets,4,4,0,0
 2024-04-24,O+,Plasma,3,3,0,0
@@ -3808,7 +3808,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-28,O-,Platelets,0,0,0,0
 2024-04-28,O-,Plasma,0,0,0,0
 2024-04-29,A+,Whole blood,0,0,0,0
-2024-04-29,A+,Red blood cells,3,3,0,0
+2024-04-29,A+,Red blood cells,4,4,0,0
 2024-04-29,A+,Platelets,2,2,0,0
 2024-04-29,A+,Plasma,0,0,0,0
 2024-04-29,A-,Whole blood,1,1,0,0
@@ -3864,7 +3864,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-04-30,AB-,Platelets,0,0,0,0
 2024-04-30,AB-,Plasma,0,0,0,0
 2024-04-30,O+,Whole blood,10,10,0,0
-2024-04-30,O+,Red blood cells,9,9,0,0
+2024-04-30,O+,Red blood cells,10,10,0,0
 2024-04-30,O+,Platelets,4,4,0,0
 2024-04-30,O+,Plasma,4,4,0,0
 2024-04-30,O-,Whole blood,0,0,0,0
@@ -3962,7 +3962,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-03,O+,Whole blood,3,3,0,0
 2024-05-03,O+,Red blood cells,8,8,0,0
 2024-05-03,O+,Platelets,2,2,0,0
-2024-05-03,O+,Plasma,0,0,0,0
+2024-05-03,O+,Plasma,1,1,0,0
 2024-05-03,O-,Whole blood,0,0,0,0
 2024-05-03,O-,Red blood cells,3,3,0,0
 2024-05-03,O-,Platelets,0,0,0,0
@@ -4032,7 +4032,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-05,O-,Platelets,1,1,0,0
 2024-05-05,O-,Plasma,0,0,0,0
 2024-05-06,A+,Whole blood,3,3,0,0
-2024-05-06,A+,Red blood cells,6,6,0,0
+2024-05-06,A+,Red blood cells,7,7,0,0
 2024-05-06,A+,Platelets,4,4,0,0
 2024-05-06,A+,Plasma,1,1,0,0
 2024-05-06,A-,Whole blood,0,0,0,0
@@ -4151,7 +4151,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-09,AB-,Red blood cells,0,0,0,0
 2024-05-09,AB-,Platelets,0,0,0,0
 2024-05-09,AB-,Plasma,0,0,0,0
-2024-05-09,O+,Whole blood,10,10,0,0
+2024-05-09,O+,Whole blood,11,11,0,0
 2024-05-09,O+,Red blood cells,22,22,0,0
 2024-05-09,O+,Platelets,3,3,0,0
 2024-05-09,O+,Plasma,4,4,0,0
@@ -4343,7 +4343,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-15,AB-,Red blood cells,0,0,0,0
 2024-05-15,AB-,Platelets,0,0,0,0
 2024-05-15,AB-,Plasma,1,1,0,0
-2024-05-15,O+,Whole blood,5,5,0,0
+2024-05-15,O+,Whole blood,6,6,0,0
 2024-05-15,O+,Red blood cells,8,8,0,0
 2024-05-15,O+,Platelets,1,1,0,0
 2024-05-15,O+,Plasma,3,3,0,0
@@ -4375,8 +4375,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-16,AB-,Red blood cells,1,1,0,0
 2024-05-16,AB-,Platelets,0,0,0,0
 2024-05-16,AB-,Plasma,1,1,0,0
-2024-05-16,O+,Whole blood,2,2,0,0
-2024-05-16,O+,Red blood cells,5,5,0,0
+2024-05-16,O+,Whole blood,3,3,0,0
+2024-05-16,O+,Red blood cells,6,6,0,0
 2024-05-16,O+,Platelets,2,2,0,0
 2024-05-16,O+,Plasma,4,4,0,0
 2024-05-16,O-,Whole blood,2,2,0,0
@@ -4414,7 +4414,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-17,O-,Whole blood,2,1,1,1
 2024-05-17,O-,Red blood cells,0,0,0,0
 2024-05-17,O-,Platelets,0,0,0,0
-2024-05-17,O-,Plasma,0,0,0,0
+2024-05-17,O-,Plasma,1,1,0,0
 2024-05-18,A+,Whole blood,4,4,0,0
 2024-05-18,A+,Red blood cells,1,1,0,0
 2024-05-18,A+,Platelets,0,0,0,0
@@ -4440,7 +4440,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-18,AB-,Platelets,0,0,0,0
 2024-05-18,AB-,Plasma,0,0,0,0
 2024-05-18,O+,Whole blood,4,4,0,0
-2024-05-18,O+,Red blood cells,3,3,0,0
+2024-05-18,O+,Red blood cells,4,4,0,0
 2024-05-18,O+,Platelets,2,2,0,0
 2024-05-18,O+,Plasma,0,0,0,0
 2024-05-18,O-,Whole blood,1,1,0,0
@@ -4570,7 +4570,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-22,O+,Whole blood,2,2,0,0
 2024-05-22,O+,Red blood cells,12,12,0,0
 2024-05-22,O+,Platelets,4,4,0,0
-2024-05-22,O+,Plasma,1,1,0,0
+2024-05-22,O+,Plasma,2,2,0,0
 2024-05-22,O-,Whole blood,1,1,0,0
 2024-05-22,O-,Red blood cells,1,1,0,0
 2024-05-22,O-,Platelets,0,0,0,0
@@ -4584,7 +4584,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-23,A-,Platelets,0,0,0,0
 2024-05-23,A-,Plasma,2,2,0,0
 2024-05-23,B+,Whole blood,4,4,0,0
-2024-05-23,B+,Red blood cells,11,11,0,0
+2024-05-23,B+,Red blood cells,12,12,0,0
 2024-05-23,B+,Platelets,5,5,0,0
 2024-05-23,B+,Plasma,0,0,0,0
 2024-05-23,B-,Whole blood,0,0,0,0
@@ -4600,7 +4600,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-23,AB-,Platelets,0,0,0,0
 2024-05-23,AB-,Plasma,0,0,0,0
 2024-05-23,O+,Whole blood,4,4,0,0
-2024-05-23,O+,Red blood cells,5,5,0,0
+2024-05-23,O+,Red blood cells,6,6,0,0
 2024-05-23,O+,Platelets,1,1,0,0
 2024-05-23,O+,Plasma,1,1,0,0
 2024-05-23,O-,Whole blood,1,1,0,0
@@ -4696,7 +4696,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-26,AB-,Platelets,0,0,0,0
 2024-05-26,AB-,Plasma,0,0,0,0
 2024-05-26,O+,Whole blood,2,2,0,0
-2024-05-26,O+,Red blood cells,9,9,0,0
+2024-05-26,O+,Red blood cells,10,10,0,0
 2024-05-26,O+,Platelets,3,3,0,0
 2024-05-26,O+,Plasma,3,3,0,0
 2024-05-26,O-,Whole blood,0,0,0,0
@@ -4791,7 +4791,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-05-29,AB-,Red blood cells,0,0,0,0
 2024-05-29,AB-,Platelets,0,0,0,0
 2024-05-29,AB-,Plasma,0,0,0,0
-2024-05-29,O+,Whole blood,8,8,0,0
+2024-05-29,O+,Whole blood,10,10,0,0
 2024-05-29,O+,Red blood cells,13,13,0,0
 2024-05-29,O+,Platelets,4,4,0,0
 2024-05-29,O+,Plasma,3,3,0,0
@@ -4920,7 +4920,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-06-02,AB-,Platelets,0,0,0,0
 2024-06-02,AB-,Plasma,0,0,0,0
 2024-06-02,O+,Whole blood,6,6,0,0
-2024-06-02,O+,Red blood cells,9,9,0,0
+2024-06-02,O+,Red blood cells,10,10,0,0
 2024-06-02,O+,Platelets,2,2,0,0
 2024-06-02,O+,Plasma,1,1,0,0
 2024-06-02,O-,Whole blood,0,0,0,0
@@ -4984,7 +4984,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-06-04,AB-,Platelets,0,0,0,0
 2024-06-04,AB-,Plasma,0,0,0,0
 2024-06-04,O+,Whole blood,5,5,0,0
-2024-06-04,O+,Red blood cells,29,29,0,0
+2024-06-04,O+,Red blood cells,30,30,0,0
 2024-06-04,O+,Platelets,10,10,0,0
 2024-06-04,O+,Plasma,1,1,0,0
 2024-06-04,O-,Whole blood,0,0,0,0
@@ -5112,7 +5112,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-06-08,AB-,Platelets,0,0,0,0
 2024-06-08,AB-,Plasma,0,0,0,0
 2024-06-08,O+,Whole blood,2,2,0,0
-2024-06-08,O+,Red blood cells,9,9,0,0
+2024-06-08,O+,Red blood cells,10,10,0,0
 2024-06-08,O+,Platelets,4,4,0,0
 2024-06-08,O+,Plasma,2,2,0,0
 2024-06-08,O-,Whole blood,0,0,0,0
@@ -5183,7 +5183,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-06-10,O-,Red blood cells,3,3,0,0
 2024-06-10,O-,Platelets,0,0,0,0
 2024-06-10,O-,Plasma,1,1,0,0
-2024-06-11,A+,Whole blood,1,1,0,0
+2024-06-11,A+,Whole blood,2,2,0,0
 2024-06-11,A+,Red blood cells,3,3,0,0
 2024-06-11,A+,Platelets,0,0,0,0
 2024-06-11,A+,Plasma,0,0,0,0
@@ -5242,7 +5242,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-06-12,O+,Whole blood,7,7,0,0
 2024-06-12,O+,Red blood cells,5,5,0,0
 2024-06-12,O+,Platelets,0,0,0,0
-2024-06-12,O+,Plasma,3,3,0,0
+2024-06-12,O+,Plasma,4,4,0,0
 2024-06-12,O-,Whole blood,0,0,0,0
 2024-06-12,O-,Red blood cells,1,1,0,0
 2024-06-12,O-,Platelets,0,0,0,0
@@ -5335,7 +5335,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-06-15,AB-,Red blood cells,0,0,0,0
 2024-06-15,AB-,Platelets,0,0,0,0
 2024-06-15,AB-,Plasma,0,0,0,0
-2024-06-15,O+,Whole blood,10,10,0,0
+2024-06-15,O+,Whole blood,11,11,0,0
 2024-06-15,O+,Red blood cells,14,14,0,0
 2024-06-15,O+,Platelets,4,4,0,0
 2024-06-15,O+,Plasma,2,2,0,0
@@ -5815,7 +5815,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-06-30,AB-,Red blood cells,0,0,0,0
 2024-06-30,AB-,Platelets,0,0,0,0
 2024-06-30,AB-,Plasma,0,0,0,0
-2024-06-30,O+,Whole blood,2,2,0,0
+2024-06-30,O+,Whole blood,3,3,0,0
 2024-06-30,O+,Red blood cells,4,4,0,0
 2024-06-30,O+,Platelets,0,0,0,0
 2024-06-30,O+,Plasma,2,2,0,0
@@ -5852,7 +5852,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-01,O+,Platelets,1,1,0,0
 2024-07-01,O+,Plasma,9,9,0,0
 2024-07-01,O-,Whole blood,2,2,0,0
-2024-07-01,O-,Red blood cells,1,1,0,0
+2024-07-01,O-,Red blood cells,2,2,0,0
 2024-07-01,O-,Platelets,0,0,0,0
 2024-07-01,O-,Plasma,1,1,0,0
 2024-07-02,A+,Whole blood,1,1,0,0
@@ -5928,7 +5928,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-04,A-,Platelets,0,0,0,0
 2024-07-04,A-,Plasma,0,0,0,0
 2024-07-04,B+,Whole blood,5,5,0,0
-2024-07-04,B+,Red blood cells,1,1,0,0
+2024-07-04,B+,Red blood cells,2,2,0,0
 2024-07-04,B+,Platelets,3,3,0,0
 2024-07-04,B+,Plasma,3,3,0,0
 2024-07-04,B-,Whole blood,0,0,0,0
@@ -6071,7 +6071,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-08,AB-,Red blood cells,0,0,0,0
 2024-07-08,AB-,Platelets,0,0,0,0
 2024-07-08,AB-,Plasma,0,0,0,0
-2024-07-08,O+,Whole blood,11,11,0,0
+2024-07-08,O+,Whole blood,12,12,0,0
 2024-07-08,O+,Red blood cells,26,26,0,0
 2024-07-08,O+,Platelets,8,8,0,0
 2024-07-08,O+,Plasma,3,3,0,0
@@ -6182,7 +6182,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-12,A-,Whole blood,1,1,0,0
 2024-07-12,A-,Red blood cells,1,1,0,0
 2024-07-12,A-,Platelets,0,0,0,0
-2024-07-12,A-,Plasma,0,0,0,0
+2024-07-12,A-,Plasma,1,1,0,0
 2024-07-12,B+,Whole blood,2,2,0,0
 2024-07-12,B+,Red blood cells,7,7,0,0
 2024-07-12,B+,Platelets,0,0,0,0
@@ -6231,7 +6231,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-13,AB-,Red blood cells,1,1,0,0
 2024-07-13,AB-,Platelets,0,0,0,0
 2024-07-13,AB-,Plasma,0,0,0,0
-2024-07-13,O+,Whole blood,4,4,0,0
+2024-07-13,O+,Whole blood,5,5,0,0
 2024-07-13,O+,Red blood cells,4,4,0,0
 2024-07-13,O+,Platelets,1,1,0,0
 2024-07-13,O+,Plasma,1,1,0,0
@@ -6250,7 +6250,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-14,B+,Whole blood,0,0,0,0
 2024-07-14,B+,Red blood cells,0,0,0,0
 2024-07-14,B+,Platelets,2,2,0,0
-2024-07-14,B+,Plasma,0,0,0,0
+2024-07-14,B+,Plasma,1,1,0,0
 2024-07-14,B-,Whole blood,0,0,0,0
 2024-07-14,B-,Red blood cells,0,0,0,0
 2024-07-14,B-,Platelets,0,0,0,0
@@ -6296,7 +6296,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-15,AB-,Platelets,0,0,0,0
 2024-07-15,AB-,Plasma,0,0,0,0
 2024-07-15,O+,Whole blood,6,6,0,0
-2024-07-15,O+,Red blood cells,12,12,0,0
+2024-07-15,O+,Red blood cells,13,13,0,0
 2024-07-15,O+,Platelets,2,2,0,0
 2024-07-15,O+,Plasma,1,1,0,0
 2024-07-15,O-,Whole blood,3,3,0,0
@@ -6488,7 +6488,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-21,AB-,Platelets,0,0,0,0
 2024-07-21,AB-,Plasma,0,0,0,0
 2024-07-21,O+,Whole blood,3,3,0,0
-2024-07-21,O+,Red blood cells,2,2,0,0
+2024-07-21,O+,Red blood cells,3,3,0,0
 2024-07-21,O+,Platelets,5,4,1,1
 2024-07-21,O+,Plasma,1,1,0,0
 2024-07-21,O-,Whole blood,1,1,0,0
@@ -6528,7 +6528,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-22,O-,Platelets,0,0,0,0
 2024-07-22,O-,Plasma,0,0,0,0
 2024-07-23,A+,Whole blood,9,2,7,1
-2024-07-23,A+,Red blood cells,12,9,3,1
+2024-07-23,A+,Red blood cells,13,10,3,1
 2024-07-23,A+,Platelets,1,1,0,0
 2024-07-23,A+,Plasma,3,3,0,0
 2024-07-23,A-,Whole blood,0,0,0,0
@@ -6637,7 +6637,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-26,B+,Plasma,4,3,1,1
 2024-07-26,B-,Whole blood,0,0,0,0
 2024-07-26,B-,Red blood cells,0,0,0,0
-2024-07-26,B-,Platelets,0,0,0,0
+2024-07-26,B-,Platelets,1,1,0,0
 2024-07-26,B-,Plasma,0,0,0,0
 2024-07-26,AB+,Whole blood,0,0,0,0
 2024-07-26,AB+,Red blood cells,3,3,0,0
@@ -6744,14 +6744,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-29,AB-,Platelets,0,0,0,0
 2024-07-29,AB-,Plasma,0,0,0,0
 2024-07-29,O+,Whole blood,4,4,0,0
-2024-07-29,O+,Red blood cells,3,3,0,0
+2024-07-29,O+,Red blood cells,4,4,0,0
 2024-07-29,O+,Platelets,2,2,0,0
 2024-07-29,O+,Plasma,2,2,0,0
 2024-07-29,O-,Whole blood,0,0,0,0
 2024-07-29,O-,Red blood cells,0,0,0,0
 2024-07-29,O-,Platelets,3,1,2,1
 2024-07-29,O-,Plasma,0,0,0,0
-2024-07-30,A+,Whole blood,3,3,0,0
+2024-07-30,A+,Whole blood,4,4,0,0
 2024-07-30,A+,Red blood cells,6,6,0,0
 2024-07-30,A+,Platelets,0,0,0,0
 2024-07-30,A+,Plasma,2,2,0,0
@@ -6788,7 +6788,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-31,A+,Platelets,0,0,0,0
 2024-07-31,A+,Plasma,3,3,0,0
 2024-07-31,A-,Whole blood,0,0,0,0
-2024-07-31,A-,Red blood cells,0,0,0,0
+2024-07-31,A-,Red blood cells,1,1,0,0
 2024-07-31,A-,Platelets,1,1,0,0
 2024-07-31,A-,Plasma,0,0,0,0
 2024-07-31,B+,Whole blood,5,4,1,1
@@ -6809,7 +6809,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-07-31,AB-,Plasma,0,0,0,0
 2024-07-31,O+,Whole blood,1,1,0,0
 2024-07-31,O+,Red blood cells,5,5,0,0
-2024-07-31,O+,Platelets,1,1,0,0
+2024-07-31,O+,Platelets,2,2,0,0
 2024-07-31,O+,Plasma,0,0,0,0
 2024-07-31,O-,Whole blood,0,0,0,0
 2024-07-31,O-,Red blood cells,1,1,0,0
@@ -6968,7 +6968,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-05,AB-,Platelets,0,0,0,0
 2024-08-05,AB-,Plasma,0,0,0,0
 2024-08-05,O+,Whole blood,10,10,0,0
-2024-08-05,O+,Red blood cells,9,9,0,0
+2024-08-05,O+,Red blood cells,10,10,0,0
 2024-08-05,O+,Platelets,3,3,0,0
 2024-08-05,O+,Plasma,0,0,0,0
 2024-08-05,O-,Whole blood,2,2,0,0
@@ -7159,7 +7159,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-11,AB-,Red blood cells,0,0,0,0
 2024-08-11,AB-,Platelets,0,0,0,0
 2024-08-11,AB-,Plasma,0,0,0,0
-2024-08-11,O+,Whole blood,5,5,0,0
+2024-08-11,O+,Whole blood,6,6,0,0
 2024-08-11,O+,Red blood cells,6,6,0,0
 2024-08-11,O+,Platelets,2,2,0,0
 2024-08-11,O+,Plasma,3,3,0,0
@@ -7255,7 +7255,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-14,AB-,Red blood cells,1,1,0,0
 2024-08-14,AB-,Platelets,0,0,0,0
 2024-08-14,AB-,Plasma,1,1,0,0
-2024-08-14,O+,Whole blood,9,8,1,1
+2024-08-14,O+,Whole blood,10,9,1,1
 2024-08-14,O+,Red blood cells,13,5,8,1
 2024-08-14,O+,Platelets,1,0,1,1
 2024-08-14,O+,Plasma,1,1,0,0
@@ -7384,7 +7384,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-18,AB-,Platelets,0,0,0,0
 2024-08-18,AB-,Plasma,0,0,0,0
 2024-08-18,O+,Whole blood,1,1,0,0
-2024-08-18,O+,Red blood cells,2,2,0,0
+2024-08-18,O+,Red blood cells,3,3,0,0
 2024-08-18,O+,Platelets,1,0,1,1
 2024-08-18,O+,Plasma,2,2,0,0
 2024-08-18,O-,Whole blood,0,0,0,0
@@ -7447,7 +7447,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-20,AB-,Red blood cells,0,0,0,0
 2024-08-20,AB-,Platelets,0,0,0,0
 2024-08-20,AB-,Plasma,0,0,0,0
-2024-08-20,O+,Whole blood,3,3,0,0
+2024-08-20,O+,Whole blood,4,4,0,0
 2024-08-20,O+,Red blood cells,2,2,0,0
 2024-08-20,O+,Platelets,0,0,0,0
 2024-08-20,O+,Plasma,1,1,0,0
@@ -7579,12 +7579,12 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-24,O+,Red blood cells,2,2,0,0
 2024-08-24,O+,Platelets,2,1,1,1
 2024-08-24,O+,Plasma,2,2,0,0
-2024-08-24,O-,Whole blood,1,1,0,0
+2024-08-24,O-,Whole blood,2,2,0,0
 2024-08-24,O-,Red blood cells,0,0,0,0
 2024-08-24,O-,Platelets,0,0,0,0
 2024-08-24,O-,Plasma,0,0,0,0
 2024-08-25,A+,Whole blood,3,1,2,1
-2024-08-25,A+,Red blood cells,3,3,0,0
+2024-08-25,A+,Red blood cells,4,4,0,0
 2024-08-25,A+,Platelets,1,1,0,0
 2024-08-25,A+,Plasma,0,0,0,0
 2024-08-25,A-,Whole blood,0,0,0,0
@@ -7671,7 +7671,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-27,AB-,Red blood cells,1,1,0,0
 2024-08-27,AB-,Platelets,0,0,0,0
 2024-08-27,AB-,Plasma,0,0,0,0
-2024-08-27,O+,Whole blood,4,4,0,0
+2024-08-27,O+,Whole blood,5,5,0,0
 2024-08-27,O+,Red blood cells,16,16,0,0
 2024-08-27,O+,Platelets,4,1,3,1
 2024-08-27,O+,Plasma,1,1,0,0
@@ -7754,7 +7754,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-30,B+,Whole blood,2,2,0,0
 2024-08-30,B+,Red blood cells,1,1,0,0
 2024-08-30,B+,Platelets,1,1,0,0
-2024-08-30,B+,Plasma,0,0,0,0
+2024-08-30,B+,Plasma,1,1,0,0
 2024-08-30,B-,Whole blood,0,0,0,0
 2024-08-30,B-,Red blood cells,0,0,0,0
 2024-08-30,B-,Platelets,0,0,0,0
@@ -7768,11 +7768,11 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-30,AB-,Platelets,0,0,0,0
 2024-08-30,AB-,Plasma,0,0,0,0
 2024-08-30,O+,Whole blood,7,7,0,0
-2024-08-30,O+,Red blood cells,10,10,0,0
+2024-08-30,O+,Red blood cells,11,11,0,0
 2024-08-30,O+,Platelets,0,0,0,0
 2024-08-30,O+,Plasma,2,2,0,0
 2024-08-30,O-,Whole blood,0,0,0,0
-2024-08-30,O-,Red blood cells,0,0,0,0
+2024-08-30,O-,Red blood cells,1,1,0,0
 2024-08-30,O-,Platelets,0,0,0,0
 2024-08-30,O-,Plasma,0,0,0,0
 2024-08-31,A+,Whole blood,2,1,1,1
@@ -7807,7 +7807,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-08-31,O-,Red blood cells,0,0,0,0
 2024-08-31,O-,Platelets,0,0,0,0
 2024-08-31,O-,Plasma,0,0,0,0
-2024-09-01,A+,Whole blood,7,3,4,1
+2024-09-01,A+,Whole blood,8,4,4,1
 2024-09-01,A+,Red blood cells,0,0,0,0
 2024-09-01,A+,Platelets,0,0,0,0
 2024-09-01,A+,Plasma,0,0,0,0
@@ -7908,7 +7908,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-04,A+,Platelets,1,1,0,0
 2024-09-04,A+,Plasma,3,2,1,1
 2024-09-04,A-,Whole blood,0,0,0,0
-2024-09-04,A-,Red blood cells,1,1,0,0
+2024-09-04,A-,Red blood cells,2,2,0,0
 2024-09-04,A-,Platelets,0,0,0,0
 2024-09-04,A-,Plasma,0,0,0,0
 2024-09-04,B+,Whole blood,2,2,0,0
@@ -7927,7 +7927,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-04,AB-,Red blood cells,0,0,0,0
 2024-09-04,AB-,Platelets,0,0,0,0
 2024-09-04,AB-,Plasma,0,0,0,0
-2024-09-04,O+,Whole blood,9,9,0,0
+2024-09-04,O+,Whole blood,10,10,0,0
 2024-09-04,O+,Red blood cells,3,3,0,0
 2024-09-04,O+,Platelets,2,2,0,0
 2024-09-04,O+,Plasma,1,1,0,0
@@ -8007,7 +8007,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-07,A-,Red blood cells,0,0,0,0
 2024-09-07,A-,Platelets,0,0,0,0
 2024-09-07,A-,Plasma,0,0,0,0
-2024-09-07,B+,Whole blood,3,3,0,0
+2024-09-07,B+,Whole blood,4,4,0,0
 2024-09-07,B+,Red blood cells,0,0,0,0
 2024-09-07,B+,Platelets,0,0,0,0
 2024-09-07,B+,Plasma,1,0,1,1
@@ -8090,7 +8090,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-09,O+,Whole blood,3,3,0,0
 2024-09-09,O+,Red blood cells,10,10,0,0
 2024-09-09,O+,Platelets,4,4,0,0
-2024-09-09,O+,Plasma,1,1,0,0
+2024-09-09,O+,Plasma,2,2,0,0
 2024-09-09,O-,Whole blood,0,0,0,0
 2024-09-09,O-,Red blood cells,1,1,0,0
 2024-09-09,O-,Platelets,1,1,0,0
@@ -8257,7 +8257,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-14,O-,Plasma,0,0,0,0
 2024-09-15,A+,Whole blood,1,1,0,0
 2024-09-15,A+,Red blood cells,4,4,0,0
-2024-09-15,A+,Platelets,1,1,0,0
+2024-09-15,A+,Platelets,2,2,0,0
 2024-09-15,A+,Plasma,0,0,0,0
 2024-09-15,A-,Whole blood,0,0,0,0
 2024-09-15,A-,Red blood cells,0,0,0,0
@@ -8291,7 +8291,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-16,A+,Red blood cells,3,3,0,0
 2024-09-16,A+,Platelets,1,0,1,1
 2024-09-16,A+,Plasma,0,0,0,0
-2024-09-16,A-,Whole blood,0,0,0,0
+2024-09-16,A-,Whole blood,1,1,0,0
 2024-09-16,A-,Red blood cells,0,0,0,0
 2024-09-16,A-,Platelets,0,0,0,0
 2024-09-16,A-,Plasma,0,0,0,0
@@ -8343,7 +8343,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-17,AB-,Red blood cells,0,0,0,0
 2024-09-17,AB-,Platelets,0,0,0,0
 2024-09-17,AB-,Plasma,0,0,0,0
-2024-09-17,O+,Whole blood,5,5,0,0
+2024-09-17,O+,Whole blood,6,6,0,0
 2024-09-17,O+,Red blood cells,4,4,0,0
 2024-09-17,O+,Platelets,4,4,0,0
 2024-09-17,O+,Plasma,0,0,0,0
@@ -8377,14 +8377,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-18,AB-,Plasma,0,0,0,0
 2024-09-18,O+,Whole blood,5,5,0,0
 2024-09-18,O+,Red blood cells,9,9,0,0
-2024-09-18,O+,Platelets,4,3,1,1
+2024-09-18,O+,Platelets,5,4,1,1
 2024-09-18,O+,Plasma,1,1,0,0
 2024-09-18,O-,Whole blood,0,0,0,0
 2024-09-18,O-,Red blood cells,2,2,0,0
 2024-09-18,O-,Platelets,0,0,0,0
 2024-09-18,O-,Plasma,0,0,0,0
 2024-09-19,A+,Whole blood,3,3,0,0
-2024-09-19,A+,Red blood cells,6,6,0,0
+2024-09-19,A+,Red blood cells,7,7,0,0
 2024-09-19,A+,Platelets,2,2,0,0
 2024-09-19,A+,Plasma,1,1,0,0
 2024-09-19,A-,Whole blood,0,0,0,0
@@ -8407,7 +8407,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-19,AB-,Red blood cells,0,0,0,0
 2024-09-19,AB-,Platelets,0,0,0,0
 2024-09-19,AB-,Plasma,0,0,0,0
-2024-09-19,O+,Whole blood,3,3,0,0
+2024-09-19,O+,Whole blood,4,4,0,0
 2024-09-19,O+,Red blood cells,6,6,0,0
 2024-09-19,O+,Platelets,1,1,0,0
 2024-09-19,O+,Plasma,0,0,0,0
@@ -8503,7 +8503,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-22,AB-,Red blood cells,0,0,0,0
 2024-09-22,AB-,Platelets,0,0,0,0
 2024-09-22,AB-,Plasma,0,0,0,0
-2024-09-22,O+,Whole blood,3,3,0,0
+2024-09-22,O+,Whole blood,4,4,0,0
 2024-09-22,O+,Red blood cells,4,4,0,0
 2024-09-22,O+,Platelets,3,3,0,0
 2024-09-22,O+,Plasma,0,0,0,0
@@ -8535,7 +8535,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-23,AB-,Red blood cells,0,0,0,0
 2024-09-23,AB-,Platelets,1,1,0,0
 2024-09-23,AB-,Plasma,0,0,0,0
-2024-09-23,O+,Whole blood,5,5,0,0
+2024-09-23,O+,Whole blood,6,6,0,0
 2024-09-23,O+,Red blood cells,3,3,0,0
 2024-09-23,O+,Platelets,1,1,0,0
 2024-09-23,O+,Plasma,5,5,0,0
@@ -8575,7 +8575,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-24,O-,Red blood cells,1,1,0,0
 2024-09-24,O-,Platelets,1,1,0,0
 2024-09-24,O-,Plasma,0,0,0,0
-2024-09-25,A+,Whole blood,5,5,0,0
+2024-09-25,A+,Whole blood,6,6,0,0
 2024-09-25,A+,Red blood cells,6,6,0,0
 2024-09-25,A+,Platelets,0,0,0,0
 2024-09-25,A+,Plasma,2,1,1,1
@@ -8600,14 +8600,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-25,AB-,Platelets,0,0,0,0
 2024-09-25,AB-,Plasma,0,0,0,0
 2024-09-25,O+,Whole blood,6,3,3,1
-2024-09-25,O+,Red blood cells,5,5,0,0
+2024-09-25,O+,Red blood cells,6,6,0,0
 2024-09-25,O+,Platelets,2,2,0,0
 2024-09-25,O+,Plasma,1,1,0,0
 2024-09-25,O-,Whole blood,0,0,0,0
 2024-09-25,O-,Red blood cells,1,1,0,0
 2024-09-25,O-,Platelets,1,1,0,0
 2024-09-25,O-,Plasma,0,0,0,0
-2024-09-26,A+,Whole blood,1,1,0,0
+2024-09-26,A+,Whole blood,2,2,0,0
 2024-09-26,A+,Red blood cells,5,4,1,1
 2024-09-26,A+,Platelets,1,1,0,0
 2024-09-26,A+,Plasma,0,0,0,0
@@ -8631,7 +8631,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-09-26,AB-,Red blood cells,0,0,0,0
 2024-09-26,AB-,Platelets,0,0,0,0
 2024-09-26,AB-,Plasma,1,1,0,0
-2024-09-26,O+,Whole blood,6,5,1,1
+2024-09-26,O+,Whole blood,7,6,1,1
 2024-09-26,O+,Red blood cells,11,11,0,0
 2024-09-26,O+,Platelets,10,3,7,1
 2024-09-26,O+,Plasma,1,1,0,0
@@ -8803,7 +8803,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-02,A+,Red blood cells,3,3,0,0
 2024-10-02,A+,Platelets,3,2,1,1
 2024-10-02,A+,Plasma,0,0,0,0
-2024-10-02,A-,Whole blood,1,1,0,0
+2024-10-02,A-,Whole blood,2,2,0,0
 2024-10-02,A-,Red blood cells,0,0,0,0
 2024-10-02,A-,Platelets,1,1,0,0
 2024-10-02,A-,Plasma,0,0,0,0
@@ -8903,7 +8903,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-05,A-,Red blood cells,1,1,0,0
 2024-10-05,A-,Platelets,1,1,0,0
 2024-10-05,A-,Plasma,0,0,0,0
-2024-10-05,B+,Whole blood,2,1,1,1
+2024-10-05,B+,Whole blood,3,2,1,1
 2024-10-05,B+,Red blood cells,4,4,0,0
 2024-10-05,B+,Platelets,1,0,1,1
 2024-10-05,B+,Plasma,0,0,0,0
@@ -8991,7 +8991,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-07,O-,Red blood cells,0,0,0,0
 2024-10-07,O-,Platelets,0,0,0,0
 2024-10-07,O-,Plasma,0,0,0,0
-2024-10-08,A+,Whole blood,1,1,0,0
+2024-10-08,A+,Whole blood,2,2,0,0
 2024-10-08,A+,Red blood cells,4,4,0,0
 2024-10-08,A+,Platelets,1,1,0,0
 2024-10-08,A+,Plasma,0,0,0,0
@@ -9018,7 +9018,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-08,O+,Whole blood,11,9,2,1
 2024-10-08,O+,Red blood cells,7,7,0,0
 2024-10-08,O+,Platelets,2,2,0,0
-2024-10-08,O+,Plasma,3,3,0,0
+2024-10-08,O+,Plasma,4,4,0,0
 2024-10-08,O-,Whole blood,0,0,0,0
 2024-10-08,O-,Red blood cells,1,1,0,0
 2024-10-08,O-,Platelets,0,0,0,0
@@ -9079,7 +9079,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-10,AB-,Red blood cells,0,0,0,0
 2024-10-10,AB-,Platelets,0,0,0,0
 2024-10-10,AB-,Plasma,0,0,0,0
-2024-10-10,O+,Whole blood,6,6,0,0
+2024-10-10,O+,Whole blood,7,7,0,0
 2024-10-10,O+,Red blood cells,4,4,0,0
 2024-10-10,O+,Platelets,2,2,0,0
 2024-10-10,O+,Plasma,2,2,0,0
@@ -9207,7 +9207,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-14,AB-,Red blood cells,0,0,0,0
 2024-10-14,AB-,Platelets,0,0,0,0
 2024-10-14,AB-,Plasma,0,0,0,0
-2024-10-14,O+,Whole blood,3,3,0,0
+2024-10-14,O+,Whole blood,4,4,0,0
 2024-10-14,O+,Red blood cells,4,4,0,0
 2024-10-14,O+,Platelets,4,4,0,0
 2024-10-14,O+,Plasma,1,1,0,0
@@ -9247,7 +9247,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-15,O-,Red blood cells,2,2,0,0
 2024-10-15,O-,Platelets,0,0,0,0
 2024-10-15,O-,Plasma,0,0,0,0
-2024-10-16,A+,Whole blood,3,3,0,0
+2024-10-16,A+,Whole blood,4,4,0,0
 2024-10-16,A+,Red blood cells,5,5,0,0
 2024-10-16,A+,Platelets,2,2,0,0
 2024-10-16,A+,Plasma,0,0,0,0
@@ -9271,7 +9271,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-16,AB-,Red blood cells,1,1,0,0
 2024-10-16,AB-,Platelets,0,0,0,0
 2024-10-16,AB-,Plasma,0,0,0,0
-2024-10-16,O+,Whole blood,1,1,0,0
+2024-10-16,O+,Whole blood,2,2,0,0
 2024-10-16,O+,Red blood cells,10,10,0,0
 2024-10-16,O+,Platelets,3,3,0,0
 2024-10-16,O+,Plasma,0,0,0,0
@@ -9323,7 +9323,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-18,B+,Red blood cells,1,1,0,0
 2024-10-18,B+,Platelets,2,2,0,0
 2024-10-18,B+,Plasma,0,0,0,0
-2024-10-18,B-,Whole blood,0,0,0,0
+2024-10-18,B-,Whole blood,1,1,0,0
 2024-10-18,B-,Red blood cells,0,0,0,0
 2024-10-18,B-,Platelets,0,0,0,0
 2024-10-18,B-,Plasma,0,0,0,0
@@ -9559,7 +9559,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-25,AB-,Red blood cells,0,0,0,0
 2024-10-25,AB-,Platelets,1,1,0,0
 2024-10-25,AB-,Plasma,0,0,0,0
-2024-10-25,O+,Whole blood,0,0,0,0
+2024-10-25,O+,Whole blood,1,1,0,0
 2024-10-25,O+,Red blood cells,7,7,0,0
 2024-10-25,O+,Platelets,7,6,1,1
 2024-10-25,O+,Plasma,2,2,0,0
@@ -9657,7 +9657,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-10-28,AB-,Plasma,0,0,0,0
 2024-10-28,O+,Whole blood,8,8,0,0
 2024-10-28,O+,Red blood cells,8,8,0,0
-2024-10-28,O+,Platelets,4,4,0,0
+2024-10-28,O+,Platelets,5,5,0,0
 2024-10-28,O+,Plasma,0,0,0,0
 2024-10-28,O-,Whole blood,1,1,0,0
 2024-10-28,O-,Red blood cells,0,0,0,0
@@ -9816,7 +9816,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-02,AB-,Platelets,0,0,0,0
 2024-11-02,AB-,Plasma,0,0,0,0
 2024-11-02,O+,Whole blood,1,1,0,0
-2024-11-02,O+,Red blood cells,1,1,0,0
+2024-11-02,O+,Red blood cells,2,2,0,0
 2024-11-02,O+,Platelets,1,1,0,0
 2024-11-02,O+,Plasma,0,0,0,0
 2024-11-02,O-,Whole blood,0,0,0,0
@@ -9930,7 +9930,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-06,B+,Whole blood,2,2,0,0
 2024-11-06,B+,Red blood cells,3,3,0,0
 2024-11-06,B+,Platelets,2,2,0,0
-2024-11-06,B+,Plasma,0,0,0,0
+2024-11-06,B+,Plasma,1,1,0,0
 2024-11-06,B-,Whole blood,0,0,0,0
 2024-11-06,B-,Red blood cells,2,2,0,0
 2024-11-06,B-,Platelets,0,0,0,0
@@ -9951,13 +9951,13 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-06,O-,Red blood cells,0,0,0,0
 2024-11-06,O-,Platelets,1,1,0,0
 2024-11-06,O-,Plasma,0,0,0,0
-2024-11-07,A+,Whole blood,2,2,0,0
+2024-11-07,A+,Whole blood,3,3,0,0
 2024-11-07,A+,Red blood cells,5,5,0,0
 2024-11-07,A+,Platelets,2,2,0,0
 2024-11-07,A+,Plasma,2,2,0,0
 2024-11-07,A-,Whole blood,0,0,0,0
 2024-11-07,A-,Red blood cells,0,0,0,0
-2024-11-07,A-,Platelets,0,0,0,0
+2024-11-07,A-,Platelets,1,1,0,0
 2024-11-07,A-,Plasma,0,0,0,0
 2024-11-07,B+,Whole blood,2,2,0,0
 2024-11-07,B+,Red blood cells,2,2,0,0
@@ -10000,7 +10000,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-08,B-,Platelets,0,0,0,0
 2024-11-08,B-,Plasma,1,1,0,0
 2024-11-08,AB+,Whole blood,0,0,0,0
-2024-11-08,AB+,Red blood cells,1,1,0,0
+2024-11-08,AB+,Red blood cells,2,2,0,0
 2024-11-08,AB+,Platelets,0,0,0,0
 2024-11-08,AB+,Plasma,1,1,0,0
 2024-11-08,AB-,Whole blood,0,0,0,0
@@ -10072,9 +10072,9 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-10,AB-,Platelets,0,0,0,0
 2024-11-10,AB-,Plasma,0,0,0,0
 2024-11-10,O+,Whole blood,2,2,0,0
-2024-11-10,O+,Red blood cells,0,0,0,0
+2024-11-10,O+,Red blood cells,1,1,0,0
 2024-11-10,O+,Platelets,2,2,0,0
-2024-11-10,O+,Plasma,2,2,0,0
+2024-11-10,O+,Plasma,3,3,0,0
 2024-11-10,O-,Whole blood,0,0,0,0
 2024-11-10,O-,Red blood cells,0,0,0,0
 2024-11-10,O-,Platelets,0,0,0,0
@@ -10104,7 +10104,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-11,AB-,Platelets,0,0,0,0
 2024-11-11,AB-,Plasma,0,0,0,0
 2024-11-11,O+,Whole blood,2,2,0,0
-2024-11-11,O+,Red blood cells,4,4,0,0
+2024-11-11,O+,Red blood cells,6,6,0,0
 2024-11-11,O+,Platelets,5,5,0,0
 2024-11-11,O+,Plasma,1,1,0,0
 2024-11-11,O-,Whole blood,0,0,0,0
@@ -10167,8 +10167,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-13,AB-,Red blood cells,0,0,0,0
 2024-11-13,AB-,Platelets,0,0,0,0
 2024-11-13,AB-,Plasma,0,0,0,0
-2024-11-13,O+,Whole blood,4,4,0,0
-2024-11-13,O+,Red blood cells,9,9,0,0
+2024-11-13,O+,Whole blood,5,5,0,0
+2024-11-13,O+,Red blood cells,10,10,0,0
 2024-11-13,O+,Platelets,1,1,0,0
 2024-11-13,O+,Plasma,1,1,0,0
 2024-11-13,O-,Whole blood,1,1,0,0
@@ -10216,7 +10216,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-15,A-,Platelets,0,0,0,0
 2024-11-15,A-,Plasma,0,0,0,0
 2024-11-15,B+,Whole blood,1,1,0,0
-2024-11-15,B+,Red blood cells,2,2,0,0
+2024-11-15,B+,Red blood cells,3,3,0,0
 2024-11-15,B+,Platelets,2,2,0,0
 2024-11-15,B+,Plasma,0,0,0,0
 2024-11-15,B-,Whole blood,0,0,0,0
@@ -10279,7 +10279,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-17,A-,Red blood cells,0,0,0,0
 2024-11-17,A-,Platelets,0,0,0,0
 2024-11-17,A-,Plasma,0,0,0,0
-2024-11-17,B+,Whole blood,4,4,0,0
+2024-11-17,B+,Whole blood,5,5,0,0
 2024-11-17,B+,Red blood cells,1,1,0,0
 2024-11-17,B+,Platelets,0,0,0,0
 2024-11-17,B+,Plasma,1,1,0,0
@@ -10304,7 +10304,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-17,O-,Platelets,0,0,0,0
 2024-11-17,O-,Plasma,0,0,0,0
 2024-11-18,A+,Whole blood,1,1,0,0
-2024-11-18,A+,Red blood cells,5,5,0,0
+2024-11-18,A+,Red blood cells,7,7,0,0
 2024-11-18,A+,Platelets,2,2,0,0
 2024-11-18,A+,Plasma,0,0,0,0
 2024-11-18,A-,Whole blood,0,0,0,0
@@ -10372,7 +10372,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-20,A+,Platelets,0,0,0,0
 2024-11-20,A+,Plasma,0,0,0,0
 2024-11-20,A-,Whole blood,0,0,0,0
-2024-11-20,A-,Red blood cells,0,0,0,0
+2024-11-20,A-,Red blood cells,1,1,0,0
 2024-11-20,A-,Platelets,0,0,0,0
 2024-11-20,A-,Plasma,0,0,0,0
 2024-11-20,B+,Whole blood,1,1,0,0
@@ -10423,7 +10423,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-21,AB-,Red blood cells,1,1,0,0
 2024-11-21,AB-,Platelets,0,0,0,0
 2024-11-21,AB-,Plasma,0,0,0,0
-2024-11-21,O+,Whole blood,3,3,0,0
+2024-11-21,O+,Whole blood,4,4,0,0
 2024-11-21,O+,Red blood cells,5,5,0,0
 2024-11-21,O+,Platelets,5,5,0,0
 2024-11-21,O+,Plasma,0,0,0,0
@@ -10456,7 +10456,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-22,AB-,Platelets,0,0,0,0
 2024-11-22,AB-,Plasma,0,0,0,0
 2024-11-22,O+,Whole blood,2,2,0,0
-2024-11-22,O+,Red blood cells,3,3,0,0
+2024-11-22,O+,Red blood cells,4,4,0,0
 2024-11-22,O+,Platelets,2,2,0,0
 2024-11-22,O+,Plasma,0,0,0,0
 2024-11-22,O-,Whole blood,0,0,0,0
@@ -10503,7 +10503,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-24,A-,Red blood cells,0,0,0,0
 2024-11-24,A-,Platelets,0,0,0,0
 2024-11-24,A-,Plasma,0,0,0,0
-2024-11-24,B+,Whole blood,1,1,0,0
+2024-11-24,B+,Whole blood,2,2,0,0
 2024-11-24,B+,Red blood cells,0,0,0,0
 2024-11-24,B+,Platelets,1,1,0,0
 2024-11-24,B+,Plasma,1,1,0,0
@@ -10519,7 +10519,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-24,AB-,Red blood cells,0,0,0,0
 2024-11-24,AB-,Platelets,1,1,0,0
 2024-11-24,AB-,Plasma,0,0,0,0
-2024-11-24,O+,Whole blood,2,2,0,0
+2024-11-24,O+,Whole blood,3,3,0,0
 2024-11-24,O+,Red blood cells,4,4,0,0
 2024-11-24,O+,Platelets,1,1,0,0
 2024-11-24,O+,Plasma,0,0,0,0
@@ -10680,7 +10680,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-11-29,AB-,Platelets,0,0,0,0
 2024-11-29,AB-,Plasma,0,0,0,0
 2024-11-29,O+,Whole blood,7,7,0,0
-2024-11-29,O+,Red blood cells,6,6,0,0
+2024-11-29,O+,Red blood cells,7,7,0,0
 2024-11-29,O+,Platelets,1,1,0,0
 2024-11-29,O+,Plasma,3,3,0,0
 2024-11-29,O-,Whole blood,0,0,0,0
@@ -10851,7 +10851,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-05,A+,Red blood cells,6,6,0,0
 2024-12-05,A+,Platelets,3,3,0,0
 2024-12-05,A+,Plasma,1,1,0,0
-2024-12-05,A-,Whole blood,0,0,0,0
+2024-12-05,A-,Whole blood,1,1,0,0
 2024-12-05,A-,Red blood cells,0,0,0,0
 2024-12-05,A-,Platelets,0,0,0,0
 2024-12-05,A-,Plasma,0,0,0,0
@@ -11032,7 +11032,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-10,AB-,Platelets,0,0,0,0
 2024-12-10,AB-,Plasma,0,0,0,0
 2024-12-10,O+,Whole blood,4,4,0,0
-2024-12-10,O+,Red blood cells,11,11,0,0
+2024-12-10,O+,Red blood cells,12,12,0,0
 2024-12-10,O+,Platelets,2,2,0,0
 2024-12-10,O+,Plasma,4,4,0,0
 2024-12-10,O-,Whole blood,0,0,0,0
@@ -11080,7 +11080,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-12,A-,Platelets,0,0,0,0
 2024-12-12,A-,Plasma,0,0,0,0
 2024-12-12,B+,Whole blood,2,2,0,0
-2024-12-12,B+,Red blood cells,1,1,0,0
+2024-12-12,B+,Red blood cells,2,2,0,0
 2024-12-12,B+,Platelets,1,1,0,0
 2024-12-12,B+,Plasma,0,0,0,0
 2024-12-12,B-,Whole blood,0,0,0,0
@@ -11139,7 +11139,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-14,A+,Red blood cells,4,4,0,0
 2024-12-14,A+,Platelets,0,0,0,0
 2024-12-14,A+,Plasma,0,0,0,0
-2024-12-14,A-,Whole blood,0,0,0,0
+2024-12-14,A-,Whole blood,1,1,0,0
 2024-12-14,A-,Red blood cells,0,0,0,0
 2024-12-14,A-,Platelets,0,0,0,0
 2024-12-14,A-,Plasma,0,0,0,0
@@ -11199,7 +11199,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-15,O-,Red blood cells,1,1,0,0
 2024-12-15,O-,Platelets,0,0,0,0
 2024-12-15,O-,Plasma,0,0,0,0
-2024-12-16,A+,Whole blood,3,3,0,0
+2024-12-16,A+,Whole blood,4,4,0,0
 2024-12-16,A+,Red blood cells,2,2,0,0
 2024-12-16,A+,Platelets,1,1,0,0
 2024-12-16,A+,Plasma,0,0,0,0
@@ -11330,7 +11330,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-20,A+,Whole blood,3,3,0,0
 2024-12-20,A+,Red blood cells,1,1,0,0
 2024-12-20,A+,Platelets,0,0,0,0
-2024-12-20,A+,Plasma,0,0,0,0
+2024-12-20,A+,Plasma,1,1,0,0
 2024-12-20,A-,Whole blood,0,0,0,0
 2024-12-20,A-,Red blood cells,1,1,0,0
 2024-12-20,A-,Platelets,0,0,0,0
@@ -11359,7 +11359,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-20,O-,Red blood cells,0,0,0,0
 2024-12-20,O-,Platelets,0,0,0,0
 2024-12-20,O-,Plasma,1,1,0,0
-2024-12-21,A+,Whole blood,1,1,0,0
+2024-12-21,A+,Whole blood,2,2,0,0
 2024-12-21,A+,Red blood cells,1,1,0,0
 2024-12-21,A+,Platelets,1,1,0,0
 2024-12-21,A+,Plasma,0,0,0,0
@@ -11511,7 +11511,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-25,AB-,Red blood cells,1,1,0,0
 2024-12-25,AB-,Platelets,0,0,0,0
 2024-12-25,AB-,Plasma,0,0,0,0
-2024-12-25,O+,Whole blood,3,3,0,0
+2024-12-25,O+,Whole blood,4,4,0,0
 2024-12-25,O+,Red blood cells,4,4,0,0
 2024-12-25,O+,Platelets,2,2,0,0
 2024-12-25,O+,Plasma,0,0,0,0
@@ -11543,7 +11543,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-26,AB-,Red blood cells,0,0,0,0
 2024-12-26,AB-,Platelets,1,0,1,1
 2024-12-26,AB-,Plasma,0,0,0,0
-2024-12-26,O+,Whole blood,6,3,3,1
+2024-12-26,O+,Whole blood,7,4,3,1
 2024-12-26,O+,Red blood cells,1,1,0,0
 2024-12-26,O+,Platelets,1,1,0,0
 2024-12-26,O+,Plasma,4,4,0,0
@@ -11600,14 +11600,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-28,B-,Platelets,0,0,0,0
 2024-12-28,B-,Plasma,0,0,0,0
 2024-12-28,AB+,Whole blood,0,0,0,0
-2024-12-28,AB+,Red blood cells,1,1,0,0
+2024-12-28,AB+,Red blood cells,2,2,0,0
 2024-12-28,AB+,Platelets,0,0,0,0
 2024-12-28,AB+,Plasma,0,0,0,0
 2024-12-28,AB-,Whole blood,0,0,0,0
 2024-12-28,AB-,Red blood cells,0,0,0,0
 2024-12-28,AB-,Platelets,0,0,0,0
 2024-12-28,AB-,Plasma,0,0,0,0
-2024-12-28,O+,Whole blood,11,9,2,1
+2024-12-28,O+,Whole blood,12,10,2,1
 2024-12-28,O+,Red blood cells,4,4,0,0
 2024-12-28,O+,Platelets,0,0,0,0
 2024-12-28,O+,Plasma,0,0,0,0
@@ -11672,14 +11672,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2024-12-30,AB-,Platelets,0,0,0,0
 2024-12-30,AB-,Plasma,0,0,0,0
 2024-12-30,O+,Whole blood,5,5,0,0
-2024-12-30,O+,Red blood cells,15,15,0,0
+2024-12-30,O+,Red blood cells,16,16,0,0
 2024-12-30,O+,Platelets,5,3,2,1
 2024-12-30,O+,Plasma,1,1,0,0
 2024-12-30,O-,Whole blood,1,1,0,0
 2024-12-30,O-,Red blood cells,0,0,0,0
 2024-12-30,O-,Platelets,1,0,1,1
 2024-12-30,O-,Plasma,0,0,0,0
-2024-12-31,A+,Whole blood,6,6,0,0
+2024-12-31,A+,Whole blood,7,7,0,0
 2024-12-31,A+,Red blood cells,5,5,0,0
 2024-12-31,A+,Platelets,3,1,2,1
 2024-12-31,A+,Plasma,1,1,0,0
@@ -11945,7 +11945,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-08,A-,Plasma,0,0,0,0
 2025-01-08,B+,Whole blood,3,3,0,0
 2025-01-08,B+,Red blood cells,0,0,0,0
-2025-01-08,B+,Platelets,3,3,0,0
+2025-01-08,B+,Platelets,4,4,0,0
 2025-01-08,B+,Plasma,0,0,0,0
 2025-01-08,B-,Whole blood,0,0,0,0
 2025-01-08,B-,Red blood cells,1,1,0,0
@@ -11999,7 +11999,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-09,O-,Red blood cells,0,0,0,0
 2025-01-09,O-,Platelets,0,0,0,0
 2025-01-09,O-,Plasma,1,1,0,0
-2025-01-10,A+,Whole blood,1,1,0,0
+2025-01-10,A+,Whole blood,2,2,0,0
 2025-01-10,A+,Red blood cells,5,5,0,0
 2025-01-10,A+,Platelets,2,1,1,1
 2025-01-10,A+,Plasma,0,0,0,0
@@ -12102,7 +12102,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-13,A-,Whole blood,0,0,0,0
 2025-01-13,A-,Red blood cells,1,1,0,0
 2025-01-13,A-,Platelets,0,0,0,0
-2025-01-13,A-,Plasma,0,0,0,0
+2025-01-13,A-,Plasma,1,1,0,0
 2025-01-13,B+,Whole blood,0,0,0,0
 2025-01-13,B+,Red blood cells,5,5,0,0
 2025-01-13,B+,Platelets,3,3,0,0
@@ -12120,7 +12120,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-13,AB-,Platelets,1,1,0,0
 2025-01-13,AB-,Plasma,0,0,0,0
 2025-01-13,O+,Whole blood,3,3,0,0
-2025-01-13,O+,Red blood cells,9,9,0,0
+2025-01-13,O+,Red blood cells,10,10,0,0
 2025-01-13,O+,Platelets,9,6,3,1
 2025-01-13,O+,Plasma,1,1,0,0
 2025-01-13,O-,Whole blood,0,0,0,0
@@ -12183,7 +12183,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-15,AB-,Red blood cells,0,0,0,0
 2025-01-15,AB-,Platelets,0,0,0,0
 2025-01-15,AB-,Plasma,0,0,0,0
-2025-01-15,O+,Whole blood,2,2,0,0
+2025-01-15,O+,Whole blood,4,4,0,0
 2025-01-15,O+,Red blood cells,8,8,0,0
 2025-01-15,O+,Platelets,4,4,0,0
 2025-01-15,O+,Plasma,2,2,0,0
@@ -12217,7 +12217,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-16,AB-,Plasma,0,0,0,0
 2025-01-16,O+,Whole blood,6,6,0,0
 2025-01-16,O+,Red blood cells,13,13,0,0
-2025-01-16,O+,Platelets,12,7,5,1
+2025-01-16,O+,Platelets,13,8,5,1
 2025-01-16,O+,Plasma,4,4,0,0
 2025-01-16,O-,Whole blood,0,0,0,0
 2025-01-16,O-,Red blood cells,0,0,0,0
@@ -12231,7 +12231,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-17,A-,Red blood cells,0,0,0,0
 2025-01-17,A-,Platelets,0,0,0,0
 2025-01-17,A-,Plasma,0,0,0,0
-2025-01-17,B+,Whole blood,2,2,0,0
+2025-01-17,B+,Whole blood,3,3,0,0
 2025-01-17,B+,Red blood cells,4,4,0,0
 2025-01-17,B+,Platelets,1,1,0,0
 2025-01-17,B+,Plasma,1,1,0,0
@@ -12287,7 +12287,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-18,O-,Red blood cells,0,0,0,0
 2025-01-18,O-,Platelets,0,0,0,0
 2025-01-18,O-,Plasma,0,0,0,0
-2025-01-19,A+,Whole blood,2,2,0,0
+2025-01-19,A+,Whole blood,3,3,0,0
 2025-01-19,A+,Red blood cells,1,1,0,0
 2025-01-19,A+,Platelets,0,0,0,0
 2025-01-19,A+,Plasma,2,2,0,0
@@ -12472,7 +12472,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-24,AB-,Platelets,0,0,0,0
 2025-01-24,AB-,Plasma,0,0,0,0
 2025-01-24,O+,Whole blood,8,8,0,0
-2025-01-24,O+,Red blood cells,7,7,0,0
+2025-01-24,O+,Red blood cells,8,8,0,0
 2025-01-24,O+,Platelets,2,2,0,0
 2025-01-24,O+,Plasma,3,3,0,0
 2025-01-24,O-,Whole blood,0,0,0,0
@@ -12608,7 +12608,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-28,O-,Platelets,0,0,0,0
 2025-01-28,O-,Plasma,0,0,0,0
 2025-01-29,A+,Whole blood,3,3,0,0
-2025-01-29,A+,Red blood cells,4,4,0,0
+2025-01-29,A+,Red blood cells,5,5,0,0
 2025-01-29,A+,Platelets,4,1,3,1
 2025-01-29,A+,Plasma,2,2,0,0
 2025-01-29,A-,Whole blood,1,1,0,0
@@ -12704,7 +12704,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-01-31,O-,Platelets,0,0,0,0
 2025-01-31,O-,Plasma,0,0,0,0
 2025-02-01,A+,Whole blood,2,2,0,0
-2025-02-01,A+,Red blood cells,1,1,0,0
+2025-02-01,A+,Red blood cells,2,2,0,0
 2025-02-01,A+,Platelets,0,0,0,0
 2025-02-01,A+,Plasma,1,1,0,0
 2025-02-01,A-,Whole blood,0,0,0,0
@@ -12922,7 +12922,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-07,O+,Whole blood,4,4,0,0
 2025-02-07,O+,Red blood cells,7,7,0,0
 2025-02-07,O+,Platelets,0,0,0,0
-2025-02-07,O+,Plasma,1,1,0,0
+2025-02-07,O+,Plasma,2,2,0,0
 2025-02-07,O-,Whole blood,0,0,0,0
 2025-02-07,O-,Red blood cells,0,0,0,0
 2025-02-07,O-,Platelets,0,0,0,0
@@ -12944,7 +12944,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-08,B-,Platelets,0,0,0,0
 2025-02-08,B-,Plasma,0,0,0,0
 2025-02-08,AB+,Whole blood,0,0,0,0
-2025-02-08,AB+,Red blood cells,2,2,0,0
+2025-02-08,AB+,Red blood cells,3,3,0,0
 2025-02-08,AB+,Platelets,2,0,2,1
 2025-02-08,AB+,Plasma,1,1,0,0
 2025-02-08,AB-,Whole blood,0,0,0,0
@@ -12955,7 +12955,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-08,O+,Red blood cells,1,1,0,0
 2025-02-08,O+,Platelets,2,2,0,0
 2025-02-08,O+,Plasma,0,0,0,0
-2025-02-08,O-,Whole blood,0,0,0,0
+2025-02-08,O-,Whole blood,1,1,0,0
 2025-02-08,O-,Red blood cells,0,0,0,0
 2025-02-08,O-,Platelets,1,1,0,0
 2025-02-08,O-,Plasma,0,0,0,0
@@ -12964,7 +12964,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-09,A+,Platelets,0,0,0,0
 2025-02-09,A+,Plasma,0,0,0,0
 2025-02-09,A-,Whole blood,0,0,0,0
-2025-02-09,A-,Red blood cells,0,0,0,0
+2025-02-09,A-,Red blood cells,1,1,0,0
 2025-02-09,A-,Platelets,0,0,0,0
 2025-02-09,A-,Plasma,0,0,0,0
 2025-02-09,B+,Whole blood,1,1,0,0
@@ -12992,7 +12992,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-09,O-,Platelets,0,0,0,0
 2025-02-09,O-,Plasma,0,0,0,0
 2025-02-10,A+,Whole blood,4,4,0,0
-2025-02-10,A+,Red blood cells,12,12,0,0
+2025-02-10,A+,Red blood cells,13,13,0,0
 2025-02-10,A+,Platelets,2,2,0,0
 2025-02-10,A+,Plasma,0,0,0,0
 2025-02-10,A-,Whole blood,1,1,0,0
@@ -13023,7 +13023,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-10,O-,Red blood cells,1,1,0,0
 2025-02-10,O-,Platelets,0,0,0,0
 2025-02-10,O-,Plasma,0,0,0,0
-2025-02-11,A+,Whole blood,2,2,0,0
+2025-02-11,A+,Whole blood,3,3,0,0
 2025-02-11,A+,Red blood cells,6,6,0,0
 2025-02-11,A+,Platelets,2,2,0,0
 2025-02-11,A+,Plasma,0,0,0,0
@@ -13283,7 +13283,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-19,A+,Red blood cells,11,11,0,0
 2025-02-19,A+,Platelets,3,3,0,0
 2025-02-19,A+,Plasma,3,3,0,0
-2025-02-19,A-,Whole blood,1,1,0,0
+2025-02-19,A-,Whole blood,2,2,0,0
 2025-02-19,A-,Red blood cells,3,3,0,0
 2025-02-19,A-,Platelets,0,0,0,0
 2025-02-19,A-,Plasma,0,0,0,0
@@ -13303,7 +13303,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-19,AB-,Red blood cells,0,0,0,0
 2025-02-19,AB-,Platelets,0,0,0,0
 2025-02-19,AB-,Plasma,0,0,0,0
-2025-02-19,O+,Whole blood,5,5,0,0
+2025-02-19,O+,Whole blood,6,6,0,0
 2025-02-19,O+,Red blood cells,15,15,0,0
 2025-02-19,O+,Platelets,4,3,1,1
 2025-02-19,O+,Plasma,4,4,0,0
@@ -13440,14 +13440,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-23,O-,Platelets,2,0,2,1
 2025-02-23,O-,Plasma,0,0,0,0
 2025-02-24,A+,Whole blood,4,4,0,0
-2025-02-24,A+,Red blood cells,4,4,0,0
+2025-02-24,A+,Red blood cells,5,5,0,0
 2025-02-24,A+,Platelets,2,2,0,0
 2025-02-24,A+,Plasma,1,1,0,0
 2025-02-24,A-,Whole blood,1,1,0,0
 2025-02-24,A-,Red blood cells,0,0,0,0
 2025-02-24,A-,Platelets,0,0,0,0
 2025-02-24,A-,Plasma,0,0,0,0
-2025-02-24,B+,Whole blood,3,3,0,0
+2025-02-24,B+,Whole blood,4,4,0,0
 2025-02-24,B+,Red blood cells,7,7,0,0
 2025-02-24,B+,Platelets,2,2,0,0
 2025-02-24,B+,Plasma,0,0,0,0
@@ -13471,7 +13471,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-02-24,O-,Red blood cells,1,1,0,0
 2025-02-24,O-,Platelets,0,0,0,0
 2025-02-24,O-,Plasma,0,0,0,0
-2025-02-25,A+,Whole blood,0,0,0,0
+2025-02-25,A+,Whole blood,1,1,0,0
 2025-02-25,A+,Red blood cells,2,2,0,0
 2025-02-25,A+,Platelets,1,1,0,0
 2025-02-25,A+,Plasma,0,0,0,0
@@ -13699,7 +13699,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-04,A+,Red blood cells,5,5,0,0
 2025-03-04,A+,Platelets,1,1,0,0
 2025-03-04,A+,Plasma,4,4,0,0
-2025-03-04,A-,Whole blood,2,2,0,0
+2025-03-04,A-,Whole blood,3,3,0,0
 2025-03-04,A-,Red blood cells,1,1,0,0
 2025-03-04,A-,Platelets,2,2,0,0
 2025-03-04,A-,Plasma,0,0,0,0
@@ -13818,7 +13818,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-07,O+,Whole blood,6,6,0,0
 2025-03-07,O+,Red blood cells,14,14,0,0
 2025-03-07,O+,Platelets,2,2,0,0
-2025-03-07,O+,Plasma,3,3,0,0
+2025-03-07,O+,Plasma,4,4,0,0
 2025-03-07,O-,Whole blood,1,1,0,0
 2025-03-07,O-,Red blood cells,2,2,0,0
 2025-03-07,O-,Platelets,0,0,0,0
@@ -13879,7 +13879,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-09,AB-,Red blood cells,0,0,0,0
 2025-03-09,AB-,Platelets,0,0,0,0
 2025-03-09,AB-,Plasma,0,0,0,0
-2025-03-09,O+,Whole blood,6,6,0,0
+2025-03-09,O+,Whole blood,7,7,0,0
 2025-03-09,O+,Red blood cells,7,7,0,0
 2025-03-09,O+,Platelets,0,0,0,0
 2025-03-09,O+,Plasma,1,1,0,0
@@ -13945,7 +13945,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-11,AB-,Plasma,0,0,0,0
 2025-03-11,O+,Whole blood,8,8,0,0
 2025-03-11,O+,Red blood cells,11,11,0,0
-2025-03-11,O+,Platelets,2,2,0,0
+2025-03-11,O+,Platelets,3,3,0,0
 2025-03-11,O+,Plasma,2,2,0,0
 2025-03-11,O-,Whole blood,1,1,0,0
 2025-03-11,O-,Red blood cells,1,1,0,0
@@ -13978,7 +13978,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-12,O+,Whole blood,12,12,0,0
 2025-03-12,O+,Red blood cells,8,8,0,0
 2025-03-12,O+,Platelets,9,5,4,1
-2025-03-12,O+,Plasma,3,3,0,0
+2025-03-12,O+,Plasma,4,4,0,0
 2025-03-12,O-,Whole blood,2,2,0,0
 2025-03-12,O-,Red blood cells,0,0,0,0
 2025-03-12,O-,Platelets,0,0,0,0
@@ -14017,7 +14017,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-13,O-,Plasma,1,1,0,0
 2025-03-14,A+,Whole blood,4,4,0,0
 2025-03-14,A+,Red blood cells,6,6,0,0
-2025-03-14,A+,Platelets,2,2,0,0
+2025-03-14,A+,Platelets,3,3,0,0
 2025-03-14,A+,Plasma,5,5,0,0
 2025-03-14,A-,Whole blood,1,1,0,0
 2025-03-14,A-,Red blood cells,1,1,0,0
@@ -14072,7 +14072,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-15,AB-,Platelets,0,0,0,0
 2025-03-15,AB-,Plasma,0,0,0,0
 2025-03-15,O+,Whole blood,3,3,0,0
-2025-03-15,O+,Red blood cells,5,5,0,0
+2025-03-15,O+,Red blood cells,6,6,0,0
 2025-03-15,O+,Platelets,6,4,2,1
 2025-03-15,O+,Plasma,5,5,0,0
 2025-03-15,O-,Whole blood,0,0,0,0
@@ -14106,11 +14106,11 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-16,O+,Whole blood,7,7,0,0
 2025-03-16,O+,Red blood cells,6,6,0,0
 2025-03-16,O+,Platelets,2,2,0,0
-2025-03-16,O+,Plasma,1,1,0,0
+2025-03-16,O+,Plasma,3,3,0,0
 2025-03-16,O-,Whole blood,0,0,0,0
 2025-03-16,O-,Red blood cells,1,1,0,0
 2025-03-16,O-,Platelets,0,0,0,0
-2025-03-16,O-,Plasma,0,0,0,0
+2025-03-16,O-,Plasma,1,1,0,0
 2025-03-17,A+,Whole blood,8,8,0,0
 2025-03-17,A+,Red blood cells,6,6,0,0
 2025-03-17,A+,Platelets,2,2,0,0
@@ -14136,7 +14136,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-17,AB-,Platelets,1,1,0,0
 2025-03-17,AB-,Plasma,0,0,0,0
 2025-03-17,O+,Whole blood,7,7,0,0
-2025-03-17,O+,Red blood cells,18,18,0,0
+2025-03-17,O+,Red blood cells,19,19,0,0
 2025-03-17,O+,Platelets,13,8,5,1
 2025-03-17,O+,Plasma,5,5,0,0
 2025-03-17,O-,Whole blood,1,1,0,0
@@ -14360,7 +14360,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-24,AB-,Platelets,0,0,0,0
 2025-03-24,AB-,Plasma,0,0,0,0
 2025-03-24,O+,Whole blood,4,4,0,0
-2025-03-24,O+,Red blood cells,4,4,0,0
+2025-03-24,O+,Red blood cells,5,5,0,0
 2025-03-24,O+,Platelets,2,2,0,0
 2025-03-24,O+,Plasma,0,0,0,0
 2025-03-24,O-,Whole blood,2,2,0,0
@@ -14392,7 +14392,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-25,AB-,Platelets,0,0,0,0
 2025-03-25,AB-,Plasma,0,0,0,0
 2025-03-25,O+,Whole blood,8,8,0,0
-2025-03-25,O+,Red blood cells,5,5,0,0
+2025-03-25,O+,Red blood cells,6,6,0,0
 2025-03-25,O+,Platelets,9,9,0,0
 2025-03-25,O+,Plasma,0,0,0,0
 2025-03-25,O-,Whole blood,0,0,0,0
@@ -14584,7 +14584,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-03-31,AB-,Platelets,0,0,0,0
 2025-03-31,AB-,Plasma,0,0,0,0
 2025-03-31,O+,Whole blood,6,6,0,0
-2025-03-31,O+,Red blood cells,19,19,0,0
+2025-03-31,O+,Red blood cells,20,20,0,0
 2025-03-31,O+,Platelets,9,9,0,0
 2025-03-31,O+,Plasma,2,2,0,0
 2025-03-31,O-,Whole blood,0,0,0,0
@@ -14844,7 +14844,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-08,O+,Platelets,6,6,0,0
 2025-04-08,O+,Plasma,0,0,0,0
 2025-04-08,O-,Whole blood,0,0,0,0
-2025-04-08,O-,Red blood cells,2,2,0,0
+2025-04-08,O-,Red blood cells,3,3,0,0
 2025-04-08,O-,Platelets,0,0,0,0
 2025-04-08,O-,Plasma,0,0,0,0
 2025-04-09,A+,Whole blood,9,9,0,0
@@ -14923,7 +14923,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-11,B+,Red blood cells,6,6,0,0
 2025-04-11,B+,Platelets,1,1,0,0
 2025-04-11,B+,Plasma,2,2,0,0
-2025-04-11,B-,Whole blood,0,0,0,0
+2025-04-11,B-,Whole blood,1,1,0,0
 2025-04-11,B-,Red blood cells,8,3,5,1
 2025-04-11,B-,Platelets,0,0,0,0
 2025-04-11,B-,Plasma,1,1,0,0
@@ -15043,7 +15043,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-15,A+,Red blood cells,9,9,0,0
 2025-04-15,A+,Platelets,6,5,1,1
 2025-04-15,A+,Plasma,1,1,0,0
-2025-04-15,A-,Whole blood,0,0,0,0
+2025-04-15,A-,Whole blood,1,1,0,0
 2025-04-15,A-,Red blood cells,2,2,0,0
 2025-04-15,A-,Platelets,0,0,0,0
 2025-04-15,A-,Plasma,0,0,0,0
@@ -15224,9 +15224,9 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-20,AB-,Platelets,0,0,0,0
 2025-04-20,AB-,Plasma,0,0,0,0
 2025-04-20,O+,Whole blood,3,3,0,0
-2025-04-20,O+,Red blood cells,5,5,0,0
-2025-04-20,O+,Platelets,4,2,2,1
-2025-04-20,O+,Plasma,1,1,0,0
+2025-04-20,O+,Red blood cells,6,6,0,0
+2025-04-20,O+,Platelets,5,3,2,1
+2025-04-20,O+,Plasma,2,2,0,0
 2025-04-20,O-,Whole blood,0,0,0,0
 2025-04-20,O-,Red blood cells,0,0,0,0
 2025-04-20,O-,Platelets,1,1,0,0
@@ -15320,7 +15320,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-23,AB-,Platelets,0,0,0,0
 2025-04-23,AB-,Plasma,0,0,0,0
 2025-04-23,O+,Whole blood,6,6,0,0
-2025-04-23,O+,Red blood cells,4,4,0,0
+2025-04-23,O+,Red blood cells,5,5,0,0
 2025-04-23,O+,Platelets,6,6,0,0
 2025-04-23,O+,Plasma,1,1,0,0
 2025-04-23,O-,Whole blood,0,0,0,0
@@ -15383,7 +15383,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-25,AB-,Red blood cells,0,0,0,0
 2025-04-25,AB-,Platelets,0,0,0,0
 2025-04-25,AB-,Plasma,0,0,0,0
-2025-04-25,O+,Whole blood,5,5,0,0
+2025-04-25,O+,Whole blood,6,6,0,0
 2025-04-25,O+,Red blood cells,4,4,0,0
 2025-04-25,O+,Platelets,6,5,1,1
 2025-04-25,O+,Plasma,0,0,0,0
@@ -15479,7 +15479,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-28,AB-,Red blood cells,2,2,0,0
 2025-04-28,AB-,Platelets,0,0,0,0
 2025-04-28,AB-,Plasma,0,0,0,0
-2025-04-28,O+,Whole blood,5,5,0,0
+2025-04-28,O+,Whole blood,6,6,0,0
 2025-04-28,O+,Red blood cells,11,11,0,0
 2025-04-28,O+,Platelets,5,4,1,1
 2025-04-28,O+,Plasma,2,2,0,0
@@ -15487,7 +15487,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-04-28,O-,Red blood cells,0,0,0,0
 2025-04-28,O-,Platelets,1,0,1,1
 2025-04-28,O-,Plasma,0,0,0,0
-2025-04-29,A+,Whole blood,6,6,0,0
+2025-04-29,A+,Whole blood,7,7,0,0
 2025-04-29,A+,Red blood cells,0,0,0,0
 2025-04-29,A+,Platelets,5,4,1,1
 2025-04-29,A+,Plasma,0,0,0,0
@@ -15641,7 +15641,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-03,AB-,Plasma,0,0,0,0
 2025-05-03,O+,Whole blood,4,4,0,0
 2025-05-03,O+,Red blood cells,1,1,0,0
-2025-05-03,O+,Platelets,2,2,0,0
+2025-05-03,O+,Platelets,3,3,0,0
 2025-05-03,O+,Plasma,1,1,0,0
 2025-05-03,O-,Whole blood,1,1,0,0
 2025-05-03,O-,Red blood cells,0,0,0,0
@@ -15703,7 +15703,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-05,AB-,Red blood cells,0,0,0,0
 2025-05-05,AB-,Platelets,0,0,0,0
 2025-05-05,AB-,Plasma,0,0,0,0
-2025-05-05,O+,Whole blood,7,7,0,0
+2025-05-05,O+,Whole blood,8,8,0,0
 2025-05-05,O+,Red blood cells,25,25,0,0
 2025-05-05,O+,Platelets,8,6,2,1
 2025-05-05,O+,Plasma,3,3,0,0
@@ -15743,7 +15743,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-06,O-,Red blood cells,2,2,0,0
 2025-05-06,O-,Platelets,1,1,0,0
 2025-05-06,O-,Plasma,0,0,0,0
-2025-05-07,A+,Whole blood,6,6,0,0
+2025-05-07,A+,Whole blood,7,7,0,0
 2025-05-07,A+,Red blood cells,2,2,0,0
 2025-05-07,A+,Platelets,1,1,0,0
 2025-05-07,A+,Plasma,0,0,0,0
@@ -15761,13 +15761,13 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-07,B-,Plasma,1,1,0,0
 2025-05-07,AB+,Whole blood,1,1,0,0
 2025-05-07,AB+,Red blood cells,3,3,0,0
-2025-05-07,AB+,Platelets,2,2,0,0
+2025-05-07,AB+,Platelets,3,3,0,0
 2025-05-07,AB+,Plasma,0,0,0,0
 2025-05-07,AB-,Whole blood,0,0,0,0
 2025-05-07,AB-,Red blood cells,0,0,0,0
 2025-05-07,AB-,Platelets,0,0,0,0
 2025-05-07,AB-,Plasma,0,0,0,0
-2025-05-07,O+,Whole blood,7,7,0,0
+2025-05-07,O+,Whole blood,9,9,0,0
 2025-05-07,O+,Red blood cells,15,15,0,0
 2025-05-07,O+,Platelets,7,5,2,1
 2025-05-07,O+,Plasma,0,0,0,0
@@ -15831,7 +15831,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-09,AB-,Red blood cells,1,1,0,0
 2025-05-09,AB-,Platelets,1,1,0,0
 2025-05-09,AB-,Plasma,0,0,0,0
-2025-05-09,O+,Whole blood,3,3,0,0
+2025-05-09,O+,Whole blood,4,4,0,0
 2025-05-09,O+,Red blood cells,16,16,0,0
 2025-05-09,O+,Platelets,5,4,1,1
 2025-05-09,O+,Plasma,1,1,0,0
@@ -15928,7 +15928,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-12,AB-,Platelets,0,0,0,0
 2025-05-12,AB-,Plasma,0,0,0,0
 2025-05-12,O+,Whole blood,1,1,0,0
-2025-05-12,O+,Red blood cells,14,14,0,0
+2025-05-12,O+,Red blood cells,15,15,0,0
 2025-05-12,O+,Platelets,6,6,0,0
 2025-05-12,O+,Plasma,1,1,0,0
 2025-05-12,O-,Whole blood,1,1,0,0
@@ -15964,7 +15964,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-13,O+,Platelets,6,6,0,0
 2025-05-13,O+,Plasma,0,0,0,0
 2025-05-13,O-,Whole blood,0,0,0,0
-2025-05-13,O-,Red blood cells,1,1,0,0
+2025-05-13,O-,Red blood cells,2,2,0,0
 2025-05-13,O-,Platelets,0,0,0,0
 2025-05-13,O-,Plasma,0,0,0,0
 2025-05-14,A+,Whole blood,4,4,0,0
@@ -16024,8 +16024,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-15,AB-,Platelets,0,0,0,0
 2025-05-15,AB-,Plasma,0,0,0,0
 2025-05-15,O+,Whole blood,5,5,0,0
-2025-05-15,O+,Red blood cells,12,12,0,0
-2025-05-15,O+,Platelets,6,6,0,0
+2025-05-15,O+,Red blood cells,13,13,0,0
+2025-05-15,O+,Platelets,7,7,0,0
 2025-05-15,O+,Plasma,0,0,0,0
 2025-05-15,O-,Whole blood,0,0,0,0
 2025-05-15,O-,Red blood cells,2,2,0,0
@@ -16064,7 +16064,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-16,O-,Platelets,0,0,0,0
 2025-05-16,O-,Plasma,0,0,0,0
 2025-05-17,A+,Whole blood,2,2,0,0
-2025-05-17,A+,Red blood cells,4,4,0,0
+2025-05-17,A+,Red blood cells,5,5,0,0
 2025-05-17,A+,Platelets,0,0,0,0
 2025-05-17,A+,Plasma,0,0,0,0
 2025-05-17,A-,Whole blood,0,0,0,0
@@ -16075,7 +16075,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-17,B+,Red blood cells,3,3,0,0
 2025-05-17,B+,Platelets,2,2,0,0
 2025-05-17,B+,Plasma,0,0,0,0
-2025-05-17,B-,Whole blood,0,0,0,0
+2025-05-17,B-,Whole blood,1,1,0,0
 2025-05-17,B-,Red blood cells,0,0,0,0
 2025-05-17,B-,Platelets,0,0,0,0
 2025-05-17,B-,Plasma,0,0,0,0
@@ -16096,7 +16096,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-17,O-,Platelets,0,0,0,0
 2025-05-17,O-,Plasma,0,0,0,0
 2025-05-18,A+,Whole blood,2,2,0,0
-2025-05-18,A+,Red blood cells,5,5,0,0
+2025-05-18,A+,Red blood cells,6,6,0,0
 2025-05-18,A+,Platelets,2,2,0,0
 2025-05-18,A+,Plasma,3,3,0,0
 2025-05-18,A-,Whole blood,2,2,0,0
@@ -16215,7 +16215,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-21,AB-,Red blood cells,2,2,0,0
 2025-05-21,AB-,Platelets,0,0,0,0
 2025-05-21,AB-,Plasma,0,0,0,0
-2025-05-21,O+,Whole blood,9,9,0,0
+2025-05-21,O+,Whole blood,10,10,0,0
 2025-05-21,O+,Red blood cells,23,23,0,0
 2025-05-21,O+,Platelets,5,5,0,0
 2025-05-21,O+,Plasma,0,0,0,0
@@ -16281,7 +16281,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-23,AB-,Plasma,1,1,0,0
 2025-05-23,O+,Whole blood,5,5,0,0
 2025-05-23,O+,Red blood cells,20,20,0,0
-2025-05-23,O+,Platelets,5,5,0,0
+2025-05-23,O+,Platelets,6,6,0,0
 2025-05-23,O+,Plasma,1,1,0,0
 2025-05-23,O-,Whole blood,0,0,0,0
 2025-05-23,O-,Red blood cells,0,0,0,0
@@ -16424,7 +16424,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-28,A-,Platelets,0,0,0,0
 2025-05-28,A-,Plasma,1,1,0,0
 2025-05-28,B+,Whole blood,2,2,0,0
-2025-05-28,B+,Red blood cells,5,5,0,0
+2025-05-28,B+,Red blood cells,6,6,0,0
 2025-05-28,B+,Platelets,0,0,0,0
 2025-05-28,B+,Plasma,1,1,0,0
 2025-05-28,B-,Whole blood,1,1,0,0
@@ -16443,7 +16443,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-28,O+,Red blood cells,5,5,0,0
 2025-05-28,O+,Platelets,1,1,0,0
 2025-05-28,O+,Plasma,3,3,0,0
-2025-05-28,O-,Whole blood,1,1,0,0
+2025-05-28,O-,Whole blood,2,2,0,0
 2025-05-28,O-,Red blood cells,1,1,0,0
 2025-05-28,O-,Platelets,0,0,0,0
 2025-05-28,O-,Plasma,0,0,0,0
@@ -16472,7 +16472,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-29,AB-,Platelets,1,0,1,1
 2025-05-29,AB-,Plasma,0,0,0,0
 2025-05-29,O+,Whole blood,8,8,0,0
-2025-05-29,O+,Red blood cells,5,5,0,0
+2025-05-29,O+,Red blood cells,6,6,0,0
 2025-05-29,O+,Platelets,3,3,0,0
 2025-05-29,O+,Plasma,4,4,0,0
 2025-05-29,O-,Whole blood,1,1,0,0
@@ -16513,7 +16513,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-05-30,O-,Plasma,1,1,0,0
 2025-05-31,A+,Whole blood,3,3,0,0
 2025-05-31,A+,Red blood cells,5,5,0,0
-2025-05-31,A+,Platelets,3,2,1,1
+2025-05-31,A+,Platelets,4,3,1,1
 2025-05-31,A+,Plasma,1,1,0,0
 2025-05-31,A-,Whole blood,0,0,0,0
 2025-05-31,A-,Red blood cells,0,0,0,0
@@ -16663,7 +16663,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-04,AB-,Red blood cells,0,0,0,0
 2025-06-04,AB-,Platelets,0,0,0,0
 2025-06-04,AB-,Plasma,0,0,0,0
-2025-06-04,O+,Whole blood,7,7,0,0
+2025-06-04,O+,Whole blood,8,8,0,0
 2025-06-04,O+,Red blood cells,12,12,0,0
 2025-06-04,O+,Platelets,5,5,0,0
 2025-06-04,O+,Plasma,9,4,5,1
@@ -16727,7 +16727,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-06,AB-,Red blood cells,0,0,0,0
 2025-06-06,AB-,Platelets,0,0,0,0
 2025-06-06,AB-,Plasma,0,0,0,0
-2025-06-06,O+,Whole blood,2,2,0,0
+2025-06-06,O+,Whole blood,3,3,0,0
 2025-06-06,O+,Red blood cells,5,5,0,0
 2025-06-06,O+,Platelets,2,2,0,0
 2025-06-06,O+,Plasma,3,3,0,0
@@ -16839,7 +16839,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-10,A-,Red blood cells,1,1,0,0
 2025-06-10,A-,Platelets,0,0,0,0
 2025-06-10,A-,Plasma,1,1,0,0
-2025-06-10,B+,Whole blood,2,2,0,0
+2025-06-10,B+,Whole blood,3,3,0,0
 2025-06-10,B+,Red blood cells,8,8,0,0
 2025-06-10,B+,Platelets,4,4,0,0
 2025-06-10,B+,Plasma,0,0,0,0
@@ -16888,7 +16888,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-11,AB-,Platelets,0,0,0,0
 2025-06-11,AB-,Plasma,0,0,0,0
 2025-06-11,O+,Whole blood,5,5,0,0
-2025-06-11,O+,Red blood cells,8,8,0,0
+2025-06-11,O+,Red blood cells,9,9,0,0
 2025-06-11,O+,Platelets,5,5,0,0
 2025-06-11,O+,Plasma,2,2,0,0
 2025-06-11,O-,Whole blood,0,0,0,0
@@ -16991,7 +16991,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-14,O-,Red blood cells,0,0,0,0
 2025-06-14,O-,Platelets,0,0,0,0
 2025-06-14,O-,Plasma,1,1,0,0
-2025-06-15,A+,Whole blood,1,1,0,0
+2025-06-15,A+,Whole blood,2,2,0,0
 2025-06-15,A+,Red blood cells,3,3,0,0
 2025-06-15,A+,Platelets,1,1,0,0
 2025-06-15,A+,Plasma,1,1,0,0
@@ -17015,7 +17015,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-15,AB-,Red blood cells,0,0,0,0
 2025-06-15,AB-,Platelets,0,0,0,0
 2025-06-15,AB-,Plasma,0,0,0,0
-2025-06-15,O+,Whole blood,0,0,0,0
+2025-06-15,O+,Whole blood,1,1,0,0
 2025-06-15,O+,Red blood cells,1,1,0,0
 2025-06-15,O+,Platelets,2,2,0,0
 2025-06-15,O+,Plasma,0,0,0,0
@@ -17081,7 +17081,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-17,AB-,Plasma,0,0,0,0
 2025-06-17,O+,Whole blood,8,8,0,0
 2025-06-17,O+,Red blood cells,13,13,0,0
-2025-06-17,O+,Platelets,1,1,0,0
+2025-06-17,O+,Platelets,2,2,0,0
 2025-06-17,O+,Plasma,5,5,0,0
 2025-06-17,O-,Whole blood,2,2,0,0
 2025-06-17,O-,Red blood cells,3,3,0,0
@@ -17178,7 +17178,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-20,O+,Whole blood,11,11,0,0
 2025-06-20,O+,Red blood cells,8,8,0,0
 2025-06-20,O+,Platelets,5,5,0,0
-2025-06-20,O+,Plasma,2,2,0,0
+2025-06-20,O+,Plasma,3,3,0,0
 2025-06-20,O-,Whole blood,0,0,0,0
 2025-06-20,O-,Red blood cells,0,0,0,0
 2025-06-20,O-,Platelets,0,0,0,0
@@ -17208,7 +17208,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-21,AB-,Platelets,0,0,0,0
 2025-06-21,AB-,Plasma,0,0,0,0
 2025-06-21,O+,Whole blood,6,6,0,0
-2025-06-21,O+,Red blood cells,3,3,0,0
+2025-06-21,O+,Red blood cells,4,4,0,0
 2025-06-21,O+,Platelets,4,4,0,0
 2025-06-21,O+,Plasma,4,4,0,0
 2025-06-21,O-,Whole blood,0,0,0,0
@@ -17223,7 +17223,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-22,A-,Red blood cells,0,0,0,0
 2025-06-22,A-,Platelets,0,0,0,0
 2025-06-22,A-,Plasma,0,0,0,0
-2025-06-22,B+,Whole blood,2,2,0,0
+2025-06-22,B+,Whole blood,3,3,0,0
 2025-06-22,B+,Red blood cells,3,3,0,0
 2025-06-22,B+,Platelets,2,2,0,0
 2025-06-22,B+,Plasma,3,3,0,0
@@ -17240,7 +17240,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-22,AB-,Platelets,0,0,0,0
 2025-06-22,AB-,Plasma,0,0,0,0
 2025-06-22,O+,Whole blood,7,7,0,0
-2025-06-22,O+,Red blood cells,4,4,0,0
+2025-06-22,O+,Red blood cells,5,5,0,0
 2025-06-22,O+,Platelets,0,0,0,0
 2025-06-22,O+,Plasma,2,2,0,0
 2025-06-22,O-,Whole blood,0,0,0,0
@@ -17307,7 +17307,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-24,O+,Red blood cells,8,8,0,0
 2025-06-24,O+,Platelets,2,2,0,0
 2025-06-24,O+,Plasma,1,1,0,0
-2025-06-24,O-,Whole blood,2,2,0,0
+2025-06-24,O-,Whole blood,3,3,0,0
 2025-06-24,O-,Red blood cells,1,1,0,0
 2025-06-24,O-,Platelets,0,0,0,0
 2025-06-24,O-,Plasma,0,0,0,0
@@ -17337,7 +17337,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-25,AB-,Plasma,0,0,0,0
 2025-06-25,O+,Whole blood,2,2,0,0
 2025-06-25,O+,Red blood cells,4,4,0,0
-2025-06-25,O+,Platelets,1,1,0,0
+2025-06-25,O+,Platelets,2,2,0,0
 2025-06-25,O+,Plasma,4,4,0,0
 2025-06-25,O-,Whole blood,3,3,0,0
 2025-06-25,O-,Red blood cells,1,1,0,0
@@ -17403,7 +17403,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-27,O+,Red blood cells,7,7,0,0
 2025-06-27,O+,Platelets,1,1,0,0
 2025-06-27,O+,Plasma,0,0,0,0
-2025-06-27,O-,Whole blood,1,1,0,0
+2025-06-27,O-,Whole blood,2,2,0,0
 2025-06-27,O-,Red blood cells,0,0,0,0
 2025-06-27,O-,Platelets,0,0,0,0
 2025-06-27,O-,Plasma,0,0,0,0
@@ -17431,7 +17431,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-28,AB-,Red blood cells,0,0,0,0
 2025-06-28,AB-,Platelets,0,0,0,0
 2025-06-28,AB-,Plasma,0,0,0,0
-2025-06-28,O+,Whole blood,0,0,0,0
+2025-06-28,O+,Whole blood,1,1,0,0
 2025-06-28,O+,Red blood cells,5,5,0,0
 2025-06-28,O+,Platelets,1,1,0,0
 2025-06-28,O+,Plasma,4,4,0,0
@@ -17479,7 +17479,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-06-30,A-,Red blood cells,1,1,0,0
 2025-06-30,A-,Platelets,0,0,0,0
 2025-06-30,A-,Plasma,0,0,0,0
-2025-06-30,B+,Whole blood,5,5,0,0
+2025-06-30,B+,Whole blood,6,6,0,0
 2025-06-30,B+,Red blood cells,7,7,0,0
 2025-06-30,B+,Platelets,3,2,1,1
 2025-06-30,B+,Plasma,0,0,0,0
@@ -17532,7 +17532,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-01,O+,Platelets,3,3,0,0
 2025-07-01,O+,Plasma,1,1,0,0
 2025-07-01,O-,Whole blood,1,1,0,0
-2025-07-01,O-,Red blood cells,3,3,0,0
+2025-07-01,O-,Red blood cells,4,4,0,0
 2025-07-01,O-,Platelets,1,0,1,1
 2025-07-01,O-,Plasma,0,0,0,0
 2025-07-02,A+,Whole blood,3,3,0,0
@@ -17560,7 +17560,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-02,AB-,Platelets,0,0,0,0
 2025-07-02,AB-,Plasma,0,0,0,0
 2025-07-02,O+,Whole blood,5,5,0,0
-2025-07-02,O+,Red blood cells,1,1,0,0
+2025-07-02,O+,Red blood cells,3,3,0,0
 2025-07-02,O+,Platelets,2,2,0,0
 2025-07-02,O+,Plasma,1,1,0,0
 2025-07-02,O-,Whole blood,0,0,0,0
@@ -17599,7 +17599,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-03,O-,Red blood cells,1,1,0,0
 2025-07-03,O-,Platelets,0,0,0,0
 2025-07-03,O-,Plasma,0,0,0,0
-2025-07-04,A+,Whole blood,1,1,0,0
+2025-07-04,A+,Whole blood,2,2,0,0
 2025-07-04,A+,Red blood cells,0,0,0,0
 2025-07-04,A+,Platelets,1,1,0,0
 2025-07-04,A+,Plasma,0,0,0,0
@@ -17626,7 +17626,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-04,O+,Whole blood,4,4,0,0
 2025-07-04,O+,Red blood cells,11,11,0,0
 2025-07-04,O+,Platelets,2,2,0,0
-2025-07-04,O+,Plasma,1,1,0,0
+2025-07-04,O+,Plasma,2,2,0,0
 2025-07-04,O-,Whole blood,0,0,0,0
 2025-07-04,O-,Red blood cells,2,1,1,1
 2025-07-04,O-,Platelets,0,0,0,0
@@ -17755,7 +17755,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-08,O+,Red blood cells,13,13,0,0
 2025-07-08,O+,Platelets,3,3,0,0
 2025-07-08,O+,Plasma,1,1,0,0
-2025-07-08,O-,Whole blood,0,0,0,0
+2025-07-08,O-,Whole blood,1,1,0,0
 2025-07-08,O-,Red blood cells,1,1,0,0
 2025-07-08,O-,Platelets,0,0,0,0
 2025-07-08,O-,Plasma,2,2,0,0
@@ -17784,9 +17784,9 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-09,AB-,Platelets,0,0,0,0
 2025-07-09,AB-,Plasma,0,0,0,0
 2025-07-09,O+,Whole blood,2,2,0,0
-2025-07-09,O+,Red blood cells,5,5,0,0
+2025-07-09,O+,Red blood cells,6,6,0,0
 2025-07-09,O+,Platelets,2,2,0,0
-2025-07-09,O+,Plasma,0,0,0,0
+2025-07-09,O+,Plasma,1,1,0,0
 2025-07-09,O-,Whole blood,0,0,0,0
 2025-07-09,O-,Red blood cells,0,0,0,0
 2025-07-09,O-,Platelets,1,1,0,0
@@ -17847,8 +17847,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-11,AB-,Red blood cells,0,0,0,0
 2025-07-11,AB-,Platelets,0,0,0,0
 2025-07-11,AB-,Plasma,0,0,0,0
-2025-07-11,O+,Whole blood,2,2,0,0
-2025-07-11,O+,Red blood cells,6,6,0,0
+2025-07-11,O+,Whole blood,3,3,0,0
+2025-07-11,O+,Red blood cells,7,7,0,0
 2025-07-11,O+,Platelets,3,3,0,0
 2025-07-11,O+,Plasma,1,1,0,0
 2025-07-11,O-,Whole blood,0,0,0,0
@@ -18008,11 +18008,11 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-16,AB-,Platelets,0,0,0,0
 2025-07-16,AB-,Plasma,0,0,0,0
 2025-07-16,O+,Whole blood,6,6,0,0
-2025-07-16,O+,Red blood cells,6,6,0,0
+2025-07-16,O+,Red blood cells,7,7,0,0
 2025-07-16,O+,Platelets,1,1,0,0
 2025-07-16,O+,Plasma,0,0,0,0
 2025-07-16,O-,Whole blood,0,0,0,0
-2025-07-16,O-,Red blood cells,1,1,0,0
+2025-07-16,O-,Red blood cells,2,2,0,0
 2025-07-16,O-,Platelets,0,0,0,0
 2025-07-16,O-,Plasma,1,1,0,0
 2025-07-17,A+,Whole blood,0,0,0,0
@@ -18103,7 +18103,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-19,AB-,Red blood cells,0,0,0,0
 2025-07-19,AB-,Platelets,0,0,0,0
 2025-07-19,AB-,Plasma,0,0,0,0
-2025-07-19,O+,Whole blood,2,2,0,0
+2025-07-19,O+,Whole blood,3,3,0,0
 2025-07-19,O+,Red blood cells,2,2,0,0
 2025-07-19,O+,Platelets,1,1,0,0
 2025-07-19,O+,Plasma,1,1,0,0
@@ -18112,7 +18112,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-19,O-,Platelets,0,0,0,0
 2025-07-19,O-,Plasma,0,0,0,0
 2025-07-20,A+,Whole blood,3,3,0,0
-2025-07-20,A+,Red blood cells,7,7,0,0
+2025-07-20,A+,Red blood cells,8,8,0,0
 2025-07-20,A+,Platelets,1,1,0,0
 2025-07-20,A+,Plasma,0,0,0,0
 2025-07-20,A-,Whole blood,0,0,0,0
@@ -18215,7 +18215,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-23,A-,Red blood cells,1,1,0,0
 2025-07-23,A-,Platelets,0,0,0,0
 2025-07-23,A-,Plasma,0,0,0,0
-2025-07-23,B+,Whole blood,3,3,0,0
+2025-07-23,B+,Whole blood,4,4,0,0
 2025-07-23,B+,Red blood cells,2,2,0,0
 2025-07-23,B+,Platelets,0,0,0,0
 2025-07-23,B+,Plasma,3,3,0,0
@@ -18263,7 +18263,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-24,AB-,Red blood cells,0,0,0,0
 2025-07-24,AB-,Platelets,0,0,0,0
 2025-07-24,AB-,Plasma,0,0,0,0
-2025-07-24,O+,Whole blood,3,3,0,0
+2025-07-24,O+,Whole blood,4,4,0,0
 2025-07-24,O+,Red blood cells,6,6,0,0
 2025-07-24,O+,Platelets,2,2,0,0
 2025-07-24,O+,Plasma,2,2,0,0
@@ -18295,7 +18295,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-25,AB-,Red blood cells,2,2,0,0
 2025-07-25,AB-,Platelets,0,0,0,0
 2025-07-25,AB-,Plasma,0,0,0,0
-2025-07-25,O+,Whole blood,4,4,0,0
+2025-07-25,O+,Whole blood,5,5,0,0
 2025-07-25,O+,Red blood cells,12,12,0,0
 2025-07-25,O+,Platelets,0,0,0,0
 2025-07-25,O+,Plasma,0,0,0,0
@@ -18391,7 +18391,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-28,AB-,Red blood cells,0,0,0,0
 2025-07-28,AB-,Platelets,0,0,0,0
 2025-07-28,AB-,Plasma,0,0,0,0
-2025-07-28,O+,Whole blood,4,4,0,0
+2025-07-28,O+,Whole blood,5,5,0,0
 2025-07-28,O+,Red blood cells,15,15,0,0
 2025-07-28,O+,Platelets,1,1,0,0
 2025-07-28,O+,Plasma,0,0,0,0
@@ -18467,7 +18467,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-07-31,A+,Red blood cells,9,9,0,0
 2025-07-31,A+,Platelets,1,1,0,0
 2025-07-31,A+,Plasma,1,1,0,0
-2025-07-31,A-,Whole blood,0,0,0,0
+2025-07-31,A-,Whole blood,1,1,0,0
 2025-07-31,A-,Red blood cells,0,0,0,0
 2025-07-31,A-,Platelets,0,0,0,0
 2025-07-31,A-,Plasma,0,0,0,0
@@ -18519,7 +18519,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-01,AB-,Red blood cells,0,0,0,0
 2025-08-01,AB-,Platelets,0,0,0,0
 2025-08-01,AB-,Plasma,0,0,0,0
-2025-08-01,O+,Whole blood,4,4,0,0
+2025-08-01,O+,Whole blood,5,5,0,0
 2025-08-01,O+,Red blood cells,8,8,0,0
 2025-08-01,O+,Platelets,4,4,0,0
 2025-08-01,O+,Plasma,0,0,0,0
@@ -18692,7 +18692,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-07,A+,Platelets,2,2,0,0
 2025-08-07,A+,Plasma,1,1,0,0
 2025-08-07,A-,Whole blood,0,0,0,0
-2025-08-07,A-,Red blood cells,3,3,0,0
+2025-08-07,A-,Red blood cells,4,4,0,0
 2025-08-07,A-,Platelets,1,1,0,0
 2025-08-07,A-,Plasma,0,0,0,0
 2025-08-07,B+,Whole blood,1,1,0,0
@@ -18711,7 +18711,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-07,AB-,Red blood cells,0,0,0,0
 2025-08-07,AB-,Platelets,0,0,0,0
 2025-08-07,AB-,Plasma,0,0,0,0
-2025-08-07,O+,Whole blood,1,1,0,0
+2025-08-07,O+,Whole blood,2,2,0,0
 2025-08-07,O+,Red blood cells,14,14,0,0
 2025-08-07,O+,Platelets,6,6,0,0
 2025-08-07,O+,Plasma,1,1,0,0
@@ -18751,7 +18751,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-08,O-,Red blood cells,3,1,2,1
 2025-08-08,O-,Platelets,1,1,0,0
 2025-08-08,O-,Plasma,2,2,0,0
-2025-08-09,A+,Whole blood,5,5,0,0
+2025-08-09,A+,Whole blood,6,6,0,0
 2025-08-09,A+,Red blood cells,6,6,0,0
 2025-08-09,A+,Platelets,1,1,0,0
 2025-08-09,A+,Plasma,4,4,0,0
@@ -18776,7 +18776,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-09,AB-,Platelets,0,0,0,0
 2025-08-09,AB-,Plasma,0,0,0,0
 2025-08-09,O+,Whole blood,6,6,0,0
-2025-08-09,O+,Red blood cells,3,3,0,0
+2025-08-09,O+,Red blood cells,4,4,0,0
 2025-08-09,O+,Platelets,2,2,0,0
 2025-08-09,O+,Plasma,2,2,0,0
 2025-08-09,O-,Whole blood,0,0,0,0
@@ -18848,7 +18848,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-11,O-,Platelets,1,1,0,0
 2025-08-11,O-,Plasma,0,0,0,0
 2025-08-12,A+,Whole blood,0,0,0,0
-2025-08-12,A+,Red blood cells,6,5,1,1
+2025-08-12,A+,Red blood cells,7,6,1,1
 2025-08-12,A+,Platelets,6,3,3,1
 2025-08-12,A+,Plasma,5,3,2,1
 2025-08-12,A-,Whole blood,0,0,0,0
@@ -19207,7 +19207,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-23,A-,Red blood cells,0,0,0,0
 2025-08-23,A-,Platelets,0,0,0,0
 2025-08-23,A-,Plasma,0,0,0,0
-2025-08-23,B+,Whole blood,1,1,0,0
+2025-08-23,B+,Whole blood,2,2,0,0
 2025-08-23,B+,Red blood cells,1,1,0,0
 2025-08-23,B+,Platelets,1,1,0,0
 2025-08-23,B+,Plasma,0,0,0,0
@@ -19320,7 +19320,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-26,AB-,Platelets,0,0,0,0
 2025-08-26,AB-,Plasma,1,1,0,0
 2025-08-26,O+,Whole blood,3,3,0,0
-2025-08-26,O+,Red blood cells,9,9,0,0
+2025-08-26,O+,Red blood cells,10,10,0,0
 2025-08-26,O+,Platelets,2,1,1,1
 2025-08-26,O+,Plasma,2,2,0,0
 2025-08-26,O-,Whole blood,1,1,0,0
@@ -19361,7 +19361,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-27,O-,Plasma,0,0,0,0
 2025-08-28,A+,Whole blood,3,2,1,1
 2025-08-28,A+,Red blood cells,4,4,0,0
-2025-08-28,A+,Platelets,0,0,0,0
+2025-08-28,A+,Platelets,1,1,0,0
 2025-08-28,A+,Plasma,0,0,0,0
 2025-08-28,A-,Whole blood,1,1,0,0
 2025-08-28,A-,Red blood cells,0,0,0,0
@@ -19395,7 +19395,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-08-29,A+,Red blood cells,5,5,0,0
 2025-08-29,A+,Platelets,0,0,0,0
 2025-08-29,A+,Plasma,0,0,0,0
-2025-08-29,A-,Whole blood,0,0,0,0
+2025-08-29,A-,Whole blood,1,1,0,0
 2025-08-29,A-,Red blood cells,1,1,0,0
 2025-08-29,A-,Platelets,0,0,0,0
 2025-08-29,A-,Plasma,0,0,0,0
@@ -19575,7 +19575,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-03,AB-,Red blood cells,1,1,0,0
 2025-09-03,AB-,Platelets,0,0,0,0
 2025-09-03,AB-,Plasma,0,0,0,0
-2025-09-03,O+,Whole blood,0,0,0,0
+2025-09-03,O+,Whole blood,1,1,0,0
 2025-09-03,O+,Red blood cells,11,11,0,0
 2025-09-03,O+,Platelets,2,2,0,0
 2025-09-03,O+,Plasma,0,0,0,0
@@ -19592,7 +19592,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-04,A-,Platelets,0,0,0,0
 2025-09-04,A-,Plasma,1,1,0,0
 2025-09-04,B+,Whole blood,2,2,0,0
-2025-09-04,B+,Red blood cells,3,3,0,0
+2025-09-04,B+,Red blood cells,4,4,0,0
 2025-09-04,B+,Platelets,1,1,0,0
 2025-09-04,B+,Plasma,1,1,0,0
 2025-09-04,B-,Whole blood,0,0,0,0
@@ -19607,10 +19607,10 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-04,AB-,Red blood cells,1,1,0,0
 2025-09-04,AB-,Platelets,1,1,0,0
 2025-09-04,AB-,Plasma,1,1,0,0
-2025-09-04,O+,Whole blood,5,5,0,0
+2025-09-04,O+,Whole blood,7,7,0,0
 2025-09-04,O+,Red blood cells,10,10,0,0
 2025-09-04,O+,Platelets,7,7,0,0
-2025-09-04,O+,Plasma,0,0,0,0
+2025-09-04,O+,Plasma,1,1,0,0
 2025-09-04,O-,Whole blood,2,0,2,1
 2025-09-04,O-,Red blood cells,0,0,0,0
 2025-09-04,O-,Platelets,1,1,0,0
@@ -19704,7 +19704,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-07,AB-,Platelets,0,0,0,0
 2025-09-07,AB-,Plasma,0,0,0,0
 2025-09-07,O+,Whole blood,5,5,0,0
-2025-09-07,O+,Red blood cells,5,5,0,0
+2025-09-07,O+,Red blood cells,6,6,0,0
 2025-09-07,O+,Platelets,1,1,0,0
 2025-09-07,O+,Plasma,2,2,0,0
 2025-09-07,O-,Whole blood,1,0,1,1
@@ -19753,7 +19753,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-09,A-,Plasma,0,0,0,0
 2025-09-09,B+,Whole blood,2,2,0,0
 2025-09-09,B+,Red blood cells,7,7,0,0
-2025-09-09,B+,Platelets,0,0,0,0
+2025-09-09,B+,Platelets,1,1,0,0
 2025-09-09,B+,Plasma,1,1,0,0
 2025-09-09,B-,Whole blood,0,0,0,0
 2025-09-09,B-,Red blood cells,0,0,0,0
@@ -19807,7 +19807,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-10,O-,Red blood cells,2,1,1,1
 2025-09-10,O-,Platelets,0,0,0,0
 2025-09-10,O-,Plasma,0,0,0,0
-2025-09-11,A+,Whole blood,1,1,0,0
+2025-09-11,A+,Whole blood,2,2,0,0
 2025-09-11,A+,Red blood cells,0,0,0,0
 2025-09-11,A+,Platelets,0,0,0,0
 2025-09-11,A+,Plasma,2,2,0,0
@@ -19851,7 +19851,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-12,B+,Red blood cells,1,1,0,0
 2025-09-12,B+,Platelets,1,1,0,0
 2025-09-12,B+,Plasma,2,2,0,0
-2025-09-12,B-,Whole blood,0,0,0,0
+2025-09-12,B-,Whole blood,1,1,0,0
 2025-09-12,B-,Red blood cells,0,0,0,0
 2025-09-12,B-,Platelets,0,0,0,0
 2025-09-12,B-,Plasma,0,0,0,0
@@ -19914,7 +19914,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-14,B+,Whole blood,1,1,0,0
 2025-09-14,B+,Red blood cells,2,2,0,0
 2025-09-14,B+,Platelets,1,1,0,0
-2025-09-14,B+,Plasma,0,0,0,0
+2025-09-14,B+,Plasma,1,1,0,0
 2025-09-14,B-,Whole blood,1,1,0,0
 2025-09-14,B-,Red blood cells,0,0,0,0
 2025-09-14,B-,Platelets,0,0,0,0
@@ -19992,7 +19992,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-16,AB-,Platelets,0,0,0,0
 2025-09-16,AB-,Plasma,0,0,0,0
 2025-09-16,O+,Whole blood,2,2,0,0
-2025-09-16,O+,Red blood cells,6,6,0,0
+2025-09-16,O+,Red blood cells,7,7,0,0
 2025-09-16,O+,Platelets,2,2,0,0
 2025-09-16,O+,Plasma,2,2,0,0
 2025-09-16,O-,Whole blood,0,0,0,0
@@ -20131,7 +20131,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-21,A+,Red blood cells,0,0,0,0
 2025-09-21,A+,Platelets,0,0,0,0
 2025-09-21,A+,Plasma,0,0,0,0
-2025-09-21,A-,Whole blood,0,0,0,0
+2025-09-21,A-,Whole blood,1,1,0,0
 2025-09-21,A-,Red blood cells,0,0,0,0
 2025-09-21,A-,Platelets,0,0,0,0
 2025-09-21,A-,Plasma,0,0,0,0
@@ -20156,7 +20156,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-21,O+,Platelets,2,2,0,0
 2025-09-21,O+,Plasma,0,0,0,0
 2025-09-21,O-,Whole blood,0,0,0,0
-2025-09-21,O-,Red blood cells,0,0,0,0
+2025-09-21,O-,Red blood cells,1,1,0,0
 2025-09-21,O-,Platelets,0,0,0,0
 2025-09-21,O-,Plasma,0,0,0,0
 2025-09-22,A+,Whole blood,2,2,0,0
@@ -20198,7 +20198,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-23,A-,Whole blood,1,1,0,0
 2025-09-23,A-,Red blood cells,1,1,0,0
 2025-09-23,A-,Platelets,1,0,1,1
-2025-09-23,A-,Plasma,0,0,0,0
+2025-09-23,A-,Plasma,1,1,0,0
 2025-09-23,B+,Whole blood,2,2,0,0
 2025-09-23,B+,Red blood cells,7,7,0,0
 2025-09-23,B+,Platelets,1,1,0,0
@@ -20216,7 +20216,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-23,AB-,Platelets,0,0,0,0
 2025-09-23,AB-,Plasma,0,0,0,0
 2025-09-23,O+,Whole blood,1,1,0,0
-2025-09-23,O+,Red blood cells,6,6,0,0
+2025-09-23,O+,Red blood cells,7,7,0,0
 2025-09-23,O+,Platelets,4,4,0,0
 2025-09-23,O+,Plasma,2,2,0,0
 2025-09-23,O-,Whole blood,0,0,0,0
@@ -20290,7 +20290,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-09-26,A+,Whole blood,3,3,0,0
 2025-09-26,A+,Red blood cells,1,1,0,0
 2025-09-26,A+,Platelets,0,0,0,0
-2025-09-26,A+,Plasma,2,2,0,0
+2025-09-26,A+,Plasma,3,3,0,0
 2025-09-26,A-,Whole blood,1,1,0,0
 2025-09-26,A-,Red blood cells,0,0,0,0
 2025-09-26,A-,Platelets,1,0,1,1
@@ -20548,7 +20548,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-04,A+,Platelets,0,0,0,0
 2025-10-04,A+,Plasma,0,0,0,0
 2025-10-04,A-,Whole blood,0,0,0,0
-2025-10-04,A-,Red blood cells,0,0,0,0
+2025-10-04,A-,Red blood cells,1,1,0,0
 2025-10-04,A-,Platelets,0,0,0,0
 2025-10-04,A-,Plasma,0,0,0,0
 2025-10-04,B+,Whole blood,0,0,0,0
@@ -20579,7 +20579,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-05,A+,Red blood cells,0,0,0,0
 2025-10-05,A+,Platelets,1,1,0,0
 2025-10-05,A+,Plasma,0,0,0,0
-2025-10-05,A-,Whole blood,0,0,0,0
+2025-10-05,A-,Whole blood,1,1,0,0
 2025-10-05,A-,Red blood cells,0,0,0,0
 2025-10-05,A-,Platelets,0,0,0,0
 2025-10-05,A-,Plasma,0,0,0,0
@@ -20599,7 +20599,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-05,AB-,Red blood cells,0,0,0,0
 2025-10-05,AB-,Platelets,0,0,0,0
 2025-10-05,AB-,Plasma,0,0,0,0
-2025-10-05,O+,Whole blood,1,1,0,0
+2025-10-05,O+,Whole blood,2,2,0,0
 2025-10-05,O+,Red blood cells,6,6,0,0
 2025-10-05,O+,Platelets,1,1,0,0
 2025-10-05,O+,Plasma,0,0,0,0
@@ -20648,7 +20648,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-07,A-,Platelets,1,1,0,0
 2025-10-07,A-,Plasma,0,0,0,0
 2025-10-07,B+,Whole blood,0,0,0,0
-2025-10-07,B+,Red blood cells,5,5,0,0
+2025-10-07,B+,Red blood cells,6,6,0,0
 2025-10-07,B+,Platelets,2,2,0,0
 2025-10-07,B+,Plasma,2,2,0,0
 2025-10-07,B-,Whole blood,1,1,0,0
@@ -20728,7 +20728,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-09,AB-,Platelets,0,0,0,0
 2025-10-09,AB-,Plasma,0,0,0,0
 2025-10-09,O+,Whole blood,4,4,0,0
-2025-10-09,O+,Red blood cells,15,15,0,0
+2025-10-09,O+,Red blood cells,16,16,0,0
 2025-10-09,O+,Platelets,2,2,0,0
 2025-10-09,O+,Plasma,3,3,0,0
 2025-10-09,O-,Whole blood,1,1,0,0
@@ -20740,9 +20740,9 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-10,A+,Platelets,1,1,0,0
 2025-10-10,A+,Plasma,2,2,0,0
 2025-10-10,A-,Whole blood,0,0,0,0
-2025-10-10,A-,Red blood cells,3,3,0,0
+2025-10-10,A-,Red blood cells,4,4,0,0
 2025-10-10,A-,Platelets,1,1,0,0
-2025-10-10,A-,Plasma,0,0,0,0
+2025-10-10,A-,Plasma,1,1,0,0
 2025-10-10,B+,Whole blood,1,1,0,0
 2025-10-10,B+,Red blood cells,4,4,0,0
 2025-10-10,B+,Platelets,5,4,1,1
@@ -20759,7 +20759,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-10,AB-,Red blood cells,0,0,0,0
 2025-10-10,AB-,Platelets,1,1,0,0
 2025-10-10,AB-,Plasma,0,0,0,0
-2025-10-10,O+,Whole blood,6,6,0,0
+2025-10-10,O+,Whole blood,7,7,0,0
 2025-10-10,O+,Red blood cells,6,6,0,0
 2025-10-10,O+,Platelets,0,0,0,0
 2025-10-10,O+,Plasma,1,1,0,0
@@ -20824,7 +20824,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-12,AB-,Platelets,0,0,0,0
 2025-10-12,AB-,Plasma,0,0,0,0
 2025-10-12,O+,Whole blood,5,5,0,0
-2025-10-12,O+,Red blood cells,7,7,0,0
+2025-10-12,O+,Red blood cells,8,8,0,0
 2025-10-12,O+,Platelets,6,6,0,0
 2025-10-12,O+,Plasma,3,3,0,0
 2025-10-12,O-,Whole blood,1,1,0,0
@@ -20832,7 +20832,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-12,O-,Platelets,1,1,0,0
 2025-10-12,O-,Plasma,0,0,0,0
 2025-10-13,A+,Whole blood,1,1,0,0
-2025-10-13,A+,Red blood cells,3,3,0,0
+2025-10-13,A+,Red blood cells,4,4,0,0
 2025-10-13,A+,Platelets,1,1,0,0
 2025-10-13,A+,Plasma,0,0,0,0
 2025-10-13,A-,Whole blood,1,1,0,0
@@ -20887,9 +20887,9 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-14,AB-,Red blood cells,0,0,0,0
 2025-10-14,AB-,Platelets,0,0,0,0
 2025-10-14,AB-,Plasma,0,0,0,0
-2025-10-14,O+,Whole blood,2,2,0,0
+2025-10-14,O+,Whole blood,3,3,0,0
 2025-10-14,O+,Red blood cells,4,4,0,0
-2025-10-14,O+,Platelets,4,4,0,0
+2025-10-14,O+,Platelets,5,5,0,0
 2025-10-14,O+,Plasma,7,3,4,1
 2025-10-14,O-,Whole blood,0,0,0,0
 2025-10-14,O-,Red blood cells,0,0,0,0
@@ -20920,7 +20920,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-15,AB-,Platelets,0,0,0,0
 2025-10-15,AB-,Plasma,0,0,0,0
 2025-10-15,O+,Whole blood,1,1,0,0
-2025-10-15,O+,Red blood cells,5,5,0,0
+2025-10-15,O+,Red blood cells,6,6,0,0
 2025-10-15,O+,Platelets,1,1,0,0
 2025-10-15,O+,Plasma,1,1,0,0
 2025-10-15,O-,Whole blood,2,2,0,0
@@ -20943,7 +20943,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-16,B-,Red blood cells,1,1,0,0
 2025-10-16,B-,Platelets,0,0,0,0
 2025-10-16,B-,Plasma,0,0,0,0
-2025-10-16,AB+,Whole blood,1,1,0,0
+2025-10-16,AB+,Whole blood,2,2,0,0
 2025-10-16,AB+,Red blood cells,1,1,0,0
 2025-10-16,AB+,Platelets,0,0,0,0
 2025-10-16,AB+,Plasma,0,0,0,0
@@ -20951,8 +20951,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-16,AB-,Red blood cells,0,0,0,0
 2025-10-16,AB-,Platelets,0,0,0,0
 2025-10-16,AB-,Plasma,0,0,0,0
-2025-10-16,O+,Whole blood,11,11,0,0
-2025-10-16,O+,Red blood cells,4,4,0,0
+2025-10-16,O+,Whole blood,12,12,0,0
+2025-10-16,O+,Red blood cells,5,5,0,0
 2025-10-16,O+,Platelets,5,4,1,1
 2025-10-16,O+,Plasma,0,0,0,0
 2025-10-16,O-,Whole blood,0,0,0,0
@@ -21024,7 +21024,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-18,O-,Platelets,0,0,0,0
 2025-10-18,O-,Plasma,0,0,0,0
 2025-10-19,A+,Whole blood,5,5,0,0
-2025-10-19,A+,Red blood cells,4,4,0,0
+2025-10-19,A+,Red blood cells,5,5,0,0
 2025-10-19,A+,Platelets,2,0,2,1
 2025-10-19,A+,Plasma,1,1,0,0
 2025-10-19,A-,Whole blood,1,1,0,0
@@ -21048,7 +21048,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-19,AB-,Platelets,0,0,0,0
 2025-10-19,AB-,Plasma,0,0,0,0
 2025-10-19,O+,Whole blood,4,4,0,0
-2025-10-19,O+,Red blood cells,6,6,0,0
+2025-10-19,O+,Red blood cells,7,7,0,0
 2025-10-19,O+,Platelets,1,1,0,0
 2025-10-19,O+,Plasma,0,0,0,0
 2025-10-19,O-,Whole blood,0,0,0,0
@@ -21059,7 +21059,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-20,A+,Red blood cells,3,3,0,0
 2025-10-20,A+,Platelets,3,3,0,0
 2025-10-20,A+,Plasma,0,0,0,0
-2025-10-20,A-,Whole blood,0,0,0,0
+2025-10-20,A-,Whole blood,1,1,0,0
 2025-10-20,A-,Red blood cells,3,3,0,0
 2025-10-20,A-,Platelets,0,0,0,0
 2025-10-20,A-,Plasma,0,0,0,0
@@ -21208,7 +21208,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-24,AB-,Platelets,0,0,0,0
 2025-10-24,AB-,Plasma,0,0,0,0
 2025-10-24,O+,Whole blood,4,4,0,0
-2025-10-24,O+,Red blood cells,9,9,0,0
+2025-10-24,O+,Red blood cells,10,10,0,0
 2025-10-24,O+,Platelets,3,3,0,0
 2025-10-24,O+,Plasma,4,4,0,0
 2025-10-24,O-,Whole blood,2,2,0,0
@@ -21241,7 +21241,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-25,AB-,Plasma,0,0,0,0
 2025-10-25,O+,Whole blood,2,2,0,0
 2025-10-25,O+,Red blood cells,3,3,0,0
-2025-10-25,O+,Platelets,0,0,0,0
+2025-10-25,O+,Platelets,1,1,0,0
 2025-10-25,O+,Plasma,3,3,0,0
 2025-10-25,O-,Whole blood,0,0,0,0
 2025-10-25,O-,Red blood cells,0,0,0,0
@@ -21303,7 +21303,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-10-27,AB-,Red blood cells,0,0,0,0
 2025-10-27,AB-,Platelets,0,0,0,0
 2025-10-27,AB-,Plasma,0,0,0,0
-2025-10-27,O+,Whole blood,5,5,0,0
+2025-10-27,O+,Whole blood,6,6,0,0
 2025-10-27,O+,Red blood cells,5,5,0,0
 2025-10-27,O+,Platelets,5,5,0,0
 2025-10-27,O+,Plasma,2,2,0,0
@@ -21495,7 +21495,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-02,AB-,Red blood cells,0,0,0,0
 2025-11-02,AB-,Platelets,0,0,0,0
 2025-11-02,AB-,Plasma,0,0,0,0
-2025-11-02,O+,Whole blood,3,3,0,0
+2025-11-02,O+,Whole blood,4,4,0,0
 2025-11-02,O+,Red blood cells,2,2,0,0
 2025-11-02,O+,Platelets,2,2,0,0
 2025-11-02,O+,Plasma,1,1,0,0
@@ -21592,7 +21592,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-05,AB-,Platelets,0,0,0,0
 2025-11-05,AB-,Plasma,0,0,0,0
 2025-11-05,O+,Whole blood,3,3,0,0
-2025-11-05,O+,Red blood cells,11,11,0,0
+2025-11-05,O+,Red blood cells,12,12,0,0
 2025-11-05,O+,Platelets,1,1,0,0
 2025-11-05,O+,Plasma,3,3,0,0
 2025-11-05,O-,Whole blood,1,1,0,0
@@ -21608,7 +21608,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-06,A-,Platelets,0,0,0,0
 2025-11-06,A-,Plasma,0,0,0,0
 2025-11-06,B+,Whole blood,2,2,0,0
-2025-11-06,B+,Red blood cells,6,6,0,0
+2025-11-06,B+,Red blood cells,7,7,0,0
 2025-11-06,B+,Platelets,1,1,0,0
 2025-11-06,B+,Plasma,1,1,0,0
 2025-11-06,B-,Whole blood,1,1,0,0
@@ -21660,11 +21660,11 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-07,O+,Platelets,6,6,0,0
 2025-11-07,O+,Plasma,1,1,0,0
 2025-11-07,O-,Whole blood,0,0,0,0
-2025-11-07,O-,Red blood cells,1,1,0,0
+2025-11-07,O-,Red blood cells,2,2,0,0
 2025-11-07,O-,Platelets,2,1,1,1
 2025-11-07,O-,Plasma,0,0,0,0
 2025-11-08,A+,Whole blood,1,1,0,0
-2025-11-08,A+,Red blood cells,0,0,0,0
+2025-11-08,A+,Red blood cells,1,1,0,0
 2025-11-08,A+,Platelets,0,0,0,0
 2025-11-08,A+,Plasma,2,2,0,0
 2025-11-08,A-,Whole blood,0,0,0,0
@@ -21847,8 +21847,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-13,AB-,Red blood cells,1,1,0,0
 2025-11-13,AB-,Platelets,1,0,1,1
 2025-11-13,AB-,Plasma,0,0,0,0
-2025-11-13,O+,Whole blood,4,4,0,0
-2025-11-13,O+,Red blood cells,5,5,0,0
+2025-11-13,O+,Whole blood,5,5,0,0
+2025-11-13,O+,Red blood cells,6,6,0,0
 2025-11-13,O+,Platelets,0,0,0,0
 2025-11-13,O+,Plasma,3,3,0,0
 2025-11-13,O-,Whole blood,0,0,0,0
@@ -21879,7 +21879,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-14,AB-,Red blood cells,0,0,0,0
 2025-11-14,AB-,Platelets,0,0,0,0
 2025-11-14,AB-,Plasma,0,0,0,0
-2025-11-14,O+,Whole blood,4,4,0,0
+2025-11-14,O+,Whole blood,5,5,0,0
 2025-11-14,O+,Red blood cells,5,5,0,0
 2025-11-14,O+,Platelets,7,7,0,0
 2025-11-14,O+,Plasma,1,1,0,0
@@ -21911,7 +21911,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-15,AB-,Red blood cells,1,1,0,0
 2025-11-15,AB-,Platelets,0,0,0,0
 2025-11-15,AB-,Plasma,0,0,0,0
-2025-11-15,O+,Whole blood,2,2,0,0
+2025-11-15,O+,Whole blood,3,3,0,0
 2025-11-15,O+,Red blood cells,3,3,0,0
 2025-11-15,O+,Platelets,1,1,0,0
 2025-11-15,O+,Plasma,0,0,0,0
@@ -21943,7 +21943,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-16,AB-,Red blood cells,0,0,0,0
 2025-11-16,AB-,Platelets,0,0,0,0
 2025-11-16,AB-,Plasma,0,0,0,0
-2025-11-16,O+,Whole blood,1,1,0,0
+2025-11-16,O+,Whole blood,2,2,0,0
 2025-11-16,O+,Red blood cells,3,3,0,0
 2025-11-16,O+,Platelets,3,3,0,0
 2025-11-16,O+,Plasma,0,0,0,0
@@ -21979,7 +21979,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-17,O+,Red blood cells,7,7,0,0
 2025-11-17,O+,Platelets,1,1,0,0
 2025-11-17,O+,Plasma,2,2,0,0
-2025-11-17,O-,Whole blood,0,0,0,0
+2025-11-17,O-,Whole blood,1,1,0,0
 2025-11-17,O-,Red blood cells,0,0,0,0
 2025-11-17,O-,Platelets,0,0,0,0
 2025-11-17,O-,Plasma,0,0,0,0
@@ -22007,13 +22007,13 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-18,AB-,Red blood cells,2,2,0,0
 2025-11-18,AB-,Platelets,0,0,0,0
 2025-11-18,AB-,Plasma,0,0,0,0
-2025-11-18,O+,Whole blood,2,2,0,0
+2025-11-18,O+,Whole blood,3,3,0,0
 2025-11-18,O+,Red blood cells,4,4,0,0
 2025-11-18,O+,Platelets,1,1,0,0
 2025-11-18,O+,Plasma,1,1,0,0
 2025-11-18,O-,Whole blood,0,0,0,0
 2025-11-18,O-,Red blood cells,0,0,0,0
-2025-11-18,O-,Platelets,0,0,0,0
+2025-11-18,O-,Platelets,1,1,0,0
 2025-11-18,O-,Plasma,0,0,0,0
 2025-11-19,A+,Whole blood,2,2,0,0
 2025-11-19,A+,Red blood cells,1,1,0,0
@@ -22071,7 +22071,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-20,AB-,Red blood cells,0,0,0,0
 2025-11-20,AB-,Platelets,0,0,0,0
 2025-11-20,AB-,Plasma,0,0,0,0
-2025-11-20,O+,Whole blood,3,3,0,0
+2025-11-20,O+,Whole blood,4,4,0,0
 2025-11-20,O+,Red blood cells,7,7,0,0
 2025-11-20,O+,Platelets,1,1,0,0
 2025-11-20,O+,Plasma,1,1,0,0
@@ -22103,7 +22103,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-21,AB-,Red blood cells,0,0,0,0
 2025-11-21,AB-,Platelets,0,0,0,0
 2025-11-21,AB-,Plasma,1,1,0,0
-2025-11-21,O+,Whole blood,4,4,0,0
+2025-11-21,O+,Whole blood,5,5,0,0
 2025-11-21,O+,Red blood cells,5,5,0,0
 2025-11-21,O+,Platelets,2,2,0,0
 2025-11-21,O+,Plasma,0,0,0,0
@@ -22112,7 +22112,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-21,O-,Platelets,1,0,1,1
 2025-11-21,O-,Plasma,0,0,0,0
 2025-11-22,A+,Whole blood,4,4,0,0
-2025-11-22,A+,Red blood cells,2,2,0,0
+2025-11-22,A+,Red blood cells,3,3,0,0
 2025-11-22,A+,Platelets,1,1,0,0
 2025-11-22,A+,Plasma,1,1,0,0
 2025-11-22,A-,Whole blood,0,0,0,0
@@ -22168,7 +22168,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-23,AB-,Platelets,0,0,0,0
 2025-11-23,AB-,Plasma,0,0,0,0
 2025-11-23,O+,Whole blood,0,0,0,0
-2025-11-23,O+,Red blood cells,0,0,0,0
+2025-11-23,O+,Red blood cells,1,1,0,0
 2025-11-23,O+,Platelets,0,0,0,0
 2025-11-23,O+,Plasma,1,1,0,0
 2025-11-23,O-,Whole blood,0,0,0,0
@@ -22179,7 +22179,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-24,A+,Red blood cells,1,1,0,0
 2025-11-24,A+,Platelets,1,1,0,0
 2025-11-24,A+,Plasma,0,0,0,0
-2025-11-24,A-,Whole blood,0,0,0,0
+2025-11-24,A-,Whole blood,1,1,0,0
 2025-11-24,A-,Red blood cells,0,0,0,0
 2025-11-24,A-,Platelets,1,1,0,0
 2025-11-24,A-,Plasma,0,0,0,0
@@ -22207,7 +22207,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-24,O-,Red blood cells,0,0,0,0
 2025-11-24,O-,Platelets,1,1,0,0
 2025-11-24,O-,Plasma,0,0,0,0
-2025-11-25,A+,Whole blood,5,5,0,0
+2025-11-25,A+,Whole blood,6,6,0,0
 2025-11-25,A+,Red blood cells,4,4,0,0
 2025-11-25,A+,Platelets,5,3,2,1
 2025-11-25,A+,Plasma,3,3,0,0
@@ -22272,7 +22272,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-26,O-,Platelets,1,1,0,0
 2025-11-26,O-,Plasma,0,0,0,0
 2025-11-27,A+,Whole blood,3,3,0,0
-2025-11-27,A+,Red blood cells,2,2,0,0
+2025-11-27,A+,Red blood cells,3,3,0,0
 2025-11-27,A+,Platelets,2,2,0,0
 2025-11-27,A+,Plasma,0,0,0,0
 2025-11-27,A-,Whole blood,2,2,0,0
@@ -22331,13 +22331,13 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-11-28,O+,Red blood cells,8,8,0,0
 2025-11-28,O+,Platelets,6,6,0,0
 2025-11-28,O+,Plasma,3,3,0,0
-2025-11-28,O-,Whole blood,0,0,0,0
+2025-11-28,O-,Whole blood,1,1,0,0
 2025-11-28,O-,Red blood cells,0,0,0,0
 2025-11-28,O-,Platelets,0,0,0,0
 2025-11-28,O-,Plasma,0,0,0,0
 2025-11-29,A+,Whole blood,3,3,0,0
 2025-11-29,A+,Red blood cells,2,2,0,0
-2025-11-29,A+,Platelets,1,0,1,1
+2025-11-29,A+,Platelets,2,1,1,1
 2025-11-29,A+,Plasma,0,0,0,0
 2025-11-29,A-,Whole blood,0,0,0,0
 2025-11-29,A-,Red blood cells,0,0,0,0
@@ -22423,7 +22423,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-01,AB-,Red blood cells,0,0,0,0
 2025-12-01,AB-,Platelets,0,0,0,0
 2025-12-01,AB-,Plasma,1,1,0,0
-2025-12-01,O+,Whole blood,9,9,0,0
+2025-12-01,O+,Whole blood,10,10,0,0
 2025-12-01,O+,Red blood cells,13,13,0,0
 2025-12-01,O+,Platelets,1,1,0,0
 2025-12-01,O+,Plasma,3,3,0,0
@@ -22448,7 +22448,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-02,B-,Platelets,0,0,0,0
 2025-12-02,B-,Plasma,0,0,0,0
 2025-12-02,AB+,Whole blood,0,0,0,0
-2025-12-02,AB+,Red blood cells,1,1,0,0
+2025-12-02,AB+,Red blood cells,2,2,0,0
 2025-12-02,AB+,Platelets,1,1,0,0
 2025-12-02,AB+,Plasma,2,0,2,1
 2025-12-02,AB-,Whole blood,0,0,0,0
@@ -22488,7 +22488,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-03,AB-,Platelets,1,0,1,1
 2025-12-03,AB-,Plasma,1,0,1,1
 2025-12-03,O+,Whole blood,2,2,0,0
-2025-12-03,O+,Red blood cells,11,11,0,0
+2025-12-03,O+,Red blood cells,12,12,0,0
 2025-12-03,O+,Platelets,1,1,0,0
 2025-12-03,O+,Plasma,3,3,0,0
 2025-12-03,O-,Whole blood,0,0,0,0
@@ -22553,7 +22553,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-05,AB-,Plasma,0,0,0,0
 2025-12-05,O+,Whole blood,5,5,0,0
 2025-12-05,O+,Red blood cells,9,9,0,0
-2025-12-05,O+,Platelets,3,3,0,0
+2025-12-05,O+,Platelets,4,4,0,0
 2025-12-05,O+,Plasma,2,2,0,0
 2025-12-05,O-,Whole blood,1,1,0,0
 2025-12-05,O-,Red blood cells,0,0,0,0
@@ -22583,7 +22583,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-06,AB-,Red blood cells,0,0,0,0
 2025-12-06,AB-,Platelets,1,1,0,0
 2025-12-06,AB-,Plasma,0,0,0,0
-2025-12-06,O+,Whole blood,4,4,0,0
+2025-12-06,O+,Whole blood,5,5,0,0
 2025-12-06,O+,Red blood cells,2,2,0,0
 2025-12-06,O+,Platelets,1,1,0,0
 2025-12-06,O+,Plasma,0,0,0,0
@@ -22603,7 +22603,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-07,B+,Red blood cells,1,1,0,0
 2025-12-07,B+,Platelets,1,1,0,0
 2025-12-07,B+,Plasma,0,0,0,0
-2025-12-07,B-,Whole blood,0,0,0,0
+2025-12-07,B-,Whole blood,1,1,0,0
 2025-12-07,B-,Red blood cells,0,0,0,0
 2025-12-07,B-,Platelets,0,0,0,0
 2025-12-07,B-,Plasma,0,0,0,0
@@ -22679,7 +22679,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-09,AB-,Red blood cells,0,0,0,0
 2025-12-09,AB-,Platelets,0,0,0,0
 2025-12-09,AB-,Plasma,0,0,0,0
-2025-12-09,O+,Whole blood,3,3,0,0
+2025-12-09,O+,Whole blood,4,4,0,0
 2025-12-09,O+,Red blood cells,5,5,0,0
 2025-12-09,O+,Platelets,3,3,0,0
 2025-12-09,O+,Plasma,0,0,0,0
@@ -22743,7 +22743,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-11,AB-,Red blood cells,0,0,0,0
 2025-12-11,AB-,Platelets,0,0,0,0
 2025-12-11,AB-,Plasma,0,0,0,0
-2025-12-11,O+,Whole blood,4,4,0,0
+2025-12-11,O+,Whole blood,5,5,0,0
 2025-12-11,O+,Red blood cells,2,2,0,0
 2025-12-11,O+,Platelets,4,4,0,0
 2025-12-11,O+,Plasma,0,0,0,0
@@ -23064,7 +23064,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-21,AB-,Platelets,0,0,0,0
 2025-12-21,AB-,Plasma,0,0,0,0
 2025-12-21,O+,Whole blood,3,3,0,0
-2025-12-21,O+,Red blood cells,0,0,0,0
+2025-12-21,O+,Red blood cells,1,1,0,0
 2025-12-21,O+,Platelets,2,2,0,0
 2025-12-21,O+,Plasma,3,3,0,0
 2025-12-21,O-,Whole blood,0,0,0,0
@@ -23076,7 +23076,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-22,A+,Platelets,4,3,1,1
 2025-12-22,A+,Plasma,1,1,0,0
 2025-12-22,A-,Whole blood,0,0,0,0
-2025-12-22,A-,Red blood cells,2,2,0,0
+2025-12-22,A-,Red blood cells,3,3,0,0
 2025-12-22,A-,Platelets,0,0,0,0
 2025-12-22,A-,Plasma,0,0,0,0
 2025-12-22,B+,Whole blood,5,5,0,0
@@ -23152,7 +23152,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-24,B-,Platelets,0,0,0,0
 2025-12-24,B-,Plasma,1,1,0,0
 2025-12-24,AB+,Whole blood,0,0,0,0
-2025-12-24,AB+,Red blood cells,7,2,5,1
+2025-12-24,AB+,Red blood cells,8,3,5,1
 2025-12-24,AB+,Platelets,0,0,0,0
 2025-12-24,AB+,Plasma,0,0,0,0
 2025-12-24,AB-,Whole blood,0,0,0,0
@@ -23212,7 +23212,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-26,B+,Platelets,0,0,0,0
 2025-12-26,B+,Plasma,2,2,0,0
 2025-12-26,B-,Whole blood,0,0,0,0
-2025-12-26,B-,Red blood cells,1,1,0,0
+2025-12-26,B-,Red blood cells,2,2,0,0
 2025-12-26,B-,Platelets,1,1,0,0
 2025-12-26,B-,Plasma,0,0,0,0
 2025-12-26,AB+,Whole blood,1,1,0,0
@@ -23224,7 +23224,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-26,AB-,Platelets,0,0,0,0
 2025-12-26,AB-,Plasma,0,0,0,0
 2025-12-26,O+,Whole blood,2,2,0,0
-2025-12-26,O+,Red blood cells,21,16,5,1
+2025-12-26,O+,Red blood cells,22,17,5,1
 2025-12-26,O+,Platelets,7,7,0,0
 2025-12-26,O+,Plasma,2,2,0,0
 2025-12-26,O-,Whole blood,1,1,0,0
@@ -23288,7 +23288,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-28,AB-,Platelets,0,0,0,0
 2025-12-28,AB-,Plasma,0,0,0,0
 2025-12-28,O+,Whole blood,1,1,0,0
-2025-12-28,O+,Red blood cells,4,4,0,0
+2025-12-28,O+,Red blood cells,6,6,0,0
 2025-12-28,O+,Platelets,2,2,0,0
 2025-12-28,O+,Plasma,2,2,0,0
 2025-12-28,O-,Whole blood,0,0,0,0
@@ -23296,7 +23296,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2025-12-28,O-,Platelets,0,0,0,0
 2025-12-28,O-,Plasma,0,0,0,0
 2025-12-29,A+,Whole blood,4,4,0,0
-2025-12-29,A+,Red blood cells,14,14,0,0
+2025-12-29,A+,Red blood cells,15,15,0,0
 2025-12-29,A+,Platelets,4,4,0,0
 2025-12-29,A+,Plasma,2,2,0,0
 2025-12-29,A-,Whole blood,0,0,0,0
@@ -23415,7 +23415,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-01,AB-,Red blood cells,0,0,0,0
 2026-01-01,AB-,Platelets,2,1,1,1
 2026-01-01,AB-,Plasma,1,1,0,0
-2026-01-01,O+,Whole blood,4,4,0,0
+2026-01-01,O+,Whole blood,5,5,0,0
 2026-01-01,O+,Red blood cells,10,10,0,0
 2026-01-01,O+,Platelets,2,2,0,0
 2026-01-01,O+,Plasma,0,0,0,0
@@ -23577,7 +23577,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-06,AB-,Plasma,0,0,0,0
 2026-01-06,O+,Whole blood,2,2,0,0
 2026-01-06,O+,Red blood cells,5,5,0,0
-2026-01-06,O+,Platelets,1,1,0,0
+2026-01-06,O+,Platelets,2,2,0,0
 2026-01-06,O+,Plasma,2,2,0,0
 2026-01-06,O-,Whole blood,0,0,0,0
 2026-01-06,O-,Red blood cells,0,0,0,0
@@ -23644,7 +23644,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-08,O+,Platelets,8,8,0,0
 2026-01-08,O+,Plasma,0,0,0,0
 2026-01-08,O-,Whole blood,0,0,0,0
-2026-01-08,O-,Red blood cells,1,1,0,0
+2026-01-08,O-,Red blood cells,2,2,0,0
 2026-01-08,O-,Platelets,1,0,1,1
 2026-01-08,O-,Plasma,0,0,0,0
 2026-01-09,A+,Whole blood,2,2,0,0
@@ -23704,7 +23704,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-10,AB-,Platelets,0,0,0,0
 2026-01-10,AB-,Plasma,0,0,0,0
 2026-01-10,O+,Whole blood,2,2,0,0
-2026-01-10,O+,Red blood cells,2,2,0,0
+2026-01-10,O+,Red blood cells,3,3,0,0
 2026-01-10,O+,Platelets,1,1,0,0
 2026-01-10,O+,Plasma,0,0,0,0
 2026-01-10,O-,Whole blood,0,0,0,0
@@ -23735,7 +23735,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-11,AB-,Red blood cells,0,0,0,0
 2026-01-11,AB-,Platelets,0,0,0,0
 2026-01-11,AB-,Plasma,0,0,0,0
-2026-01-11,O+,Whole blood,1,1,0,0
+2026-01-11,O+,Whole blood,2,2,0,0
 2026-01-11,O+,Red blood cells,2,2,0,0
 2026-01-11,O+,Platelets,1,1,0,0
 2026-01-11,O+,Plasma,1,1,0,0
@@ -23776,7 +23776,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-12,O-,Platelets,0,0,0,0
 2026-01-12,O-,Plasma,0,0,0,0
 2026-01-13,A+,Whole blood,1,1,0,0
-2026-01-13,A+,Red blood cells,6,6,0,0
+2026-01-13,A+,Red blood cells,7,7,0,0
 2026-01-13,A+,Platelets,0,0,0,0
 2026-01-13,A+,Plasma,1,1,0,0
 2026-01-13,A-,Whole blood,1,1,0,0
@@ -23959,12 +23959,12 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-18,AB-,Red blood cells,0,0,0,0
 2026-01-18,AB-,Platelets,0,0,0,0
 2026-01-18,AB-,Plasma,0,0,0,0
-2026-01-18,O+,Whole blood,1,1,0,0
+2026-01-18,O+,Whole blood,3,3,0,0
 2026-01-18,O+,Red blood cells,5,5,0,0
 2026-01-18,O+,Platelets,2,2,0,0
 2026-01-18,O+,Plasma,1,1,0,0
 2026-01-18,O-,Whole blood,0,0,0,0
-2026-01-18,O-,Red blood cells,0,0,0,0
+2026-01-18,O-,Red blood cells,1,1,0,0
 2026-01-18,O-,Platelets,0,0,0,0
 2026-01-18,O-,Plasma,0,0,0,0
 2026-01-19,A+,Whole blood,0,0,0,0
@@ -24091,7 +24091,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-22,O+,Red blood cells,3,3,0,0
 2026-01-22,O+,Platelets,4,4,0,0
 2026-01-22,O+,Plasma,2,2,0,0
-2026-01-22,O-,Whole blood,0,0,0,0
+2026-01-22,O-,Whole blood,1,1,0,0
 2026-01-22,O-,Red blood cells,0,0,0,0
 2026-01-22,O-,Platelets,1,0,1,1
 2026-01-22,O-,Plasma,0,0,0,0
@@ -24120,7 +24120,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-23,AB-,Platelets,1,0,1,1
 2026-01-23,AB-,Plasma,0,0,0,0
 2026-01-23,O+,Whole blood,3,3,0,0
-2026-01-23,O+,Red blood cells,5,5,0,0
+2026-01-23,O+,Red blood cells,6,6,0,0
 2026-01-23,O+,Platelets,0,0,0,0
 2026-01-23,O+,Plasma,1,1,0,0
 2026-01-23,O-,Whole blood,0,0,0,0
@@ -24164,7 +24164,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-25,A+,Platelets,0,0,0,0
 2026-01-25,A+,Plasma,1,1,0,0
 2026-01-25,A-,Whole blood,0,0,0,0
-2026-01-25,A-,Red blood cells,0,0,0,0
+2026-01-25,A-,Red blood cells,1,1,0,0
 2026-01-25,A-,Platelets,0,0,0,0
 2026-01-25,A-,Plasma,0,0,0,0
 2026-01-25,B+,Whole blood,2,2,0,0
@@ -24184,18 +24184,18 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-25,AB-,Platelets,0,0,0,0
 2026-01-25,AB-,Plasma,0,0,0,0
 2026-01-25,O+,Whole blood,3,3,0,0
-2026-01-25,O+,Red blood cells,4,4,0,0
+2026-01-25,O+,Red blood cells,5,5,0,0
 2026-01-25,O+,Platelets,0,0,0,0
 2026-01-25,O+,Plasma,0,0,0,0
 2026-01-25,O-,Whole blood,0,0,0,0
 2026-01-25,O-,Red blood cells,0,0,0,0
 2026-01-25,O-,Platelets,1,1,0,0
 2026-01-25,O-,Plasma,0,0,0,0
-2026-01-26,A+,Whole blood,5,5,0,0
+2026-01-26,A+,Whole blood,6,6,0,0
 2026-01-26,A+,Red blood cells,9,9,0,0
 2026-01-26,A+,Platelets,5,5,0,0
 2026-01-26,A+,Plasma,1,1,0,0
-2026-01-26,A-,Whole blood,1,1,0,0
+2026-01-26,A-,Whole blood,2,2,0,0
 2026-01-26,A-,Red blood cells,0,0,0,0
 2026-01-26,A-,Platelets,0,0,0,0
 2026-01-26,A-,Plasma,0,0,0,0
@@ -24255,8 +24255,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-27,O-,Red blood cells,0,0,0,0
 2026-01-27,O-,Platelets,0,0,0,0
 2026-01-27,O-,Plasma,0,0,0,0
-2026-01-28,A+,Whole blood,8,7,1,1
-2026-01-28,A+,Red blood cells,5,5,0,0
+2026-01-28,A+,Whole blood,9,8,1,1
+2026-01-28,A+,Red blood cells,6,6,0,0
 2026-01-28,A+,Platelets,1,1,0,0
 2026-01-28,A+,Plasma,1,1,0,0
 2026-01-28,A-,Whole blood,1,1,0,0
@@ -24287,7 +24287,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-28,O-,Red blood cells,2,2,0,0
 2026-01-28,O-,Platelets,1,1,0,0
 2026-01-28,O-,Plasma,0,0,0,0
-2026-01-29,A+,Whole blood,2,2,0,0
+2026-01-29,A+,Whole blood,3,3,0,0
 2026-01-29,A+,Red blood cells,8,8,0,0
 2026-01-29,A+,Platelets,3,3,0,0
 2026-01-29,A+,Plasma,0,0,0,0
@@ -24324,7 +24324,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-30,A+,Platelets,8,3,5,1
 2026-01-30,A+,Plasma,1,1,0,0
 2026-01-30,A-,Whole blood,0,0,0,0
-2026-01-30,A-,Red blood cells,1,1,0,0
+2026-01-30,A-,Red blood cells,2,2,0,0
 2026-01-30,A-,Platelets,2,2,0,0
 2026-01-30,A-,Plasma,0,0,0,0
 2026-01-30,B+,Whole blood,3,3,0,0
@@ -24356,7 +24356,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-31,A+,Platelets,3,3,0,0
 2026-01-31,A+,Plasma,2,2,0,0
 2026-01-31,A-,Whole blood,0,0,0,0
-2026-01-31,A-,Red blood cells,1,1,0,0
+2026-01-31,A-,Red blood cells,2,2,0,0
 2026-01-31,A-,Platelets,0,0,0,0
 2026-01-31,A-,Plasma,0,0,0,0
 2026-01-31,B+,Whole blood,1,1,0,0
@@ -24377,10 +24377,10 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-01-31,AB-,Plasma,0,0,0,0
 2026-01-31,O+,Whole blood,4,4,0,0
 2026-01-31,O+,Red blood cells,6,6,0,0
-2026-01-31,O+,Platelets,4,4,0,0
+2026-01-31,O+,Platelets,5,5,0,0
 2026-01-31,O+,Plasma,3,3,0,0
 2026-01-31,O-,Whole blood,0,0,0,0
-2026-01-31,O-,Red blood cells,1,1,0,0
+2026-01-31,O-,Red blood cells,2,2,0,0
 2026-01-31,O-,Platelets,0,0,0,0
 2026-01-31,O-,Plasma,0,0,0,0
 2026-02-01,A+,Whole blood,4,4,0,0
@@ -24419,7 +24419,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-02,A+,Red blood cells,3,3,0,0
 2026-02-02,A+,Platelets,4,4,0,0
 2026-02-02,A+,Plasma,2,2,0,0
-2026-02-02,A-,Whole blood,2,2,0,0
+2026-02-02,A-,Whole blood,3,3,0,0
 2026-02-02,A-,Red blood cells,2,2,0,0
 2026-02-02,A-,Platelets,0,0,0,0
 2026-02-02,A-,Plasma,1,1,0,0
@@ -24428,7 +24428,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-02,B+,Platelets,2,2,0,0
 2026-02-02,B+,Plasma,3,3,0,0
 2026-02-02,B-,Whole blood,3,3,0,0
-2026-02-02,B-,Red blood cells,0,0,0,0
+2026-02-02,B-,Red blood cells,1,1,0,0
 2026-02-02,B-,Platelets,0,0,0,0
 2026-02-02,B-,Plasma,0,0,0,0
 2026-02-02,AB+,Whole blood,0,0,0,0
@@ -24511,7 +24511,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-04,O-,Red blood cells,0,0,0,0
 2026-02-04,O-,Platelets,1,1,0,0
 2026-02-04,O-,Plasma,0,0,0,0
-2026-02-05,A+,Whole blood,4,4,0,0
+2026-02-05,A+,Whole blood,5,5,0,0
 2026-02-05,A+,Red blood cells,4,4,0,0
 2026-02-05,A+,Platelets,4,4,0,0
 2026-02-05,A+,Plasma,0,0,0,0
@@ -24535,7 +24535,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-05,AB-,Red blood cells,1,1,0,0
 2026-02-05,AB-,Platelets,0,0,0,0
 2026-02-05,AB-,Plasma,0,0,0,0
-2026-02-05,O+,Whole blood,2,2,0,0
+2026-02-05,O+,Whole blood,3,3,0,0
 2026-02-05,O+,Red blood cells,8,8,0,0
 2026-02-05,O+,Platelets,2,2,0,0
 2026-02-05,O+,Plasma,2,2,0,0
@@ -24695,7 +24695,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-10,AB-,Red blood cells,0,0,0,0
 2026-02-10,AB-,Platelets,0,0,0,0
 2026-02-10,AB-,Plasma,0,0,0,0
-2026-02-10,O+,Whole blood,9,9,0,0
+2026-02-10,O+,Whole blood,10,10,0,0
 2026-02-10,O+,Red blood cells,11,11,0,0
 2026-02-10,O+,Platelets,10,8,2,1
 2026-02-10,O+,Plasma,4,4,0,0
@@ -24728,7 +24728,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-11,AB-,Platelets,0,0,0,0
 2026-02-11,AB-,Plasma,0,0,0,0
 2026-02-11,O+,Whole blood,9,9,0,0
-2026-02-11,O+,Red blood cells,16,16,0,0
+2026-02-11,O+,Red blood cells,17,17,0,0
 2026-02-11,O+,Platelets,7,7,0,0
 2026-02-11,O+,Plasma,2,2,0,0
 2026-02-11,O-,Whole blood,2,2,0,0
@@ -24736,7 +24736,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-11,O-,Platelets,2,2,0,0
 2026-02-11,O-,Plasma,1,1,0,0
 2026-02-12,A+,Whole blood,3,3,0,0
-2026-02-12,A+,Red blood cells,6,6,0,0
+2026-02-12,A+,Red blood cells,7,7,0,0
 2026-02-12,A+,Platelets,0,0,0,0
 2026-02-12,A+,Plasma,2,2,0,0
 2026-02-12,A-,Whole blood,0,0,0,0
@@ -24799,7 +24799,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-13,O-,Red blood cells,2,2,0,0
 2026-02-13,O-,Platelets,1,1,0,0
 2026-02-13,O-,Plasma,0,0,0,0
-2026-02-14,A+,Whole blood,2,2,0,0
+2026-02-14,A+,Whole blood,3,3,0,0
 2026-02-14,A+,Red blood cells,2,2,0,0
 2026-02-14,A+,Platelets,0,0,0,0
 2026-02-14,A+,Plasma,0,0,0,0
@@ -24983,7 +24983,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-19,AB-,Red blood cells,1,1,0,0
 2026-02-19,AB-,Platelets,0,0,0,0
 2026-02-19,AB-,Plasma,0,0,0,0
-2026-02-19,O+,Whole blood,9,9,0,0
+2026-02-19,O+,Whole blood,10,10,0,0
 2026-02-19,O+,Red blood cells,23,23,0,0
 2026-02-19,O+,Platelets,1,1,0,0
 2026-02-19,O+,Plasma,3,3,0,0
@@ -25015,7 +25015,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-20,AB-,Red blood cells,0,0,0,0
 2026-02-20,AB-,Platelets,1,1,0,0
 2026-02-20,AB-,Plasma,0,0,0,0
-2026-02-20,O+,Whole blood,6,6,0,0
+2026-02-20,O+,Whole blood,7,7,0,0
 2026-02-20,O+,Red blood cells,9,9,0,0
 2026-02-20,O+,Platelets,3,3,0,0
 2026-02-20,O+,Plasma,1,1,0,0
@@ -25207,8 +25207,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-26,AB-,Red blood cells,0,0,0,0
 2026-02-26,AB-,Platelets,1,1,0,0
 2026-02-26,AB-,Plasma,0,0,0,0
-2026-02-26,O+,Whole blood,3,3,0,0
-2026-02-26,O+,Red blood cells,3,3,0,0
+2026-02-26,O+,Whole blood,4,4,0,0
+2026-02-26,O+,Red blood cells,4,4,0,0
 2026-02-26,O+,Platelets,8,8,0,0
 2026-02-26,O+,Plasma,1,1,0,0
 2026-02-26,O-,Whole blood,1,1,0,0
@@ -25217,7 +25217,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-02-26,O-,Plasma,0,0,0,0
 2026-02-27,A+,Whole blood,6,6,0,0
 2026-02-27,A+,Red blood cells,6,6,0,0
-2026-02-27,A+,Platelets,2,2,0,0
+2026-02-27,A+,Platelets,3,3,0,0
 2026-02-27,A+,Plasma,0,0,0,0
 2026-02-27,A-,Whole blood,0,0,0,0
 2026-02-27,A-,Red blood cells,3,3,0,0
@@ -25335,7 +25335,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-02,AB-,Red blood cells,1,1,0,0
 2026-03-02,AB-,Platelets,0,0,0,0
 2026-03-02,AB-,Plasma,0,0,0,0
-2026-03-02,O+,Whole blood,2,2,0,0
+2026-03-02,O+,Whole blood,3,3,0,0
 2026-03-02,O+,Red blood cells,7,7,0,0
 2026-03-02,O+,Platelets,6,6,0,0
 2026-03-02,O+,Plasma,8,8,0,0
@@ -25431,7 +25431,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-05,AB-,Red blood cells,0,0,0,0
 2026-03-05,AB-,Platelets,0,0,0,0
 2026-03-05,AB-,Plasma,0,0,0,0
-2026-03-05,O+,Whole blood,1,1,0,0
+2026-03-05,O+,Whole blood,2,2,0,0
 2026-03-05,O+,Red blood cells,17,17,0,0
 2026-03-05,O+,Platelets,3,3,0,0
 2026-03-05,O+,Plasma,2,2,0,0
@@ -25463,7 +25463,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-06,AB-,Red blood cells,2,2,0,0
 2026-03-06,AB-,Platelets,0,0,0,0
 2026-03-06,AB-,Plasma,0,0,0,0
-2026-03-06,O+,Whole blood,4,4,0,0
+2026-03-06,O+,Whole blood,5,5,0,0
 2026-03-06,O+,Red blood cells,12,12,0,0
 2026-03-06,O+,Platelets,3,3,0,0
 2026-03-06,O+,Plasma,4,4,0,0
@@ -25508,7 +25508,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-08,A+,Platelets,1,1,0,0
 2026-03-08,A+,Plasma,3,3,0,0
 2026-03-08,A-,Whole blood,0,0,0,0
-2026-03-08,A-,Red blood cells,0,0,0,0
+2026-03-08,A-,Red blood cells,1,1,0,0
 2026-03-08,A-,Platelets,2,1,1,1
 2026-03-08,A-,Plasma,0,0,0,0
 2026-03-08,B+,Whole blood,4,4,0,0
@@ -25560,7 +25560,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-09,AB-,Platelets,0,0,0,0
 2026-03-09,AB-,Plasma,0,0,0,0
 2026-03-09,O+,Whole blood,10,10,0,0
-2026-03-09,O+,Red blood cells,7,7,0,0
+2026-03-09,O+,Red blood cells,8,8,0,0
 2026-03-09,O+,Platelets,2,2,0,0
 2026-03-09,O+,Plasma,1,1,0,0
 2026-03-09,O-,Whole blood,0,0,0,0
@@ -25695,7 +25695,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-13,O-,Red blood cells,0,0,0,0
 2026-03-13,O-,Platelets,0,0,0,0
 2026-03-13,O-,Plasma,0,0,0,0
-2026-03-14,A+,Whole blood,2,2,0,0
+2026-03-14,A+,Whole blood,3,3,0,0
 2026-03-14,A+,Red blood cells,0,0,0,0
 2026-03-14,A+,Platelets,0,0,0,0
 2026-03-14,A+,Plasma,1,1,0,0
@@ -25763,7 +25763,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-16,A+,Red blood cells,5,5,0,0
 2026-03-16,A+,Platelets,2,2,0,0
 2026-03-16,A+,Plasma,1,1,0,0
-2026-03-16,A-,Whole blood,0,0,0,0
+2026-03-16,A-,Whole blood,1,1,0,0
 2026-03-16,A-,Red blood cells,4,4,0,0
 2026-03-16,A-,Platelets,0,0,0,0
 2026-03-16,A-,Plasma,3,2,1,1
@@ -25815,7 +25815,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-17,AB-,Red blood cells,0,0,0,0
 2026-03-17,AB-,Platelets,1,1,0,0
 2026-03-17,AB-,Plasma,0,0,0,0
-2026-03-17,O+,Whole blood,9,9,0,0
+2026-03-17,O+,Whole blood,10,10,0,0
 2026-03-17,O+,Red blood cells,8,8,0,0
 2026-03-17,O+,Platelets,5,5,0,0
 2026-03-17,O+,Plasma,4,4,0,0
@@ -25911,7 +25911,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-20,AB-,Red blood cells,0,0,0,0
 2026-03-20,AB-,Platelets,0,0,0,0
 2026-03-20,AB-,Plasma,0,0,0,0
-2026-03-20,O+,Whole blood,0,0,0,0
+2026-03-20,O+,Whole blood,1,1,0,0
 2026-03-20,O+,Red blood cells,12,12,0,0
 2026-03-20,O+,Platelets,1,1,0,0
 2026-03-20,O+,Plasma,1,1,0,0
@@ -25951,7 +25951,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-21,O-,Red blood cells,1,1,0,0
 2026-03-21,O-,Platelets,0,0,0,0
 2026-03-21,O-,Plasma,0,0,0,0
-2026-03-22,A+,Whole blood,4,1,3,1
+2026-03-22,A+,Whole blood,5,2,3,1
 2026-03-22,A+,Red blood cells,2,2,0,0
 2026-03-22,A+,Platelets,2,2,0,0
 2026-03-22,A+,Plasma,1,1,0,0
@@ -25975,8 +25975,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-22,AB-,Red blood cells,0,0,0,0
 2026-03-22,AB-,Platelets,0,0,0,0
 2026-03-22,AB-,Plasma,0,0,0,0
-2026-03-22,O+,Whole blood,1,1,0,0
-2026-03-22,O+,Red blood cells,2,2,0,0
+2026-03-22,O+,Whole blood,2,2,0,0
+2026-03-22,O+,Red blood cells,3,3,0,0
 2026-03-22,O+,Platelets,2,2,0,0
 2026-03-22,O+,Plasma,1,1,0,0
 2026-03-22,O-,Whole blood,1,1,0,0
@@ -25995,7 +25995,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-23,B+,Red blood cells,4,4,0,0
 2026-03-23,B+,Platelets,0,0,0,0
 2026-03-23,B+,Plasma,1,1,0,0
-2026-03-23,B-,Whole blood,0,0,0,0
+2026-03-23,B-,Whole blood,1,1,0,0
 2026-03-23,B-,Red blood cells,0,0,0,0
 2026-03-23,B-,Platelets,0,0,0,0
 2026-03-23,B-,Plasma,0,0,0,0
@@ -26103,7 +26103,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-26,AB-,Red blood cells,1,1,0,0
 2026-03-26,AB-,Platelets,0,0,0,0
 2026-03-26,AB-,Plasma,0,0,0,0
-2026-03-26,O+,Whole blood,2,2,0,0
+2026-03-26,O+,Whole blood,3,3,0,0
 2026-03-26,O+,Red blood cells,8,8,0,0
 2026-03-26,O+,Platelets,5,5,0,0
 2026-03-26,O+,Plasma,3,3,0,0
@@ -26137,14 +26137,14 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-27,AB-,Plasma,0,0,0,0
 2026-03-27,O+,Whole blood,3,3,0,0
 2026-03-27,O+,Red blood cells,10,10,0,0
-2026-03-27,O+,Platelets,5,5,0,0
+2026-03-27,O+,Platelets,6,6,0,0
 2026-03-27,O+,Plasma,0,0,0,0
 2026-03-27,O-,Whole blood,0,0,0,0
 2026-03-27,O-,Red blood cells,2,2,0,0
 2026-03-27,O-,Platelets,0,0,0,0
 2026-03-27,O-,Plasma,0,0,0,0
 2026-03-28,A+,Whole blood,2,2,0,0
-2026-03-28,A+,Red blood cells,0,0,0,0
+2026-03-28,A+,Red blood cells,1,1,0,0
 2026-03-28,A+,Platelets,2,2,0,0
 2026-03-28,A+,Plasma,0,0,0,0
 2026-03-28,A-,Whole blood,0,0,0,0
@@ -26231,7 +26231,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-30,AB-,Red blood cells,1,1,0,0
 2026-03-30,AB-,Platelets,0,0,0,0
 2026-03-30,AB-,Plasma,0,0,0,0
-2026-03-30,O+,Whole blood,5,5,0,0
+2026-03-30,O+,Whole blood,6,6,0,0
 2026-03-30,O+,Red blood cells,5,5,0,0
 2026-03-30,O+,Platelets,6,6,0,0
 2026-03-30,O+,Plasma,1,1,0,0
@@ -26240,7 +26240,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-03-30,O-,Platelets,0,0,0,0
 2026-03-30,O-,Plasma,2,2,0,0
 2026-03-31,A+,Whole blood,5,5,0,0
-2026-03-31,A+,Red blood cells,3,3,0,0
+2026-03-31,A+,Red blood cells,4,4,0,0
 2026-03-31,A+,Platelets,3,3,0,0
 2026-03-31,A+,Plasma,1,1,0,0
 2026-03-31,A-,Whole blood,1,1,0,0
@@ -26392,7 +26392,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-04,AB-,Platelets,0,0,0,0
 2026-04-04,AB-,Plasma,0,0,0,0
 2026-04-04,O+,Whole blood,6,5,1,1
-2026-04-04,O+,Red blood cells,10,10,0,0
+2026-04-04,O+,Red blood cells,11,11,0,0
 2026-04-04,O+,Platelets,5,1,4,1
 2026-04-04,O+,Plasma,3,3,0,0
 2026-04-04,O-,Whole blood,0,0,0,0
@@ -26583,7 +26583,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-10,AB-,Red blood cells,1,1,0,0
 2026-04-10,AB-,Platelets,0,0,0,0
 2026-04-10,AB-,Plasma,0,0,0,0
-2026-04-10,O+,Whole blood,8,8,0,0
+2026-04-10,O+,Whole blood,9,9,0,0
 2026-04-10,O+,Red blood cells,10,10,0,0
 2026-04-10,O+,Platelets,1,1,0,0
 2026-04-10,O+,Plasma,5,5,0,0
@@ -26616,7 +26616,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-11,AB-,Platelets,0,0,0,0
 2026-04-11,AB-,Plasma,0,0,0,0
 2026-04-11,O+,Whole blood,4,4,0,0
-2026-04-11,O+,Red blood cells,4,4,0,0
+2026-04-11,O+,Red blood cells,5,5,0,0
 2026-04-11,O+,Platelets,2,2,0,0
 2026-04-11,O+,Plasma,1,1,0,0
 2026-04-11,O-,Whole blood,0,0,0,0
@@ -26648,7 +26648,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-12,AB-,Platelets,0,0,0,0
 2026-04-12,AB-,Plasma,0,0,0,0
 2026-04-12,O+,Whole blood,5,5,0,0
-2026-04-12,O+,Red blood cells,6,6,0,0
+2026-04-12,O+,Red blood cells,7,7,0,0
 2026-04-12,O+,Platelets,3,3,0,0
 2026-04-12,O+,Plasma,1,1,0,0
 2026-04-12,O-,Whole blood,0,0,0,0
@@ -26680,7 +26680,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-13,AB-,Platelets,0,0,0,0
 2026-04-13,AB-,Plasma,0,0,0,0
 2026-04-13,O+,Whole blood,11,11,0,0
-2026-04-13,O+,Red blood cells,16,16,0,0
+2026-04-13,O+,Red blood cells,17,17,0,0
 2026-04-13,O+,Platelets,3,3,0,0
 2026-04-13,O+,Plasma,1,1,0,0
 2026-04-13,O-,Whole blood,2,2,0,0
@@ -26761,7 +26761,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-16,A-,Plasma,0,0,0,0
 2026-04-16,B+,Whole blood,3,3,0,0
 2026-04-16,B+,Red blood cells,1,1,0,0
-2026-04-16,B+,Platelets,3,1,2,1
+2026-04-16,B+,Platelets,4,2,2,1
 2026-04-16,B+,Plasma,1,1,0,0
 2026-04-16,B-,Whole blood,1,1,0,0
 2026-04-16,B-,Red blood cells,1,1,0,0
@@ -26775,7 +26775,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-16,AB-,Red blood cells,0,0,0,0
 2026-04-16,AB-,Platelets,0,0,0,0
 2026-04-16,AB-,Plasma,0,0,0,0
-2026-04-16,O+,Whole blood,9,9,0,0
+2026-04-16,O+,Whole blood,11,11,0,0
 2026-04-16,O+,Red blood cells,12,12,0,0
 2026-04-16,O+,Platelets,20,10,10,1
 2026-04-16,O+,Plasma,1,1,0,0
@@ -26872,7 +26872,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-19,AB-,Platelets,0,0,0,0
 2026-04-19,AB-,Plasma,0,0,0,0
 2026-04-19,O+,Whole blood,3,3,0,0
-2026-04-19,O+,Red blood cells,0,0,0,0
+2026-04-19,O+,Red blood cells,1,1,0,0
 2026-04-19,O+,Platelets,0,0,0,0
 2026-04-19,O+,Plasma,0,0,0,0
 2026-04-19,O-,Whole blood,0,0,0,0
@@ -26935,7 +26935,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-21,AB-,Red blood cells,3,2,1,1
 2026-04-21,AB-,Platelets,0,0,0,0
 2026-04-21,AB-,Plasma,0,0,0,0
-2026-04-21,O+,Whole blood,14,14,0,0
+2026-04-21,O+,Whole blood,15,15,0,0
 2026-04-21,O+,Red blood cells,10,10,0,0
 2026-04-21,O+,Platelets,13,13,0,0
 2026-04-21,O+,Plasma,1,1,0,0
@@ -26951,7 +26951,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-22,A-,Red blood cells,1,1,0,0
 2026-04-22,A-,Platelets,0,0,0,0
 2026-04-22,A-,Plasma,0,0,0,0
-2026-04-22,B+,Whole blood,4,4,0,0
+2026-04-22,B+,Whole blood,5,5,0,0
 2026-04-22,B+,Red blood cells,5,5,0,0
 2026-04-22,B+,Platelets,3,3,0,0
 2026-04-22,B+,Plasma,5,5,0,0
@@ -26968,7 +26968,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-22,AB-,Platelets,1,0,1,1
 2026-04-22,AB-,Plasma,1,1,0,0
 2026-04-22,O+,Whole blood,15,15,0,0
-2026-04-22,O+,Red blood cells,10,10,0,0
+2026-04-22,O+,Red blood cells,11,11,0,0
 2026-04-22,O+,Platelets,6,6,0,0
 2026-04-22,O+,Plasma,3,3,0,0
 2026-04-22,O-,Whole blood,1,1,0,0
@@ -27032,7 +27032,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-24,AB-,Platelets,0,0,0,0
 2026-04-24,AB-,Plasma,0,0,0,0
 2026-04-24,O+,Whole blood,2,2,0,0
-2026-04-24,O+,Red blood cells,14,14,0,0
+2026-04-24,O+,Red blood cells,15,15,0,0
 2026-04-24,O+,Platelets,4,4,0,0
 2026-04-24,O+,Plasma,1,1,0,0
 2026-04-24,O-,Whole blood,0,0,0,0
@@ -27063,7 +27063,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-25,AB-,Red blood cells,0,0,0,0
 2026-04-25,AB-,Platelets,0,0,0,0
 2026-04-25,AB-,Plasma,0,0,0,0
-2026-04-25,O+,Whole blood,5,5,0,0
+2026-04-25,O+,Whole blood,6,6,0,0
 2026-04-25,O+,Red blood cells,5,5,0,0
 2026-04-25,O+,Platelets,2,2,0,0
 2026-04-25,O+,Plasma,0,0,0,0
@@ -27223,7 +27223,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-04-30,AB-,Red blood cells,2,2,0,0
 2026-04-30,AB-,Platelets,0,0,0,0
 2026-04-30,AB-,Plasma,1,1,0,0
-2026-04-30,O+,Whole blood,1,1,0,0
+2026-04-30,O+,Whole blood,2,2,0,0
 2026-04-30,O+,Red blood cells,10,10,0,0
 2026-04-30,O+,Platelets,2,2,0,0
 2026-04-30,O+,Plasma,3,3,0,0
@@ -27427,7 +27427,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-07,A+,Red blood cells,7,7,0,0
 2026-05-07,A+,Platelets,1,1,0,0
 2026-05-07,A+,Plasma,1,1,0,0
-2026-05-07,A-,Whole blood,0,0,0,0
+2026-05-07,A-,Whole blood,1,1,0,0
 2026-05-07,A-,Red blood cells,1,1,0,0
 2026-05-07,A-,Platelets,0,0,0,0
 2026-05-07,A-,Plasma,0,0,0,0
@@ -27479,7 +27479,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-08,AB-,Red blood cells,0,0,0,0
 2026-05-08,AB-,Platelets,0,0,0,0
 2026-05-08,AB-,Plasma,0,0,0,0
-2026-05-08,O+,Whole blood,1,1,0,0
+2026-05-08,O+,Whole blood,2,2,0,0
 2026-05-08,O+,Red blood cells,6,6,0,0
 2026-05-08,O+,Platelets,5,4,1,1
 2026-05-08,O+,Plasma,4,4,0,0
@@ -27808,7 +27808,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-18,O-,Platelets,0,0,0,0
 2026-05-18,O-,Plasma,0,0,0,0
 2026-05-19,A+,Whole blood,1,1,0,0
-2026-05-19,A+,Red blood cells,10,10,0,0
+2026-05-19,A+,Red blood cells,11,11,0,0
 2026-05-19,A+,Platelets,1,1,0,0
 2026-05-19,A+,Plasma,0,0,0,0
 2026-05-19,A-,Whole blood,1,1,0,0
@@ -27852,7 +27852,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-20,B+,Platelets,4,4,0,0
 2026-05-20,B+,Plasma,5,5,0,0
 2026-05-20,B-,Whole blood,1,1,0,0
-2026-05-20,B-,Red blood cells,1,0,1,1
+2026-05-20,B-,Red blood cells,2,1,1,1
 2026-05-20,B-,Platelets,1,0,1,1
 2026-05-20,B-,Plasma,1,0,1,1
 2026-05-20,AB+,Whole blood,1,1,0,0
@@ -27883,7 +27883,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-21,B+,Red blood cells,4,4,0,0
 2026-05-21,B+,Platelets,3,3,0,0
 2026-05-21,B+,Plasma,1,1,0,0
-2026-05-21,B-,Whole blood,2,2,0,0
+2026-05-21,B-,Whole blood,3,3,0,0
 2026-05-21,B-,Red blood cells,0,0,0,0
 2026-05-21,B-,Platelets,0,0,0,0
 2026-05-21,B-,Plasma,0,0,0,0
@@ -27951,7 +27951,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-23,B-,Red blood cells,0,0,0,0
 2026-05-23,B-,Platelets,0,0,0,0
 2026-05-23,B-,Plasma,0,0,0,0
-2026-05-23,AB+,Whole blood,0,0,0,0
+2026-05-23,AB+,Whole blood,1,1,0,0
 2026-05-23,AB+,Red blood cells,6,2,4,1
 2026-05-23,AB+,Platelets,1,1,0,0
 2026-05-23,AB+,Plasma,0,0,0,0
@@ -28015,7 +28015,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-25,B-,Red blood cells,0,0,0,0
 2026-05-25,B-,Platelets,0,0,0,0
 2026-05-25,B-,Plasma,0,0,0,0
-2026-05-25,AB+,Whole blood,1,1,0,0
+2026-05-25,AB+,Whole blood,2,2,0,0
 2026-05-25,AB+,Red blood cells,7,3,4,1
 2026-05-25,AB+,Platelets,0,0,0,0
 2026-05-25,AB+,Plasma,2,2,0,0
@@ -28024,7 +28024,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-25,AB-,Platelets,0,0,0,0
 2026-05-25,AB-,Plasma,1,1,0,0
 2026-05-25,O+,Whole blood,4,4,0,0
-2026-05-25,O+,Red blood cells,5,5,0,0
+2026-05-25,O+,Red blood cells,6,6,0,0
 2026-05-25,O+,Platelets,1,1,0,0
 2026-05-25,O+,Plasma,1,1,0,0
 2026-05-25,O-,Whole blood,0,0,0,0
@@ -28035,7 +28035,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-26,A+,Red blood cells,3,3,0,0
 2026-05-26,A+,Platelets,4,0,4,1
 2026-05-26,A+,Plasma,1,1,0,0
-2026-05-26,A-,Whole blood,0,0,0,0
+2026-05-26,A-,Whole blood,1,1,0,0
 2026-05-26,A-,Red blood cells,0,0,0,0
 2026-05-26,A-,Platelets,0,0,0,0
 2026-05-26,A-,Plasma,0,0,0,0
@@ -28072,7 +28072,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-27,A-,Platelets,0,0,0,0
 2026-05-27,A-,Plasma,0,0,0,0
 2026-05-27,B+,Whole blood,6,5,1,1
-2026-05-27,B+,Red blood cells,3,3,0,0
+2026-05-27,B+,Red blood cells,4,4,0,0
 2026-05-27,B+,Platelets,2,2,0,0
 2026-05-27,B+,Plasma,3,3,0,0
 2026-05-27,B-,Whole blood,2,2,0,0
@@ -28103,7 +28103,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-28,A-,Red blood cells,0,0,0,0
 2026-05-28,A-,Platelets,0,0,0,0
 2026-05-28,A-,Plasma,0,0,0,0
-2026-05-28,B+,Whole blood,3,3,0,0
+2026-05-28,B+,Whole blood,4,4,0,0
 2026-05-28,B+,Red blood cells,8,8,0,0
 2026-05-28,B+,Platelets,2,2,0,0
 2026-05-28,B+,Plasma,0,0,0,0
@@ -28121,7 +28121,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-28,AB-,Plasma,0,0,0,0
 2026-05-28,O+,Whole blood,8,8,0,0
 2026-05-28,O+,Red blood cells,5,5,0,0
-2026-05-28,O+,Platelets,3,3,0,0
+2026-05-28,O+,Platelets,4,4,0,0
 2026-05-28,O+,Plasma,2,2,0,0
 2026-05-28,O-,Whole blood,0,0,0,0
 2026-05-28,O-,Red blood cells,0,0,0,0
@@ -28152,7 +28152,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-29,AB-,Platelets,0,0,0,0
 2026-05-29,AB-,Plasma,0,0,0,0
 2026-05-29,O+,Whole blood,4,4,0,0
-2026-05-29,O+,Red blood cells,9,9,0,0
+2026-05-29,O+,Red blood cells,10,10,0,0
 2026-05-29,O+,Platelets,7,7,0,0
 2026-05-29,O+,Plasma,2,2,0,0
 2026-05-29,O-,Whole blood,0,0,0,0
@@ -28183,7 +28183,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-05-30,AB-,Red blood cells,0,0,0,0
 2026-05-30,AB-,Platelets,0,0,0,0
 2026-05-30,AB-,Plasma,1,1,0,0
-2026-05-30,O+,Whole blood,11,11,0,0
+2026-05-30,O+,Whole blood,12,12,0,0
 2026-05-30,O+,Red blood cells,17,17,0,0
 2026-05-30,O+,Platelets,3,3,0,0
 2026-05-30,O+,Plasma,1,1,0,0
@@ -28472,7 +28472,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-08,AB-,Platelets,0,0,0,0
 2026-06-08,AB-,Plasma,0,0,0,0
 2026-06-08,O+,Whole blood,6,6,0,0
-2026-06-08,O+,Red blood cells,5,5,0,0
+2026-06-08,O+,Red blood cells,6,6,0,0
 2026-06-08,O+,Platelets,3,3,0,0
 2026-06-08,O+,Plasma,3,3,0,0
 2026-06-08,O-,Whole blood,0,0,0,0
@@ -28504,7 +28504,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-09,AB-,Platelets,1,1,0,0
 2026-06-09,AB-,Plasma,0,0,0,0
 2026-06-09,O+,Whole blood,6,6,0,0
-2026-06-09,O+,Red blood cells,8,8,0,0
+2026-06-09,O+,Red blood cells,9,9,0,0
 2026-06-09,O+,Platelets,4,4,0,0
 2026-06-09,O+,Plasma,2,2,0,0
 2026-06-09,O-,Whole blood,2,2,0,0
@@ -28536,8 +28536,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-10,AB-,Platelets,0,0,0,0
 2026-06-10,AB-,Plasma,0,0,0,0
 2026-06-10,O+,Whole blood,2,2,0,0
-2026-06-10,O+,Red blood cells,12,12,0,0
-2026-06-10,O+,Platelets,2,2,0,0
+2026-06-10,O+,Red blood cells,13,13,0,0
+2026-06-10,O+,Platelets,3,3,0,0
 2026-06-10,O+,Plasma,3,3,0,0
 2026-06-10,O-,Whole blood,2,2,0,0
 2026-06-10,O-,Red blood cells,1,1,0,0
@@ -28569,7 +28569,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-11,AB-,Plasma,0,0,0,0
 2026-06-11,O+,Whole blood,5,5,0,0
 2026-06-11,O+,Red blood cells,19,19,0,0
-2026-06-11,O+,Platelets,3,3,0,0
+2026-06-11,O+,Platelets,4,4,0,0
 2026-06-11,O+,Plasma,4,4,0,0
 2026-06-11,O-,Whole blood,0,0,0,0
 2026-06-11,O-,Red blood cells,1,1,0,0
@@ -28611,7 +28611,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-13,A+,Red blood cells,6,6,0,0
 2026-06-13,A+,Platelets,2,2,0,0
 2026-06-13,A+,Plasma,3,3,0,0
-2026-06-13,A-,Whole blood,1,1,0,0
+2026-06-13,A-,Whole blood,2,2,0,0
 2026-06-13,A-,Red blood cells,2,2,0,0
 2026-06-13,A-,Platelets,3,0,3,1
 2026-06-13,A-,Plasma,0,0,0,0
@@ -28695,7 +28695,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-15,AB-,Red blood cells,0,0,0,0
 2026-06-15,AB-,Platelets,0,0,0,0
 2026-06-15,AB-,Plasma,0,0,0,0
-2026-06-15,O+,Whole blood,6,6,0,0
+2026-06-15,O+,Whole blood,7,7,0,0
 2026-06-15,O+,Red blood cells,15,15,0,0
 2026-06-15,O+,Platelets,0,0,0,0
 2026-06-15,O+,Plasma,0,0,0,0
@@ -28728,10 +28728,10 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-16,AB-,Platelets,1,1,0,0
 2026-06-16,AB-,Plasma,0,0,0,0
 2026-06-16,O+,Whole blood,3,3,0,0
-2026-06-16,O+,Red blood cells,12,12,0,0
+2026-06-16,O+,Red blood cells,13,13,0,0
 2026-06-16,O+,Platelets,5,5,0,0
 2026-06-16,O+,Plasma,5,5,0,0
-2026-06-16,O-,Whole blood,0,0,0,0
+2026-06-16,O-,Whole blood,1,1,0,0
 2026-06-16,O-,Red blood cells,1,1,0,0
 2026-06-16,O-,Platelets,2,2,0,0
 2026-06-16,O-,Plasma,0,0,0,0
@@ -28919,7 +28919,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-22,AB-,Red blood cells,0,0,0,0
 2026-06-22,AB-,Platelets,0,0,0,0
 2026-06-22,AB-,Plasma,0,0,0,0
-2026-06-22,O+,Whole blood,6,6,0,0
+2026-06-22,O+,Whole blood,7,7,0,0
 2026-06-22,O+,Red blood cells,5,5,0,0
 2026-06-22,O+,Platelets,3,3,0,0
 2026-06-22,O+,Plasma,7,7,0,0
@@ -28951,7 +28951,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-23,AB-,Red blood cells,0,0,0,0
 2026-06-23,AB-,Platelets,0,0,0,0
 2026-06-23,AB-,Plasma,1,1,0,0
-2026-06-23,O+,Whole blood,1,1,0,0
+2026-06-23,O+,Whole blood,2,2,0,0
 2026-06-23,O+,Red blood cells,8,8,0,0
 2026-06-23,O+,Platelets,2,2,0,0
 2026-06-23,O+,Plasma,0,0,0,0
@@ -29015,7 +29015,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-25,AB-,Red blood cells,0,0,0,0
 2026-06-25,AB-,Platelets,0,0,0,0
 2026-06-25,AB-,Plasma,1,1,0,0
-2026-06-25,O+,Whole blood,0,0,0,0
+2026-06-25,O+,Whole blood,1,1,0,0
 2026-06-25,O+,Red blood cells,2,2,0,0
 2026-06-25,O+,Platelets,3,3,0,0
 2026-06-25,O+,Plasma,0,0,0,0
@@ -29115,7 +29115,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-28,O+,Red blood cells,3,3,0,0
 2026-06-28,O+,Platelets,0,0,0,0
 2026-06-28,O+,Plasma,0,0,0,0
-2026-06-28,O-,Whole blood,0,0,0,0
+2026-06-28,O-,Whole blood,1,1,0,0
 2026-06-28,O-,Red blood cells,0,0,0,0
 2026-06-28,O-,Platelets,0,0,0,0
 2026-06-28,O-,Plasma,0,0,0,0
@@ -29144,7 +29144,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-29,AB-,Platelets,0,0,0,0
 2026-06-29,AB-,Plasma,0,0,0,0
 2026-06-29,O+,Whole blood,6,6,0,0
-2026-06-29,O+,Red blood cells,3,3,0,0
+2026-06-29,O+,Red blood cells,4,4,0,0
 2026-06-29,O+,Platelets,4,4,0,0
 2026-06-29,O+,Plasma,4,4,0,0
 2026-06-29,O-,Whole blood,0,0,0,0
@@ -29176,7 +29176,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-06-30,AB-,Platelets,0,0,0,0
 2026-06-30,AB-,Plasma,0,0,0,0
 2026-06-30,O+,Whole blood,5,5,0,0
-2026-06-30,O+,Red blood cells,10,10,0,0
+2026-06-30,O+,Red blood cells,11,11,0,0
 2026-06-30,O+,Platelets,4,4,0,0
 2026-06-30,O+,Plasma,1,1,0,0
 2026-06-30,O-,Whole blood,0,0,0,0
@@ -29215,7 +29215,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-01,O-,Red blood cells,0,0,0,0
 2026-07-01,O-,Platelets,1,1,0,0
 2026-07-01,O-,Plasma,0,0,0,0
-2026-07-02,A+,Whole blood,6,6,0,0
+2026-07-02,A+,Whole blood,7,7,0,0
 2026-07-02,A+,Red blood cells,4,4,0,0
 2026-07-02,A+,Platelets,2,2,0,0
 2026-07-02,A+,Plasma,0,0,0,0
@@ -29248,7 +29248,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-02,O-,Platelets,0,0,0,0
 2026-07-02,O-,Plasma,0,0,0,0
 2026-07-03,A+,Whole blood,6,6,0,0
-2026-07-03,A+,Red blood cells,16,11,5,1
+2026-07-03,A+,Red blood cells,17,12,5,1
 2026-07-03,A+,Platelets,6,3,3,1
 2026-07-03,A+,Plasma,2,2,0,0
 2026-07-03,A-,Whole blood,0,0,0,0
@@ -29279,7 +29279,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-03,O-,Red blood cells,2,2,0,0
 2026-07-03,O-,Platelets,0,0,0,0
 2026-07-03,O-,Plasma,0,0,0,0
-2026-07-04,A+,Whole blood,6,6,0,0
+2026-07-04,A+,Whole blood,7,7,0,0
 2026-07-04,A+,Red blood cells,0,0,0,0
 2026-07-04,A+,Platelets,1,1,0,0
 2026-07-04,A+,Plasma,1,1,0,0
@@ -29367,7 +29367,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-06,AB-,Red blood cells,0,0,0,0
 2026-07-06,AB-,Platelets,0,0,0,0
 2026-07-06,AB-,Plasma,0,0,0,0
-2026-07-06,O+,Whole blood,9,9,0,0
+2026-07-06,O+,Whole blood,10,10,0,0
 2026-07-06,O+,Red blood cells,19,19,0,0
 2026-07-06,O+,Platelets,6,4,2,1
 2026-07-06,O+,Plasma,6,6,0,0
@@ -29496,8 +29496,8 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-10,AB-,Platelets,0,0,0,0
 2026-07-10,AB-,Plasma,0,0,0,0
 2026-07-10,O+,Whole blood,4,4,0,0
-2026-07-10,O+,Red blood cells,2,2,0,0
-2026-07-10,O+,Platelets,0,0,0,0
+2026-07-10,O+,Red blood cells,4,4,0,0
+2026-07-10,O+,Platelets,1,1,0,0
 2026-07-10,O+,Plasma,0,0,0,0
 2026-07-10,O-,Whole blood,1,1,0,0
 2026-07-10,O-,Red blood cells,1,1,0,0
@@ -29592,7 +29592,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-13,AB-,Platelets,1,1,0,0
 2026-07-13,AB-,Plasma,0,0,0,0
 2026-07-13,O+,Whole blood,5,5,0,0
-2026-07-13,O+,Red blood cells,13,13,0,0
+2026-07-13,O+,Red blood cells,14,14,0,0
 2026-07-13,O+,Platelets,13,6,7,1
 2026-07-13,O+,Plasma,2,2,0,0
 2026-07-13,O-,Whole blood,1,1,0,0
@@ -29624,7 +29624,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-14,AB-,Platelets,0,0,0,0
 2026-07-14,AB-,Plasma,0,0,0,0
 2026-07-14,O+,Whole blood,1,1,0,0
-2026-07-14,O+,Red blood cells,15,15,0,0
+2026-07-14,O+,Red blood cells,16,16,0,0
 2026-07-14,O+,Platelets,2,2,0,0
 2026-07-14,O+,Plasma,3,3,0,0
 2026-07-14,O-,Whole blood,1,1,0,0
@@ -29647,7 +29647,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-15,B-,Red blood cells,1,1,0,0
 2026-07-15,B-,Platelets,0,0,0,0
 2026-07-15,B-,Plasma,1,1,0,0
-2026-07-15,AB+,Whole blood,3,3,0,0
+2026-07-15,AB+,Whole blood,4,4,0,0
 2026-07-15,AB+,Red blood cells,0,0,0,0
 2026-07-15,AB+,Platelets,0,0,0,0
 2026-07-15,AB+,Plasma,0,0,0,0
@@ -29687,7 +29687,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-16,AB-,Red blood cells,1,1,0,0
 2026-07-16,AB-,Platelets,0,0,0,0
 2026-07-16,AB-,Plasma,0,0,0,0
-2026-07-16,O+,Whole blood,3,3,0,0
+2026-07-16,O+,Whole blood,4,4,0,0
 2026-07-16,O+,Red blood cells,15,15,0,0
 2026-07-16,O+,Platelets,2,2,0,0
 2026-07-16,O+,Plasma,1,1,0,0
@@ -29720,7 +29720,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-17,AB-,Platelets,0,0,0,0
 2026-07-17,AB-,Plasma,0,0,0,0
 2026-07-17,O+,Whole blood,9,9,0,0
-2026-07-17,O+,Red blood cells,11,11,0,0
+2026-07-17,O+,Red blood cells,12,12,0,0
 2026-07-17,O+,Platelets,1,1,0,0
 2026-07-17,O+,Plasma,4,4,0,0
 2026-07-17,O-,Whole blood,3,3,0,0
@@ -29852,7 +29852,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-21,O+,Platelets,8,5,3,1
 2026-07-21,O+,Plasma,1,1,0,0
 2026-07-21,O-,Whole blood,0,0,0,0
-2026-07-21,O-,Red blood cells,1,1,0,0
+2026-07-21,O-,Red blood cells,2,2,0,0
 2026-07-21,O-,Platelets,0,0,0,0
 2026-07-21,O-,Plasma,0,0,0,0
 2026-07-22,A+,Whole blood,3,3,0,0
@@ -29880,7 +29880,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-22,AB-,Platelets,0,0,0,0
 2026-07-22,AB-,Plasma,0,0,0,0
 2026-07-22,O+,Whole blood,7,7,0,0
-2026-07-22,O+,Red blood cells,9,9,0,0
+2026-07-22,O+,Red blood cells,10,10,0,0
 2026-07-22,O+,Platelets,0,0,0,0
 2026-07-22,O+,Plasma,2,2,0,0
 2026-07-22,O-,Whole blood,0,0,0,0
@@ -30087,7 +30087,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-29,A-,Red blood cells,1,1,0,0
 2026-07-29,A-,Platelets,0,0,0,0
 2026-07-29,A-,Plasma,0,0,0,0
-2026-07-29,B+,Whole blood,4,4,0,0
+2026-07-29,B+,Whole blood,5,5,0,0
 2026-07-29,B+,Red blood cells,2,2,0,0
 2026-07-29,B+,Platelets,1,0,1,1
 2026-07-29,B+,Plasma,0,0,0,0
@@ -30137,7 +30137,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-07-30,AB-,Plasma,0,0,0,0
 2026-07-30,O+,Whole blood,5,5,0,0
 2026-07-30,O+,Red blood cells,6,6,0,0
-2026-07-30,O+,Platelets,4,3,1,1
+2026-07-30,O+,Platelets,5,4,1,1
 2026-07-30,O+,Plasma,6,3,3,1
 2026-07-30,O-,Whole blood,1,1,0,0
 2026-07-30,O-,Red blood cells,2,2,0,0
@@ -30264,7 +30264,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-03,AB-,Platelets,0,0,0,0
 2026-08-03,AB-,Plasma,0,0,0,0
 2026-08-03,O+,Whole blood,5,5,0,0
-2026-08-03,O+,Red blood cells,11,11,0,0
+2026-08-03,O+,Red blood cells,12,12,0,0
 2026-08-03,O+,Platelets,5,2,3,1
 2026-08-03,O+,Plasma,2,2,0,0
 2026-08-03,O-,Whole blood,0,0,0,0
@@ -30336,7 +30336,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-05,O-,Platelets,0,0,0,0
 2026-08-05,O-,Plasma,0,0,0,0
 2026-08-06,A+,Whole blood,1,1,0,0
-2026-08-06,A+,Red blood cells,11,3,8,1
+2026-08-06,A+,Red blood cells,12,4,8,1
 2026-08-06,A+,Platelets,2,1,1,1
 2026-08-06,A+,Plasma,1,1,0,0
 2026-08-06,A-,Whole blood,2,2,0,0
@@ -30351,7 +30351,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-06,B-,Red blood cells,1,1,0,0
 2026-08-06,B-,Platelets,0,0,0,0
 2026-08-06,B-,Plasma,0,0,0,0
-2026-08-06,AB+,Whole blood,2,2,0,0
+2026-08-06,AB+,Whole blood,3,3,0,0
 2026-08-06,AB+,Red blood cells,1,1,0,0
 2026-08-06,AB+,Platelets,0,0,0,0
 2026-08-06,AB+,Plasma,0,0,0,0
@@ -30455,7 +30455,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-09,AB-,Red blood cells,0,0,0,0
 2026-08-09,AB-,Platelets,0,0,0,0
 2026-08-09,AB-,Plasma,0,0,0,0
-2026-08-09,O+,Whole blood,4,4,0,0
+2026-08-09,O+,Whole blood,5,5,0,0
 2026-08-09,O+,Red blood cells,2,2,0,0
 2026-08-09,O+,Platelets,1,1,0,0
 2026-08-09,O+,Plasma,2,2,0,0
@@ -30471,7 +30471,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-10,A-,Red blood cells,0,0,0,0
 2026-08-10,A-,Platelets,1,1,0,0
 2026-08-10,A-,Plasma,0,0,0,0
-2026-08-10,B+,Whole blood,2,2,0,0
+2026-08-10,B+,Whole blood,4,4,0,0
 2026-08-10,B+,Red blood cells,10,7,3,1
 2026-08-10,B+,Platelets,2,2,0,0
 2026-08-10,B+,Plasma,1,1,0,0
@@ -30520,7 +30520,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-11,AB-,Platelets,0,0,0,0
 2026-08-11,AB-,Plasma,0,0,0,0
 2026-08-11,O+,Whole blood,14,3,11,1
-2026-08-11,O+,Red blood cells,9,9,0,0
+2026-08-11,O+,Red blood cells,10,10,0,0
 2026-08-11,O+,Platelets,3,1,2,1
 2026-08-11,O+,Plasma,0,0,0,0
 2026-08-11,O-,Whole blood,1,1,0,0
@@ -30647,7 +30647,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-15,AB-,Red blood cells,0,0,0,0
 2026-08-15,AB-,Platelets,0,0,0,0
 2026-08-15,AB-,Plasma,0,0,0,0
-2026-08-15,O+,Whole blood,7,7,0,0
+2026-08-15,O+,Whole blood,8,8,0,0
 2026-08-15,O+,Red blood cells,4,4,0,0
 2026-08-15,O+,Platelets,2,2,0,0
 2026-08-15,O+,Plasma,3,3,0,0
@@ -30776,7 +30776,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-19,AB-,Platelets,2,2,0,0
 2026-08-19,AB-,Plasma,0,0,0,0
 2026-08-19,O+,Whole blood,5,5,0,0
-2026-08-19,O+,Red blood cells,6,6,0,0
+2026-08-19,O+,Red blood cells,7,7,0,0
 2026-08-19,O+,Platelets,1,1,0,0
 2026-08-19,O+,Plasma,0,0,0,0
 2026-08-19,O-,Whole blood,0,0,0,0
@@ -30871,7 +30871,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-22,AB-,Red blood cells,1,1,0,0
 2026-08-22,AB-,Platelets,0,0,0,0
 2026-08-22,AB-,Plasma,0,0,0,0
-2026-08-22,O+,Whole blood,1,1,0,0
+2026-08-22,O+,Whole blood,2,2,0,0
 2026-08-22,O+,Red blood cells,8,8,0,0
 2026-08-22,O+,Platelets,5,5,0,0
 2026-08-22,O+,Plasma,0,0,0,0
@@ -30879,7 +30879,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-22,O-,Red blood cells,0,0,0,0
 2026-08-22,O-,Platelets,0,0,0,0
 2026-08-22,O-,Plasma,0,0,0,0
-2026-08-23,A+,Whole blood,2,2,0,0
+2026-08-23,A+,Whole blood,3,3,0,0
 2026-08-23,A+,Red blood cells,0,0,0,0
 2026-08-23,A+,Platelets,0,0,0,0
 2026-08-23,A+,Plasma,1,1,0,0
@@ -30999,7 +30999,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-26,AB-,Red blood cells,0,0,0,0
 2026-08-26,AB-,Platelets,1,1,0,0
 2026-08-26,AB-,Plasma,0,0,0,0
-2026-08-26,O+,Whole blood,14,14,0,0
+2026-08-26,O+,Whole blood,15,15,0,0
 2026-08-26,O+,Red blood cells,5,5,0,0
 2026-08-26,O+,Platelets,3,3,0,0
 2026-08-26,O+,Plasma,1,1,0,0
@@ -31072,7 +31072,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-08-28,O-,Platelets,0,0,0,0
 2026-08-28,O-,Plasma,1,1,0,0
 2026-08-29,A+,Whole blood,0,0,0,0
-2026-08-29,A+,Red blood cells,3,3,0,0
+2026-08-29,A+,Red blood cells,4,4,0,0
 2026-08-29,A+,Platelets,5,3,2,1
 2026-08-29,A+,Plasma,2,2,0,0
 2026-08-29,A-,Whole blood,0,0,0,0
@@ -31195,7 +31195,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-01,O+,Red blood cells,4,4,0,0
 2026-09-01,O+,Platelets,5,4,1,1
 2026-09-01,O+,Plasma,2,2,0,0
-2026-09-01,O-,Whole blood,0,0,0,0
+2026-09-01,O-,Whole blood,1,1,0,0
 2026-09-01,O-,Red blood cells,0,0,0,0
 2026-09-01,O-,Platelets,0,0,0,0
 2026-09-01,O-,Plasma,0,0,0,0
@@ -31243,7 +31243,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-03,B+,Red blood cells,2,2,0,0
 2026-09-03,B+,Platelets,0,0,0,0
 2026-09-03,B+,Plasma,0,0,0,0
-2026-09-03,B-,Whole blood,0,0,0,0
+2026-09-03,B-,Whole blood,1,1,0,0
 2026-09-03,B-,Red blood cells,0,0,0,0
 2026-09-03,B-,Platelets,1,1,0,0
 2026-09-03,B-,Plasma,1,1,0,0
@@ -31383,7 +31383,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-07,AB-,Red blood cells,0,0,0,0
 2026-09-07,AB-,Platelets,0,0,0,0
 2026-09-07,AB-,Plasma,0,0,0,0
-2026-09-07,O+,Whole blood,6,6,0,0
+2026-09-07,O+,Whole blood,7,7,0,0
 2026-09-07,O+,Red blood cells,22,22,0,0
 2026-09-07,O+,Platelets,5,5,0,0
 2026-09-07,O+,Plasma,0,0,0,0
@@ -31487,7 +31487,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-10,O-,Red blood cells,0,0,0,0
 2026-09-10,O-,Platelets,0,0,0,0
 2026-09-10,O-,Plasma,0,0,0,0
-2026-09-11,A+,Whole blood,5,5,0,0
+2026-09-11,A+,Whole blood,6,6,0,0
 2026-09-11,A+,Red blood cells,3,3,0,0
 2026-09-11,A+,Platelets,3,3,0,0
 2026-09-11,A+,Plasma,1,1,0,0
@@ -31535,7 +31535,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-12,B-,Red blood cells,0,0,0,0
 2026-09-12,B-,Platelets,1,0,1,1
 2026-09-12,B-,Plasma,0,0,0,0
-2026-09-12,AB+,Whole blood,0,0,0,0
+2026-09-12,AB+,Whole blood,1,1,0,0
 2026-09-12,AB+,Red blood cells,1,1,0,0
 2026-09-12,AB+,Platelets,0,0,0,0
 2026-09-12,AB+,Plasma,0,0,0,0
@@ -31575,7 +31575,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-13,AB-,Red blood cells,1,1,0,0
 2026-09-13,AB-,Platelets,0,0,0,0
 2026-09-13,AB-,Plasma,0,0,0,0
-2026-09-13,O+,Whole blood,3,3,0,0
+2026-09-13,O+,Whole blood,4,4,0,0
 2026-09-13,O+,Red blood cells,0,0,0,0
 2026-09-13,O+,Platelets,2,2,0,0
 2026-09-13,O+,Plasma,1,1,0,0
@@ -31640,7 +31640,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-15,AB-,Platelets,1,1,0,0
 2026-09-15,AB-,Plasma,0,0,0,0
 2026-09-15,O+,Whole blood,5,5,0,0
-2026-09-15,O+,Red blood cells,16,16,0,0
+2026-09-15,O+,Red blood cells,17,17,0,0
 2026-09-15,O+,Platelets,4,4,0,0
 2026-09-15,O+,Plasma,1,1,0,0
 2026-09-15,O-,Whole blood,0,0,0,0
@@ -31807,7 +31807,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-20,O-,Red blood cells,0,0,0,0
 2026-09-20,O-,Platelets,0,0,0,0
 2026-09-20,O-,Plasma,0,0,0,0
-2026-09-21,A+,Whole blood,2,2,0,0
+2026-09-21,A+,Whole blood,3,3,0,0
 2026-09-21,A+,Red blood cells,4,4,0,0
 2026-09-21,A+,Platelets,0,0,0,0
 2026-09-21,A+,Plasma,2,2,0,0
@@ -31815,7 +31815,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-21,A-,Red blood cells,2,2,0,0
 2026-09-21,A-,Platelets,0,0,0,0
 2026-09-21,A-,Plasma,0,0,0,0
-2026-09-21,B+,Whole blood,2,2,0,0
+2026-09-21,B+,Whole blood,3,3,0,0
 2026-09-21,B+,Red blood cells,7,7,0,0
 2026-09-21,B+,Platelets,1,1,0,0
 2026-09-21,B+,Plasma,3,3,0,0
@@ -31873,7 +31873,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-22,O-,Plasma,0,0,0,0
 2026-09-23,A+,Whole blood,3,3,0,0
 2026-09-23,A+,Red blood cells,8,8,0,0
-2026-09-23,A+,Platelets,0,0,0,0
+2026-09-23,A+,Platelets,1,1,0,0
 2026-09-23,A+,Plasma,1,1,0,0
 2026-09-23,A-,Whole blood,0,0,0,0
 2026-09-23,A-,Red blood cells,1,1,0,0
@@ -31964,7 +31964,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-25,O+,Platelets,4,4,0,0
 2026-09-25,O+,Plasma,2,2,0,0
 2026-09-25,O-,Whole blood,0,0,0,0
-2026-09-25,O-,Red blood cells,0,0,0,0
+2026-09-25,O-,Red blood cells,1,1,0,0
 2026-09-25,O-,Platelets,0,0,0,0
 2026-09-25,O-,Plasma,0,0,0,0
 2026-09-26,A+,Whole blood,5,5,0,0
@@ -32039,7 +32039,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-28,A-,Red blood cells,1,1,0,0
 2026-09-28,A-,Platelets,0,0,0,0
 2026-09-28,A-,Plasma,0,0,0,0
-2026-09-28,B+,Whole blood,1,1,0,0
+2026-09-28,B+,Whole blood,2,2,0,0
 2026-09-28,B+,Red blood cells,1,1,0,0
 2026-09-28,B+,Platelets,2,2,0,0
 2026-09-28,B+,Plasma,3,2,1,1
@@ -32088,7 +32088,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-09-29,AB-,Platelets,0,0,0,0
 2026-09-29,AB-,Plasma,0,0,0,0
 2026-09-29,O+,Whole blood,1,1,0,0
-2026-09-29,O+,Red blood cells,7,7,0,0
+2026-09-29,O+,Red blood cells,8,8,0,0
 2026-09-29,O+,Platelets,3,1,2,1
 2026-09-29,O+,Plasma,3,3,0,0
 2026-09-29,O-,Whole blood,0,0,0,0
@@ -32264,7 +32264,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-05,A-,Platelets,0,0,0,0
 2026-10-05,A-,Plasma,0,0,0,0
 2026-10-05,B+,Whole blood,2,2,0,0
-2026-10-05,B+,Red blood cells,7,7,0,0
+2026-10-05,B+,Red blood cells,8,8,0,0
 2026-10-05,B+,Platelets,4,2,2,1
 2026-10-05,B+,Plasma,1,1,0,0
 2026-10-05,B-,Whole blood,0,0,0,0
@@ -32409,7 +32409,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-09,AB-,Plasma,0,0,0,0
 2026-10-09,O+,Whole blood,1,1,0,0
 2026-10-09,O+,Red blood cells,2,2,0,0
-2026-10-09,O+,Platelets,3,3,0,0
+2026-10-09,O+,Platelets,4,4,0,0
 2026-10-09,O+,Plasma,4,4,0,0
 2026-10-09,O-,Whole blood,0,0,0,0
 2026-10-09,O-,Red blood cells,0,0,0,0
@@ -32447,7 +32447,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-10,O-,Red blood cells,0,0,0,0
 2026-10-10,O-,Platelets,2,2,0,0
 2026-10-10,O-,Plasma,0,0,0,0
-2026-10-11,A+,Whole blood,0,0,0,0
+2026-10-11,A+,Whole blood,1,1,0,0
 2026-10-11,A+,Red blood cells,0,0,0,0
 2026-10-11,A+,Platelets,2,2,0,0
 2026-10-11,A+,Plasma,0,0,0,0
@@ -32631,7 +32631,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-16,AB-,Red blood cells,1,1,0,0
 2026-10-16,AB-,Platelets,0,0,0,0
 2026-10-16,AB-,Plasma,0,0,0,0
-2026-10-16,O+,Whole blood,10,10,0,0
+2026-10-16,O+,Whole blood,11,11,0,0
 2026-10-16,O+,Red blood cells,5,5,0,0
 2026-10-16,O+,Platelets,3,3,0,0
 2026-10-16,O+,Plasma,1,1,0,0
@@ -32663,7 +32663,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-17,AB-,Red blood cells,0,0,0,0
 2026-10-17,AB-,Platelets,0,0,0,0
 2026-10-17,AB-,Plasma,0,0,0,0
-2026-10-17,O+,Whole blood,5,5,0,0
+2026-10-17,O+,Whole blood,6,6,0,0
 2026-10-17,O+,Red blood cells,6,6,0,0
 2026-10-17,O+,Platelets,0,0,0,0
 2026-10-17,O+,Plasma,1,1,0,0
@@ -32736,7 +32736,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-19,O-,Platelets,0,0,0,0
 2026-10-19,O-,Plasma,0,0,0,0
 2026-10-20,A+,Whole blood,9,7,2,1
-2026-10-20,A+,Red blood cells,5,5,0,0
+2026-10-20,A+,Red blood cells,6,6,0,0
 2026-10-20,A+,Platelets,2,2,0,0
 2026-10-20,A+,Plasma,1,1,0,0
 2026-10-20,A-,Whole blood,0,0,0,0
@@ -32855,7 +32855,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-23,AB-,Red blood cells,1,1,0,0
 2026-10-23,AB-,Platelets,0,0,0,0
 2026-10-23,AB-,Plasma,1,1,0,0
-2026-10-23,O+,Whole blood,5,5,0,0
+2026-10-23,O+,Whole blood,6,6,0,0
 2026-10-23,O+,Red blood cells,4,4,0,0
 2026-10-23,O+,Platelets,1,1,0,0
 2026-10-23,O+,Plasma,1,1,0,0
@@ -32864,7 +32864,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-23,O-,Platelets,0,0,0,0
 2026-10-23,O-,Plasma,0,0,0,0
 2026-10-24,A+,Whole blood,4,4,0,0
-2026-10-24,A+,Red blood cells,1,1,0,0
+2026-10-24,A+,Red blood cells,2,2,0,0
 2026-10-24,A+,Platelets,0,0,0,0
 2026-10-24,A+,Plasma,1,1,0,0
 2026-10-24,A-,Whole blood,0,0,0,0
@@ -32908,7 +32908,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-25,B+,Platelets,0,0,0,0
 2026-10-25,B+,Plasma,1,1,0,0
 2026-10-25,B-,Whole blood,0,0,0,0
-2026-10-25,B-,Red blood cells,0,0,0,0
+2026-10-25,B-,Red blood cells,1,1,0,0
 2026-10-25,B-,Platelets,0,0,0,0
 2026-10-25,B-,Plasma,0,0,0,0
 2026-10-25,AB+,Whole blood,1,1,0,0
@@ -32920,7 +32920,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-25,AB-,Platelets,0,0,0,0
 2026-10-25,AB-,Plasma,0,0,0,0
 2026-10-25,O+,Whole blood,2,2,0,0
-2026-10-25,O+,Red blood cells,3,3,0,0
+2026-10-25,O+,Red blood cells,4,4,0,0
 2026-10-25,O+,Platelets,1,1,0,0
 2026-10-25,O+,Plasma,0,0,0,0
 2026-10-25,O-,Whole blood,1,1,0,0
@@ -32932,7 +32932,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-26,A+,Platelets,1,1,0,0
 2026-10-26,A+,Plasma,2,2,0,0
 2026-10-26,A-,Whole blood,0,0,0,0
-2026-10-26,A-,Red blood cells,0,0,0,0
+2026-10-26,A-,Red blood cells,1,1,0,0
 2026-10-26,A-,Platelets,1,1,0,0
 2026-10-26,A-,Plasma,0,0,0,0
 2026-10-26,B+,Whole blood,4,4,0,0
@@ -33015,12 +33015,12 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-28,AB-,Red blood cells,1,1,0,0
 2026-10-28,AB-,Platelets,0,0,0,0
 2026-10-28,AB-,Plasma,0,0,0,0
-2026-10-28,O+,Whole blood,3,3,0,0
+2026-10-28,O+,Whole blood,4,4,0,0
 2026-10-28,O+,Red blood cells,4,4,0,0
 2026-10-28,O+,Platelets,2,2,0,0
 2026-10-28,O+,Plasma,4,4,0,0
 2026-10-28,O-,Whole blood,0,0,0,0
-2026-10-28,O-,Red blood cells,0,0,0,0
+2026-10-28,O-,Red blood cells,1,1,0,0
 2026-10-28,O-,Platelets,0,0,0,0
 2026-10-28,O-,Plasma,0,0,0,0
 2026-10-29,A+,Whole blood,1,1,0,0
@@ -33080,7 +33080,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-30,AB-,Platelets,0,0,0,0
 2026-10-30,AB-,Plasma,0,0,0,0
 2026-10-30,O+,Whole blood,3,3,0,0
-2026-10-30,O+,Red blood cells,4,4,0,0
+2026-10-30,O+,Red blood cells,6,6,0,0
 2026-10-30,O+,Platelets,3,3,0,0
 2026-10-30,O+,Plasma,1,1,0,0
 2026-10-30,O-,Whole blood,0,0,0,0
@@ -33111,7 +33111,7 @@ Date,Blood_Group,Blood_Component,Units_Requested,Units_Issued,Units_Unfulfilled,
 2026-10-31,AB-,Red blood cells,0,0,0,0
 2026-10-31,AB-,Platelets,0,0,0,0
 2026-10-31,AB-,Plasma,0,0,0,0
-2026-10-31,O+,Whole blood,1,1,0,0
+2026-10-31,O+,Whole blood,2,2,0,0
 2026-10-31,O+,Red blood cells,2,2,0,0
 2026-10-31,O+,Platelets,2,2,0,0
 2026-10-31,O+,Plasma,1,1,0,0

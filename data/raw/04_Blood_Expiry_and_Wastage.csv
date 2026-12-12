@@ -1491,3 +1491,52 @@ Disposal_Date,Blood_Unit_ID,Blood_Group,Blood_Component,Units_Discarded,Disposal
 2026-10-28,BBNG-0045774,AB+,Platelets,1,Expired
 2026-10-30,BBNG-0045829,B-,Platelets,1,Expired
 2026-10-30,BBNG-0045830,B-,Platelets,1,Expired
+2024-03-13,HOSP-0018-141442,AB+,Whole blood,1,Expired
+2024-03-11,HOSP-0031-142043,O+,Plasma,1,Damage
+2024-03-28,HOSP-0039-141724,O+,Whole blood,1,Damage
+2024-05-11,HOSP-0051-2590,A+,Whole blood,1,Expired
+2025-06-08,HOSP-0081-1470,O+,Plasma,1,Expired
+2024-06-11,HOSP-0084-HML949,O+,Whole blood,1,Damage
+2024-07-17,HOSP-0085-141503,O+,Whole blood,1,Expired
+2024-08-17,HOSP-0095-HML214,O+,Whole blood,1,Expired
+2024-07-19,HOSP-0096-141515,O+,Whole blood,1,Damage
+2024-09-01,HOSP-0102-141535,A+,Red blood cells,1,Expired
+2024-08-10,HOSP-0107-HML166,B+,Whole blood,1,Damage
+2025-09-09,HOSP-0122-141971,O+,Plasma,1,Expired
+2024-10-20,HOSP-0126-HML507,O+,Whole blood,1,Expired
+2024-12-02,HOSP-0168-1344,A-,Whole blood,1,Damage
+2025-01-15,HOSP-0172-HML586,O+,Whole blood,1,Expired
+2025-02-06,HOSP-0195-1487,O+,Platelets,1,Expired
+2025-04-09,HOSP-0209-2042,O+,Whole blood,1,Expired
+2025-03-30,HOSP-0222-HML326,AB+,Red blood cells,1,Damage
+2025-06-11,HOSP-0240-2079,A-,Whole blood,1,Expired
+2025-06-15,HOSP-0242-142174,A-,Red blood cells,1,Expired
+2025-07-23,HOSP-0262-141969,A+,Red blood cells,1,Expired
+2026-07-28,HOSP-0290-141520,A+,Plasma,1,Expired
+2025-11-01,HOSP-0318-1652,A+,Whole blood,1,Expired
+2025-11-03,HOSP-0319-1711,A+,Whole blood,1,Expired
+2025-11-09,HOSP-0324-HML992,O-,Red blood cells,1,Expired
+2025-11-06,HOSP-0346-141721,A-,Whole blood,1,Damage
+2025-12-15,HOSP-0349-HML551,O+,Whole blood,1,Expired
+2025-12-11,HOSP-0375-141983,O+,Whole blood,1,Damage
+2025-12-11,HOSP-0376-2175,B+,Whole blood,1,Damage
+2026-01-01,HOSP-0384-141595,A-,Platelets,1,Expired
+2026-02-24,HOSP-0395-141958,O+,Whole blood,1,Expired
+2026-02-02,HOSP-0411-1935,A-,Red blood cells,1,Damage
+2026-02-03,HOSP-0412-142045,O+,Whole blood,1,Damage
+2026-03-16,HOSP-0417-HML604,O+,Whole blood,1,Expired
+2026-03-22,HOSP-0420-141999,A+,Whole blood,1,Expired
+2026-05-21,HOSP-0452-2061,O+,Red blood cells,1,Expired
+2026-05-27,HOSP-0457-1557,A-,Red blood cells,1,Expired
+2026-05-11,HOSP-0463-142195,A+,Platelets,1,Damage
+2026-06-19,HOSP-0464-141906,A+,Whole blood,1,Expired
+2026-06-23,HOSP-0468-141854,O+,Red blood cells,1,Expired
+2026-06-25,HOSP-0469-141778,AB+,Red blood cells,1,Expired
+2026-09-02,HOSP-0510-HML820,B-,Red blood cells,1,Expired
+2026-08-12,HOSP-0518-HML529,A+,Red blood cells,1,Damage
+2026-09-16,HOSP-0519-HML940,O+,Whole blood,1,Expired
+2026-10-13,HOSP-0529-HML566,O+,Whole blood,1,Expired
+2026-09-11,HOSP-0532-142117,O+,Red blood cells,1,Damage
+2026-10-21,HOSP-0535-HML351,O+,Whole blood,1,Expired
+2026-09-18,HOSP-0536-HML531,A-,Red blood cells,1,Damage
+2026-10-16,HOSP-0548-1331,O+,Whole blood,1,Damage
